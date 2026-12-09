@@ -1,0 +1,120 @@
+{
+  "candidate_id": "B21",
+  "name": "MTF Pure-Ridge Symmetric Soft Meta-Sizing Portfolio (H1 + H4 + D1)",
+  "feature_engine_sha256": "e19b710e1502f5fcc9e7b6e084a869324df601bafcc9bd29e6340b8f68f4f351",
+  "locked_features": [
+    "ret_z_1",
+    "ret_z_4",
+    "ret_z_32",
+    "ret_z_64",
+    "ret_z_192",
+    "ret_z_480",
+    "donchian_pos_16",
+    "donchian_pos_64",
+    "donchian_pos_480",
+    "channel_width_atr_64",
+    "channel_width_atr_96",
+    "bar_range_atr",
+    "vr4_64",
+    "vr4_het_z_128",
+    "vr16_het_z_192",
+    "hurst_al_64",
+    "hurst_al_128",
+    "hurst_al_reg_128",
+    "efficiency_ratio_64",
+    "mr_ema_z_288",
+    "ou_log_theta_96",
+    "ou_log_z_96",
+    "kalman_vel_atr",
+    "kalman_res_atr",
+    "frac_diff_z_128",
+    "vwap_z_40",
+    "vwap_z_96",
+    "vol_ratio_16_192",
+    "vol_ratio_64_480",
+    "atr_pct",
+    "atr_pct_z_192",
+    "yz16_cc96_ratio",
+    "spread_atr_z_96",
+    "tick_vol_z_96",
+    "tick_vol_ratio_16_96",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos"
+  ],
+  "lookback_bars": 480,
+  "portfolio_weights": {
+    "H1": 0.5,
+    "H4": 0.35,
+    "D1": 0.15
+  },
+  "sleeves": {
+    "H1": [
+      {
+        "entry": 48,
+        "exit": 24,
+        "speed_id": 0.48
+      },
+      {
+        "entry": 96,
+        "exit": 48,
+        "speed_id": 0.96
+      },
+      {
+        "entry": 168,
+        "exit": 84,
+        "speed_id": 1.68
+      }
+    ],
+    "H4": [
+      {
+        "entry": 20,
+        "exit": 10,
+        "speed_id": 0.2
+      },
+      {
+        "entry": 40,
+        "exit": 20,
+        "speed_id": 0.4
+      },
+      {
+        "entry": 60,
+        "exit": 30,
+        "speed_id": 0.6
+      },
+      {
+        "entry": 100,
+        "exit": 50,
+        "speed_id": 1.0
+      }
+    ],
+    "D1": [
+      {
+        "entry": 40,
+        "exit": 20
+      },
+      {
+        "entry": 100,
+        "exit": 50
+      }
+    ]
+  },
+  "meta_sizing": {
+    "model_family": "RobustScaler + Ridge(alpha=500.0), uniqueness-weighted (1/concurrency), 100% L/S symmetric",
+    "intercept_bias": 0.8,
+    "slope_scale": 1.2,
+    "min_mult": 0.25,
+    "max_mult": 1.75
+  },
+  "execution_assumptions": {
+    "entry_fill": "next_bar_open",
+    "spread_model": "actual_bar_spread_points_x_0.01_fallback_0.30_usd",
+    "slippage_per_side_usd": 0.1,
+    "risk_per_unit": 0.01,
+    "risk_atr_mult": 2.0,
+    "intrabar_priority": "sl_before_tp"
+  },
+  "default_spread_usd": 0.3,
+  "risk_atr_mult": 2.0
+}

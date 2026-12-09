@@ -1,0 +1,281 @@
+{
+  "strategy_id": "GOLD_DAILY_RUNNER",
+  "legacy_unclamped_rules": {
+    "entry_server_hour": 3,
+    "direction": "D1 Close vs D1 EMA(50) strictly closed bar",
+    "sl": "0.40 * D1 ATR(14) floored at 4.0 * spread",
+    "trailing": "Chandelier 2.0 * initial_sl_dist behind best_close activated at >= +3.0R (no premature BE clipping)",
+    "strong_risk_pct": 0.4,
+    "weak_risk_pct": 0.08,
+    "dd_half_pct": 12.0,
+    "sleeve_open_risk_cap_pct": 2.5,
+    "max_concurrent_positions": 12
+  },
+  "cent_5000_usc": {
+    "design_2020_2024": {
+      "start_eq": 5000.0,
+      "end_eq": 7184.0,
+      "cagr_pct": 7.5,
+      "max_dd_pct": 28.2,
+      "calmar": 0.27,
+      "sharpe": 0.52,
+      "pf": 1.16,
+      "win_rate_pct": 25.5,
+      "realized_rr": 3.56,
+      "trades": 1288,
+      "trades_per_yr": 257.8,
+      "days_traded_pct": 99.8,
+      "skipped_sizing": 1,
+      "yearly_returns_pct": {
+        "2020": 28.2,
+        "2021": -13.2,
+        "2022": -1.6,
+        "2023": 0.0,
+        "2024": 31.3
+      }
+    },
+    "val_2025": {
+      "start_eq": 5000.0,
+      "end_eq": 7371.9,
+      "cagr_pct": 47.8,
+      "max_dd_pct": 17.1,
+      "calmar": 2.8,
+      "sharpe": 1.63,
+      "pf": 1.55,
+      "win_rate_pct": 33.2,
+      "realized_rr": 3.54,
+      "trades": 250,
+      "trades_per_yr": 251.5,
+      "days_traded_pct": 96.9,
+      "skipped_sizing": 6,
+      "yearly_returns_pct": {
+        "2025": 47.4
+      }
+    },
+    "holdout_2026": {
+      "start_eq": 5000.0,
+      "end_eq": 8222.1,
+      "cagr_pct": 74.9,
+      "max_dd_pct": 21.4,
+      "calmar": 3.5,
+      "sharpe": 1.82,
+      "pf": 1.68,
+      "win_rate_pct": 28.8,
+      "realized_rr": 4.68,
+      "trades": 146,
+      "trades_per_yr": 164.1,
+      "days_traded_pct": 63.2,
+      "skipped_sizing": 84,
+      "yearly_returns_pct": {
+        "2026": 64.4
+      }
+    },
+    "full_2020_2026": {
+      "start_eq": 5000.0,
+      "end_eq": 13506.8,
+      "cagr_pct": 15.5,
+      "max_dd_pct": 28.2,
+      "calmar": 0.55,
+      "sharpe": 0.85,
+      "pf": 1.32,
+      "win_rate_pct": 27.0,
+      "realized_rr": 3.63,
+      "trades": 1753,
+      "trades_per_yr": 254.4,
+      "days_traded_pct": 98.5,
+      "skipped_sizing": 22,
+      "yearly_returns_pct": {
+        "2020": 28.2,
+        "2021": -13.2,
+        "2022": -1.6,
+        "2023": 0.0,
+        "2024": 31.3,
+        "2025": 42.4,
+        "2026": 32.1
+      }
+    }
+  },
+  "std_1055_usd_demo_cap6": {
+    "design_2020_2024": {
+      "start_eq": 1055.43,
+      "end_eq": 1259.2,
+      "cagr_pct": 3.6,
+      "max_dd_pct": 73.5,
+      "calmar": 0.05,
+      "sharpe": 0.3,
+      "pf": 1.02,
+      "win_rate_pct": 24.1,
+      "realized_rr": 3.5,
+      "trades": 1124,
+      "trades_per_yr": 225.0,
+      "days_traded_pct": 87.1,
+      "skipped_sizing": 165,
+      "yearly_returns_pct": {
+        "2020": 46.6,
+        "2021": -29.0,
+        "2022": -8.6,
+        "2023": -22.8,
+        "2024": 62.5
+      }
+    },
+    "val_2025": {
+      "start_eq": 1055.43,
+      "end_eq": 2878.9,
+      "cagr_pct": 174.5,
+      "max_dd_pct": 39.8,
+      "calmar": 4.39,
+      "sharpe": 1.9,
+      "pf": 1.52,
+      "win_rate_pct": 33.0,
+      "realized_rr": 3.61,
+      "trades": 218,
+      "trades_per_yr": 219.4,
+      "days_traded_pct": 84.5,
+      "skipped_sizing": 38,
+      "yearly_returns_pct": {
+        "2025": 172.8
+      }
+    },
+    "holdout_2026": {
+      "start_eq": 1055.43,
+      "end_eq": 3539.3,
+      "cagr_pct": 289.6,
+      "max_dd_pct": 35.4,
+      "calmar": 8.19,
+      "sharpe": 2.31,
+      "pf": 1.79,
+      "win_rate_pct": 30.1,
+      "realized_rr": 4.66,
+      "trades": 103,
+      "trades_per_yr": 115.8,
+      "days_traded_pct": 44.6,
+      "skipped_sizing": 127,
+      "yearly_returns_pct": {
+        "2026": 235.3
+      }
+    },
+    "full_2020_2026": {
+      "start_eq": 1055.43,
+      "end_eq": 5393.8,
+      "cagr_pct": 26.7,
+      "max_dd_pct": 73.5,
+      "calmar": 0.36,
+      "sharpe": 0.7,
+      "pf": 1.23,
+      "win_rate_pct": 25.5,
+      "realized_rr": 3.65,
+      "trades": 1518,
+      "trades_per_yr": 220.3,
+      "days_traded_pct": 85.3,
+      "skipped_sizing": 257,
+      "yearly_returns_pct": {
+        "2020": 46.6,
+        "2021": -29.0,
+        "2022": -8.6,
+        "2023": -22.8,
+        "2024": 62.5,
+        "2025": 128.9,
+        "2026": 87.2
+      }
+    }
+  },
+  "sl_clamp_500_1000_pts": {
+    "rules": {
+      "sl": "clamp(0.40 * D1_ATR(14), 5.00, 10.00)",
+      "strong_risk_pct": 0.50,
+      "weak_risk_pct": 0.15,
+      "sleeve_open_risk_cap_pct": 3.0,
+      "min_lot_risk_cap_pct": 2.5,
+      "portfolio_open_risk_cap_pct": 6.0,
+      "dd_half_pct": 12.0,
+      "dd_halt_pct": 30.0,
+      "trail_trigger_r": 3.0,
+      "trail_sl_mult": 2.0
+    },
+    "cent_5000_usc_h1_2020_2026": {
+      "dd_halt_in_backtest": false,
+      "start_eq": 5000.0,
+      "end_eq": 15722.0,
+      "cagr_pct": 18.1,
+      "max_dd_pct": 28.5,
+      "calmar": 0.63,
+      "sharpe": 1.0,
+      "pf": 1.32,
+      "win_rate_pct": 25.7,
+      "realized_rr": 3.82,
+      "trades": 1732,
+      "days_traded_pct": 99.7,
+      "holdout_2026": {
+        "cagr_pct": 42.2,
+        "max_dd_pct": 7.1,
+        "calmar": 5.96,
+        "sharpe": 1.96,
+        "pf": 1.53,
+        "realized_rr": 4.71,
+        "days_traded_pct": 99.6
+      }
+    },
+    "cent_5000_usc_m15_2022_2026": {
+      "dd_halt_in_backtest": false,
+      "bars": 99100,
+      "start_eq": 5000.0,
+      "end_eq": 10945.0,
+      "cagr_pct": 20.4,
+      "max_dd_pct": 20.0,
+      "calmar": 1.02,
+      "sharpe": 1.07,
+      "pf": 1.35,
+      "win_rate_pct": 27.0,
+      "realized_rr": 3.81,
+      "trades": 1078,
+      "days_traded_pct": 99.7
+    },
+    "std_1055_usd_demo_h1_2020_2026": {
+      "dd_halt_in_backtest": false,
+      "start_eq": 1055.43,
+      "end_eq": 4818.0,
+      "cagr_pct": 24.6,
+      "max_dd_pct": 50.4,
+      "calmar": 0.49,
+      "sharpe": 0.9,
+      "pf": 1.27,
+      "win_rate_pct": 25.6,
+      "realized_rr": 3.78,
+      "trades": 1732,
+      "days_traded_pct": 97.3,
+      "holdout_2026": {
+        "end_eq": 2130.0,
+        "cagr_pct": 120.2,
+        "max_dd_pct": 13.0,
+        "calmar": 9.22,
+        "sharpe": 2.46,
+        "pf": 1.63,
+        "realized_rr": 4.71,
+        "days_traded_pct": 99.6
+      }
+    },
+    "std_1055_usd_demo_m15_2022_2026": {
+      "dd_halt_in_backtest": false,
+      "start_eq": 1055.43,
+      "end_eq": 3675.0,
+      "cagr_pct": 34.4,
+      "max_dd_pct": 39.0,
+      "calmar": 0.88,
+      "sharpe": 1.03,
+      "pf": 1.33,
+      "win_rate_pct": 26.7,
+      "realized_rr": 3.7,
+      "trades": 1001,
+      "days_traded_pct": 92.6,
+      "holdout_2026": {
+        "end_eq": 2064.0,
+        "cagr_pct": 117.1,
+        "max_dd_pct": 14.6,
+        "calmar": 8.02,
+        "pf": 1.59,
+        "realized_rr": 4.83,
+        "days_traded_pct": 100.0
+      }
+    }
+  }
+}

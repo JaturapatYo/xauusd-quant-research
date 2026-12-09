@@ -1,0 +1,14 @@
+{
+  "openings": [
+    {
+      "at": "2026-10-17T13:18:39.675768+00:00",
+      "strategy": "S6",
+      "reason": "first opening"
+    },
+    {
+      "at": "2026-10-17T13:18:41.273704+00:00",
+      "strategy": "S3",
+      "reason": "User explicitly requested S3 hold-out (2026-10-17) after protocol selected S6; second opening, not used for certification"
+    }
+  ]
+}

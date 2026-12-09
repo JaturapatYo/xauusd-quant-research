@@ -1,0 +1,95 @@
+{
+  "strategy": "S6",
+  "name": "DONCHIAN_100_50",
+  "period": [
+    "2023-01-01",
+    "2026-10-16"
+  ],
+  "n_trials": 10,
+  "protocol_selection": true,
+  "buy_and_hold": {
+    "sharpe": 1.179,
+    "cagr": 0.2411,
+    "max_dd": -0.2661
+  },
+  "continuous_10k": {
+    "days": 979,
+    "cagr": 0.0741,
+    "vol_ann": 0.064,
+    "sharpe": 1.12,
+    "max_dd": -0.0746,
+    "rolling_12m_positive": 0.904,
+    "worst_year": -0.0086,
+    "years": {
+      "2023": -0.0086,
+      "2024": 0.0876,
+      "2025": 0.1949,
+      "2026": 0.0173
+    },
+    "dsr": 0.934,
+    "ci95_mean_daily": [
+      1.1e-05,
+      0.000563
+    ],
+    "bh_sharpe": 1.179,
+    "criteria": {
+      "G1_sharpe_gt_1.15_and_bh": false,
+      "G2_maxdd_le_20": true,
+      "G3_rolling12_ge_70": true,
+      "G4_worst_year_ge_-10": true,
+      "G5_dsr_ge_0.95": false,
+      "G6_ci_low_gt_0": true,
+      "G7_days_ge_500": true
+    },
+    "passed_all": false,
+    "n_orders": 30,
+    "n_stops": 7,
+    "halted": false,
+    "dd_mode_share": {
+      "NORMAL": 1.0
+    },
+    "total_cost_pct_of_capital": 0.1,
+    "total_swap_pct_of_capital": -8.94,
+    "final_equity": 13106.94
+  },
+  "standard_lot_5k": {
+    "days": 979,
+    "cagr": 0.0341,
+    "vol_ann": 0.0472,
+    "sharpe": 0.716,
+    "max_dd": -0.0558,
+    "rolling_12m_positive": 0.686,
+    "worst_year": -0.0024,
+    "years": {
+      "2023": -0.0024,
+      "2024": 0.0776,
+      "2025": 0.0561,
+      "2026": 0.0
+    },
+    "dsr": 0.7626,
+    "ci95_mean_daily": [
+      -4.7e-05,
+      0.00033
+    ],
+    "bh_sharpe": 1.179,
+    "criteria": {
+      "G1_sharpe_gt_1.15_and_bh": false,
+      "G2_maxdd_le_20": true,
+      "G3_rolling12_ge_70": false,
+      "G4_worst_year_ge_-10": true,
+      "G5_dsr_ge_0.95": false,
+      "G6_ci_low_gt_0": false,
+      "G7_days_ge_500": true
+    },
+    "passed_all": false,
+    "n_orders": 10,
+    "n_stops": 2,
+    "halted": false,
+    "dd_mode_share": {
+      "NORMAL": 1.0
+    },
+    "total_cost_pct_of_capital": 0.05,
+    "total_swap_pct_of_capital": -6.2,
+    "final_equity": 5676.35
+  }
+}

@@ -1,0 +1,64 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment Variables & Local Secrets
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*credential*
+
+# Databases, Logs & Binary Artifacts
+database/
+logs/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+*.log.*
+*.pkl
+*.joblib
+*.onnx
+*.pt
+*.pth
+*.h5
+*.parquet
+*.feather
+
+# Raw Market Data (excluded; keep aggregate JSON summaries and equity CSVs)
+data/history/
+data/**/*.csv.gz
+data/**/*.gz
+data/*.csv
+data/multi_asset/*.csv
+data/multi_asset/*.json.bak
+*.cache
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*.tmp

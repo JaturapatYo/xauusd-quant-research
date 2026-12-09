@@ -1,0 +1,4380 @@
+{
+  "P1_DUAL_GOLD_H1_GBPUSD_MR_2pct_DD15": {
+    "full_xm": {
+      "final_equity": 4259.96,
+      "total_ret_pct": 326.0,
+      "cagr_pct": 23.4,
+      "sharpe": 0.94,
+      "max_dd_pct": -37.5,
+      "calmar": 0.62,
+      "trades": 483,
+      "pyr_adds": 0,
+      "wr_pct": 36.6,
+      "pf": 1.43,
+      "worst_r": -1.55,
+      "best_r": 29.13,
+      "total_swap_usd": -659.0,
+      "max_mgn_pct": 0.98,
+      "min_mgn_lvl_pct": 10203.0,
+      "bootstrap_p_vs_zero": 0.0088,
+      "bootstrap_sr_95ci": [
+        0.17,
+        1.57
+      ],
+      "yearly": {
+        "2020": {
+          "ret_pct": 98.2,
+          "max_dd_pct": -19.8,
+          "sharpe": 1.97,
+          "end_eq": 1981.69
+        },
+        "2021": {
+          "ret_pct": 1.3,
+          "max_dd_pct": -7.7,
+          "sharpe": 0.16,
+          "end_eq": 2007.41
+        },
+        "2022": {
+          "ret_pct": -13.7,
+          "max_dd_pct": -22.9,
+          "sharpe": -0.98,
+          "end_eq": 1733.18
+        },
+        "2023": {
+          "ret_pct": 10.1,
+          "max_dd_pct": -10.6,
+          "sharpe": 0.68,
+          "end_eq": 1907.8
+        },
+        "2024": {
+          "ret_pct": 0.7,
+          "max_dd_pct": -13.3,
+          "sharpe": 0.12,
+          "end_eq": 1921.26
+        },
+        "2025": {
+          "ret_pct": 7.9,
+          "max_dd_pct": -18.4,
+          "sharpe": 0.39,
+          "end_eq": 2073.6
+        },
+        "2026": {
+          "ret_pct": 105.5,
+          "max_dd_pct": -15.6,
+          "sharpe": 2.29,
+          "end_eq": 4260.56
+        }
+      },
+      "by_sleeve": {
+        "GBPUSD_H4_MR": {
+          "trades": 220,
+          "wr_pct": 44.1,
+          "net_usd": 468.44,
+          "swap_usd": -119.69,
+          "avg_r": 0.1,
+          "max_r": 3.77,
+          "min_r": -1.14
+        },
+        "GOLD_H1_TREND": {
+          "trades": 263,
+          "wr_pct": 30.4,
+          "net_usd": 2791.49,
+          "swap_usd": -539.36,
+          "avg_r": 0.247,
+          "max_r": 29.13,
+          "min_r": -1.55
+        }
+      },
+      "sleeve_corr": {
+        "GOLD_H1_TREND": {
+          "GOLD_H1_TREND": 1.0,
+          "GBPUSD_H4_MR": 0.017
+        },
+        "GBPUSD_H4_MR": {
+          "GOLD_H1_TREND": 0.017,
+          "GBPUSD_H4_MR": 1.0
+        }
+      },
+      "sample_2026_trades": [
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-06 17:00:00",
+          "exit_time": "2026-01-07 07:00:00",
+          "entry": 4487.6,
+          "exit": 4445.96,
+          "net": -42.33,
+          "swap": -0.7,
+          "r": -1.019,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.062,
+          "entry_time": "2026-01-23 20:00:00",
+          "exit_time": "2026-01-26 00:00:00",
+          "entry": 1.36066,
+          "exit": 1.36817,
+          "net": -46.84,
+          "swap": -0.24,
+          "r": -1.013,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.061,
+          "entry_time": "2026-01-26 04:00:00",
+          "exit_time": "2026-01-27 14:00:00",
+          "entry": 1.36591,
+          "exit": 1.37368,
+          "net": -47.65,
+          "swap": -0.23,
+          "r": -1.012,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-19 02:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4672.85,
+          "exit": 5012.61,
+          "net": 330.73,
+          "swap": -9.04,
+          "r": 5.42,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.056,
+          "entry_time": "2026-01-28 00:00:00",
+          "exit_time": "2026-02-02 16:00:00",
+          "entry": 1.38413,
+          "exit": 1.36361,
+          "net": 113.8,
+          "swap": -1.08,
+          "r": 2.354,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.029,
+          "entry_time": "2026-02-05 12:00:00",
+          "exit_time": "2026-02-09 17:00:00",
+          "entry": 1.35669,
+          "exit": 1.36695,
+          "net": 29.55,
+          "swap": -0.21,
+          "r": 1.25,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-11 13:00:00",
+          "exit_time": "2026-02-11 15:00:00",
+          "entry": 5093.23,
+          "exit": 5031.9,
+          "net": -61.33,
+          "swap": 0.0,
+          "r": -1.001,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.034,
+          "entry_time": "2026-02-17 16:00:00",
+          "exit_time": "2026-02-19 14:00:00",
+          "entry": 1.35256,
+          "exit": 1.34578,
+          "net": -23.55,
+          "swap": -0.5,
+          "r": -1.029,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-20 16:00:00",
+          "exit_time": "2026-02-20 17:00:00",
+          "entry": 5043.82,
+          "exit": 4994.25,
+          "net": -49.57,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.023,
+          "entry_time": "2026-03-03 12:00:00",
+          "exit_time": "2026-03-09 21:00:00",
+          "entry": 1.3299,
+          "exit": 1.34437,
+          "net": 32.68,
+          "swap": -0.59,
+          "r": 1.453,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-03-05 03:00:00",
+          "exit_time": "2026-03-10 03:00:00",
+          "entry": 5172.65,
+          "exit": 5172.28,
+          "net": 0.98,
+          "swap": 0.6,
+          "r": 0.012,
+          "reason": "BE_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-03-13 17:00:00",
+          "exit_time": "2026-03-25 03:00:00",
+          "entry": 5041.51,
+          "exit": 4563.48,
+          "net": 479.84,
+          "swap": 1.81,
+          "r": 8.038,
+          "reason": "DON_EXIT"
+        }
+      ]
+    },
+    "stress_2x_slip": {
+      "final_equity": 4026.76,
+      "total_ret_pct": 302.7,
+      "cagr_pct": 22.4,
+      "sharpe": 0.9,
+      "max_dd_pct": -38.7,
+      "calmar": 0.58,
+      "trades": 483,
+      "pyr_adds": 0,
+      "wr_pct": 36.4,
+      "pf": 1.41,
+      "worst_r": -1.56,
+      "best_r": 29.11,
+      "total_swap_usd": -639.3,
+      "max_mgn_pct": 0.98,
+      "min_mgn_lvl_pct": 10181.0,
+      "bootstrap_p_vs_zero": 0.0106,
+      "bootstrap_sr_95ci": [
+        0.15,
+        1.54
+      ],
+      "yearly": {
+        "2020": {
+          "ret_pct": 95.8,
+          "max_dd_pct": -20.4,
+          "sharpe": 1.94,
+          "end_eq": 1958.28
+        },
+        "2021": {
+          "ret_pct": 0.9,
+          "max_dd_pct": -7.9,
+          "sharpe": 0.13,
+          "end_eq": 1976.31
+        },
+        "2022": {
+          "ret_pct": -14.2,
+          "max_dd_pct": -23.4,
+          "sharpe": -1.04,
+          "end_eq": 1695.03
+        },
+        "2023": {
+          "ret_pct": 9.8,
+          "max_dd_pct": -11.0,
+          "sharpe": 0.65,
+          "end_eq": 1860.68
+        },
+        "2024": {
+          "ret_pct": 1.3,
+          "max_dd_pct": -12.2,
+          "sharpe": 0.15,
+          "end_eq": 1884.2
+        },
+        "2025": {
+          "ret_pct": 9.3,
+          "max_dd_pct": -18.8,
+          "sharpe": 0.44,
+          "end_eq": 2058.72
+        },
+        "2026": {
+          "ret_pct": 95.6,
+          "max_dd_pct": -15.8,
+          "sharpe": 2.13,
+          "end_eq": 4027.71
+        }
+      },
+      "by_sleeve": {
+        "GBPUSD_H4_MR": {
+          "trades": 220,
+          "wr_pct": 43.6,
+          "net_usd": 264.49,
+          "swap_usd": -114.47,
+          "avg_r": 0.08,
+          "max_r": 3.77,
+          "min_r": -1.14
+        },
+        "GOLD_H1_TREND": {
+          "trades": 263,
+          "wr_pct": 30.4,
+          "net_usd": 2762.3,
+          "swap_usd": -524.84,
+          "avg_r": 0.239,
+          "max_r": 29.11,
+          "min_r": -1.56
+        }
+      },
+      "sleeve_corr": {
+        "GOLD_H1_TREND": {
+          "GOLD_H1_TREND": 1.0,
+          "GBPUSD_H4_MR": 0.016
+        },
+        "GBPUSD_H4_MR": {
+          "GOLD_H1_TREND": 0.016,
+          "GBPUSD_H4_MR": 1.0
+        }
+      },
+      "sample_2026_trades": [
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-06 17:00:00",
+          "exit_time": "2026-01-07 07:00:00",
+          "entry": 4487.67,
+          "exit": 4445.96,
+          "net": -42.41,
+          "swap": -0.7,
+          "r": -1.02,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.061,
+          "entry_time": "2026-01-23 20:00:00",
+          "exit_time": "2026-01-26 00:00:00",
+          "entry": 1.3606,
+          "exit": 1.36817,
+          "net": -46.42,
+          "swap": -0.23,
+          "r": -1.02,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.061,
+          "entry_time": "2026-01-26 04:00:00",
+          "exit_time": "2026-01-27 14:00:00",
+          "entry": 1.36585,
+          "exit": 1.37368,
+          "net": -47.99,
+          "swap": -0.23,
+          "r": -1.019,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-19 02:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4672.92,
+          "exit": 5012.54,
+          "net": 330.58,
+          "swap": -9.04,
+          "r": 5.417,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.056,
+          "entry_time": "2026-01-28 00:00:00",
+          "exit_time": "2026-02-02 16:00:00",
+          "entry": 1.384,
+          "exit": 1.36367,
+          "net": 112.77,
+          "swap": -1.08,
+          "r": 2.332,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.029,
+          "entry_time": "2026-02-05 12:00:00",
+          "exit_time": "2026-02-09 17:00:00",
+          "entry": 1.35673,
+          "exit": 1.3669,
+          "net": 29.28,
+          "swap": -0.21,
+          "r": 1.238,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-11 13:00:00",
+          "exit_time": "2026-02-11 15:00:00",
+          "entry": 5093.3,
+          "exit": 5031.9,
+          "net": -61.4,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.034,
+          "entry_time": "2026-02-17 16:00:00",
+          "exit_time": "2026-02-19 14:00:00",
+          "entry": 1.3526,
+          "exit": 1.34578,
+          "net": -23.72,
+          "swap": -0.5,
+          "r": -1.037,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-20 16:00:00",
+          "exit_time": "2026-02-20 17:00:00",
+          "entry": 5043.9,
+          "exit": 4994.25,
+          "net": -49.65,
+          "swap": 0.0,
+          "r": -1.003,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.023,
+          "entry_time": "2026-03-03 12:00:00",
+          "exit_time": "2026-03-09 21:00:00",
+          "entry": 1.32994,
+          "exit": 1.34432,
+          "net": 32.48,
+          "swap": -0.59,
+          "r": 1.445,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-03-05 04:00:00",
+          "exit_time": "2026-03-10 03:00:00",
+          "entry": 5172.26,
+          "exit": 5171.96,
+          "net": 0.9,
+          "swap": 0.6,
+          "r": 0.012,
+          "reason": "BE_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-03-13 17:00:00",
+          "exit_time": "2026-03-25 03:00:00",
+          "entry": 5041.43,
+          "exit": 4563.55,
+          "net": 479.69,
+          "swap": 1.81,
+          "r": 8.036,
+          "reason": "DON_EXIT"
+        }
+      ]
+    },
+    "swap_free": {
+      "final_equity": 5567.29,
+      "total_ret_pct": 456.7,
+      "cagr_pct": 28.3,
+      "sharpe": 1.07,
+      "max_dd_pct": -35.7,
+      "calmar": 0.79,
+      "trades": 483,
+      "pyr_adds": 0,
+      "wr_pct": 41.4,
+      "pf": 1.47,
+      "worst_r": -1.28,
+      "best_r": 31.23,
+      "total_swap_usd": 0.0,
+      "max_mgn_pct": 0.99,
+      "min_mgn_lvl_pct": 10094.0,
+      "bootstrap_p_vs_zero": 0.0026,
+      "bootstrap_sr_95ci": [
+        0.31,
+        1.71
+      ],
+      "yearly": {
+        "2020": {
+          "ret_pct": 120.9,
+          "max_dd_pct": -18.5,
+          "sharpe": 2.25,
+          "end_eq": 2209.48
+        },
+        "2021": {
+          "ret_pct": 1.2,
+          "max_dd_pct": -12.0,
+          "sharpe": 0.16,
+          "end_eq": 2235.95
+        },
+        "2022": {
+          "ret_pct": -11.7,
+          "max_dd_pct": -22.1,
+          "sharpe": -0.83,
+          "end_eq": 1975.46
+        },
+        "2023": {
+          "ret_pct": 12.0,
+          "max_dd_pct": -13.1,
+          "sharpe": 0.69,
+          "end_eq": 2211.59
+        },
+        "2024": {
+          "ret_pct": 11.3,
+          "max_dd_pct": -17.5,
+          "sharpe": 0.55,
+          "end_eq": 2461.23
+        },
+        "2025": {
+          "ret_pct": 14.4,
+          "max_dd_pct": -16.2,
+          "sharpe": 0.67,
+          "end_eq": 2816.7
+        },
+        "2026": {
+          "ret_pct": 97.7,
+          "max_dd_pct": -12.8,
+          "sharpe": 2.35,
+          "end_eq": 5568.07
+        }
+      },
+      "by_sleeve": {
+        "GBPUSD_H4_MR": {
+          "trades": 220,
+          "wr_pct": 44.1,
+          "net_usd": 655.49,
+          "swap_usd": 0.0,
+          "avg_r": 0.118,
+          "max_r": 3.78,
+          "min_r": -1.01
+        },
+        "GOLD_H1_TREND": {
+          "trades": 263,
+          "wr_pct": 39.2,
+          "net_usd": 3911.71,
+          "swap_usd": 0.0,
+          "avg_r": 0.343,
+          "max_r": 31.23,
+          "min_r": -1.28
+        }
+      },
+      "sleeve_corr": {
+        "GOLD_H1_TREND": {
+          "GOLD_H1_TREND": 1.0,
+          "GBPUSD_H4_MR": 0.031
+        },
+        "GBPUSD_H4_MR": {
+          "GOLD_H1_TREND": 0.031,
+          "GBPUSD_H4_MR": 1.0
+        }
+      },
+      "sample_2026_trades": [
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.013,
+          "entry_time": "2026-01-06 17:00:00",
+          "exit_time": "2026-01-07 07:00:00",
+          "entry": 4487.6,
+          "exit": 4445.96,
+          "net": -54.13,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.081,
+          "entry_time": "2026-01-23 20:00:00",
+          "exit_time": "2026-01-26 00:00:00",
+          "entry": 1.36066,
+          "exit": 1.36817,
+          "net": -60.88,
+          "swap": 0.0,
+          "r": -1.007,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.08,
+          "entry_time": "2026-01-26 04:00:00",
+          "exit_time": "2026-01-27 14:00:00",
+          "entry": 1.36591,
+          "exit": 1.37368,
+          "net": -62.19,
+          "swap": 0.0,
+          "r": -1.007,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-19 02:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4672.85,
+          "exit": 5012.61,
+          "net": 339.77,
+          "swap": 0.0,
+          "r": 5.568,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.072,
+          "entry_time": "2026-01-28 00:00:00",
+          "exit_time": "2026-02-02 16:00:00",
+          "entry": 1.38413,
+          "exit": 1.36361,
+          "net": 147.7,
+          "swap": 0.0,
+          "r": 2.376,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.076,
+          "entry_time": "2026-02-05 12:00:00",
+          "exit_time": "2026-02-09 17:00:00",
+          "entry": 1.35669,
+          "exit": 1.36695,
+          "net": 78.01,
+          "swap": 0.0,
+          "r": 1.259,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-11 13:00:00",
+          "exit_time": "2026-02-11 15:00:00",
+          "entry": 5093.23,
+          "exit": 5031.9,
+          "net": -61.33,
+          "swap": 0.0,
+          "r": -1.001,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.093,
+          "entry_time": "2026-02-17 16:00:00",
+          "exit_time": "2026-02-19 14:00:00",
+          "entry": 1.35256,
+          "exit": 1.34578,
+          "net": -63.05,
+          "swap": 0.0,
+          "r": -1.007,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.012,
+          "entry_time": "2026-02-20 16:00:00",
+          "exit_time": "2026-02-20 17:00:00",
+          "entry": 5043.82,
+          "exit": 4994.25,
+          "net": -59.49,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.061,
+          "entry_time": "2026-03-03 12:00:00",
+          "exit_time": "2026-03-09 21:00:00",
+          "entry": 1.3299,
+          "exit": 1.34437,
+          "net": 88.24,
+          "swap": 0.0,
+          "r": 1.48,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-03-04 12:00:00",
+          "exit_time": "2026-03-10 16:00:00",
+          "entry": 5182.07,
+          "exit": 5205.62,
+          "net": -23.56,
+          "swap": 0.0,
+          "r": -0.221,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-03-13 17:00:00",
+          "exit_time": "2026-03-25 03:00:00",
+          "entry": 5041.51,
+          "exit": 4563.48,
+          "net": 478.03,
+          "swap": 0.0,
+          "r": 8.008,
+          "reason": "DON_EXIT"
+        }
+      ]
+    }
+  },
+  "P2_DUAL_GOLD_H1_GBPUSD_MR_2pct_PYR": {
+    "full_xm": {
+      "final_equity": 3555.03,
+      "total_ret_pct": 255.5,
+      "cagr_pct": 20.2,
+      "sharpe": 0.59,
+      "max_dd_pct": -66.3,
+      "calmar": 0.3,
+      "trades": 760,
+      "pyr_adds": 279,
+      "wr_pct": 33.8,
+      "pf": 1.27,
+      "worst_r": -1.88,
+      "best_r": 29.13,
+      "total_swap_usd": -901.1,
+      "max_mgn_pct": 1.43,
+      "min_mgn_lvl_pct": 6984.0,
+      "bootstrap_p_vs_zero": 0.0716,
+      "bootstrap_sr_95ci": [
+        -0.19,
+        1.21
+      ],
+      "yearly": {
+        "2020": {
+          "ret_pct": 91.2,
+          "max_dd_pct": -22.8,
+          "sharpe": 1.56,
+          "end_eq": 1912.25
+        },
+        "2021": {
+          "ret_pct": -12.1,
+          "max_dd_pct": -18.0,
+          "sharpe": -0.45,
+          "end_eq": 1680.85
+        },
+        "2022": {
+          "ret_pct": -23.1,
+          "max_dd_pct": -35.6,
+          "sharpe": -0.82,
+          "end_eq": 1292.38
+        },
+        "2023": {
+          "ret_pct": 28.8,
+          "max_dd_pct": -20.0,
+          "sharpe": 0.93,
+          "end_eq": 1664.63
+        },
+        "2024": {
+          "ret_pct": -8.7,
+          "max_dd_pct": -25.6,
+          "sharpe": -0.15,
+          "end_eq": 1519.73
+        },
+        "2025": {
+          "ret_pct": -16.7,
+          "max_dd_pct": -56.7,
+          "sharpe": 0.13,
+          "end_eq": 1265.61
+        },
+        "2026": {
+          "ret_pct": 180.9,
+          "max_dd_pct": -43.3,
+          "sharpe": 1.71,
+          "end_eq": 3555.69
+        }
+      },
+      "by_sleeve": {
+        "GBPUSD_H4_MR": {
+          "trades": 220,
+          "wr_pct": 44.1,
+          "net_usd": 368.1,
+          "swap_usd": -74.0,
+          "avg_r": 0.1,
+          "max_r": 3.77,
+          "min_r": -1.14
+        },
+        "GOLD_H1_TREND": {
+          "trades": 540,
+          "wr_pct": 29.6,
+          "net_usd": 2186.94,
+          "swap_usd": -827.44,
+          "avg_r": 0.213,
+          "max_r": 29.13,
+          "min_r": -1.88
+        }
+      },
+      "sleeve_corr": {
+        "GOLD_H1_TREND": {
+          "GOLD_H1_TREND": 1.0,
+          "GBPUSD_H4_MR": 0.008
+        },
+        "GBPUSD_H4_MR": {
+          "GOLD_H1_TREND": 0.008,
+          "GBPUSD_H4_MR": 1.0
+        }
+      },
+      "sample_2026_trades": [
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-06 17:00:00",
+          "exit_time": "2026-01-07 07:00:00",
+          "entry": 4487.6,
+          "exit": 4445.96,
+          "net": -42.33,
+          "swap": -0.7,
+          "r": -1.019,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 3,
+          "lots": 0.01,
+          "entry_time": "2026-01-21 04:00:00",
+          "exit_time": "2026-01-21 21:00:00",
+          "entry": 4835.71,
+          "exit": 4788.0,
+          "net": -47.71,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 3,
+          "lots": 0.01,
+          "entry_time": "2026-01-23 07:00:00",
+          "exit_time": "2026-01-23 11:00:00",
+          "entry": 4956.57,
+          "exit": 4899.89,
+          "net": -56.69,
+          "swap": 0.0,
+          "r": -1.001,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.021,
+          "entry_time": "2026-01-23 20:00:00",
+          "exit_time": "2026-01-26 00:00:00",
+          "entry": 1.36066,
+          "exit": 1.36817,
+          "net": -15.86,
+          "swap": -0.08,
+          "r": -1.013,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.024,
+          "entry_time": "2026-01-26 04:00:00",
+          "exit_time": "2026-01-27 14:00:00",
+          "entry": 1.36591,
+          "exit": 1.37368,
+          "net": -18.75,
+          "swap": -0.09,
+          "r": -1.012,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 3,
+          "lots": 0.01,
+          "entry_time": "2026-01-23 19:00:00",
+          "exit_time": "2026-01-30 11:00:00",
+          "entry": 4980.86,
+          "exit": 4981.08,
+          "net": -4.64,
+          "swap": -4.87,
+          "r": -0.08,
+          "reason": "BE_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-19 15:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4671.94,
+          "exit": 5012.61,
+          "net": 331.64,
+          "swap": -9.04,
+          "r": 7.784,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 2,
+          "lots": 0.01,
+          "entry_time": "2026-01-20 16:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4737.43,
+          "exit": 5012.61,
+          "net": 266.85,
+          "swap": -8.34,
+          "r": 7.448,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.051,
+          "entry_time": "2026-01-28 00:00:00",
+          "exit_time": "2026-02-02 16:00:00",
+          "entry": 1.38413,
+          "exit": 1.36361,
+          "net": 103.64,
+          "swap": -0.98,
+          "r": 2.354,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.021,
+          "entry_time": "2026-02-05 12:00:00",
+          "exit_time": "2026-02-09 17:00:00",
+          "entry": 1.35669,
+          "exit": 1.36695,
+          "net": 21.4,
+          "swap": -0.15,
+          "r": 1.25,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-11 13:00:00",
+          "exit_time": "2026-02-11 15:00:00",
+          "entry": 5093.23,
+          "exit": 5031.9,
+          "net": -61.33,
+          "swap": 0.0,
+          "r": -1.001,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.025,
+          "entry_time": "2026-02-17 16:00:00",
+          "exit_time": "2026-02-19 14:00:00",
+          "entry": 1.35256,
+          "exit": 1.34578,
+          "net": -17.32,
+          "swap": -0.37,
+          "r": -1.029,
+          "reason": "HARD_SL"
+        }
+      ]
+    },
+    "stress_2x_slip": {
+      "final_equity": 3470.52,
+      "total_ret_pct": 247.1,
+      "cagr_pct": 19.8,
+      "sharpe": 0.58,
+      "max_dd_pct": -69.1,
+      "calmar": 0.29,
+      "trades": 754,
+      "pyr_adds": 273,
+      "wr_pct": 33.8,
+      "pf": 1.27,
+      "worst_r": -1.88,
+      "best_r": 29.11,
+      "total_swap_usd": -876.9,
+      "max_mgn_pct": 1.58,
+      "min_mgn_lvl_pct": 6309.0,
+      "bootstrap_p_vs_zero": 0.0752,
+      "bootstrap_sr_95ci": [
+        -0.2,
+        1.2
+      ],
+      "yearly": {
+        "2020": {
+          "ret_pct": 85.6,
+          "max_dd_pct": -22.6,
+          "sharpe": 1.5,
+          "end_eq": 1856.14
+        },
+        "2021": {
+          "ret_pct": -13.8,
+          "max_dd_pct": -19.1,
+          "sharpe": -0.54,
+          "end_eq": 1599.58
+        },
+        "2022": {
+          "ret_pct": -23.7,
+          "max_dd_pct": -36.8,
+          "sharpe": -0.8,
+          "end_eq": 1220.77
+        },
+        "2023": {
+          "ret_pct": 29.1,
+          "max_dd_pct": -21.1,
+          "sharpe": 0.91,
+          "end_eq": 1575.87
+        },
+        "2024": {
+          "ret_pct": -10.6,
+          "max_dd_pct": -26.9,
+          "sharpe": -0.19,
+          "end_eq": 1409.0
+        },
+        "2025": {
+          "ret_pct": -14.3,
+          "max_dd_pct": -58.8,
+          "sharpe": 0.18,
+          "end_eq": 1208.01
+        },
+        "2026": {
+          "ret_pct": 187.4,
+          "max_dd_pct": -43.3,
+          "sharpe": 1.73,
+          "end_eq": 3471.53
+        }
+      },
+      "by_sleeve": {
+        "GBPUSD_H4_MR": {
+          "trades": 220,
+          "wr_pct": 43.6,
+          "net_usd": 274.3,
+          "swap_usd": -70.5,
+          "avg_r": 0.08,
+          "max_r": 3.77,
+          "min_r": -1.14
+        },
+        "GOLD_H1_TREND": {
+          "trades": 534,
+          "wr_pct": 29.8,
+          "net_usd": 2196.1,
+          "swap_usd": -806.74,
+          "avg_r": 0.216,
+          "max_r": 29.11,
+          "min_r": -1.88
+        }
+      },
+      "sleeve_corr": {
+        "GOLD_H1_TREND": {
+          "GOLD_H1_TREND": 1.0,
+          "GBPUSD_H4_MR": 0.005
+        },
+        "GBPUSD_H4_MR": {
+          "GOLD_H1_TREND": 0.005,
+          "GBPUSD_H4_MR": 1.0
+        }
+      },
+      "sample_2026_trades": [
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-06 17:00:00",
+          "exit_time": "2026-01-07 07:00:00",
+          "entry": 4487.67,
+          "exit": 4445.96,
+          "net": -42.41,
+          "swap": -0.7,
+          "r": -1.02,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 3,
+          "lots": 0.01,
+          "entry_time": "2026-01-21 03:00:00",
+          "exit_time": "2026-01-21 21:00:00",
+          "entry": 4784.94,
+          "exit": 4785.1,
+          "net": 0.16,
+          "swap": 0.0,
+          "r": 0.004,
+          "reason": "BE_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 3,
+          "lots": 0.01,
+          "entry_time": "2026-01-23 07:00:00",
+          "exit_time": "2026-01-23 11:00:00",
+          "entry": 4956.65,
+          "exit": 4899.89,
+          "net": -56.76,
+          "swap": 0.0,
+          "r": -1.003,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.021,
+          "entry_time": "2026-01-23 20:00:00",
+          "exit_time": "2026-01-26 00:00:00",
+          "entry": 1.3606,
+          "exit": 1.36817,
+          "net": -15.98,
+          "swap": -0.08,
+          "r": -1.02,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.024,
+          "entry_time": "2026-01-26 04:00:00",
+          "exit_time": "2026-01-27 14:00:00",
+          "entry": 1.36585,
+          "exit": 1.37368,
+          "net": -18.88,
+          "swap": -0.09,
+          "r": -1.019,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 3,
+          "lots": 0.01,
+          "entry_time": "2026-01-23 19:00:00",
+          "exit_time": "2026-01-30 11:00:00",
+          "entry": 4980.95,
+          "exit": 4981.1,
+          "net": -4.71,
+          "swap": -4.87,
+          "r": -0.081,
+          "reason": "BE_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-19 17:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4667.01,
+          "exit": 5012.54,
+          "net": 336.5,
+          "swap": -9.04,
+          "r": 8.442,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 2,
+          "lots": 0.01,
+          "entry_time": "2026-01-20 11:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4729.65,
+          "exit": 5012.54,
+          "net": 274.55,
+          "swap": -8.34,
+          "r": 7.839,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.051,
+          "entry_time": "2026-01-28 00:00:00",
+          "exit_time": "2026-02-02 16:00:00",
+          "entry": 1.384,
+          "exit": 1.36367,
+          "net": 102.7,
+          "swap": -0.98,
+          "r": 2.332,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.021,
+          "entry_time": "2026-02-05 12:00:00",
+          "exit_time": "2026-02-09 17:00:00",
+          "entry": 1.35673,
+          "exit": 1.3669,
+          "net": 21.2,
+          "swap": -0.15,
+          "r": 1.238,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-11 13:00:00",
+          "exit_time": "2026-02-11 15:00:00",
+          "entry": 5093.3,
+          "exit": 5031.9,
+          "net": -61.4,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.025,
+          "entry_time": "2026-02-17 16:00:00",
+          "exit_time": "2026-02-19 14:00:00",
+          "entry": 1.3526,
+          "exit": 1.34578,
+          "net": -17.44,
+          "swap": -0.37,
+          "r": -1.037,
+          "reason": "HARD_SL"
+        }
+      ]
+    },
+    "swap_free": {
+      "final_equity": 4717.78,
+      "total_ret_pct": 371.8,
+      "cagr_pct": 25.2,
+      "sharpe": 0.73,
+      "max_dd_pct": -50.2,
+      "calmar": 0.5,
+      "trades": 760,
+      "pyr_adds": 277,
+      "wr_pct": 40.4,
+      "pf": 1.32,
+      "worst_r": -1.63,
+      "best_r": 31.23,
+      "total_swap_usd": 0.0,
+      "max_mgn_pct": 1.12,
+      "min_mgn_lvl_pct": 8931.0,
+      "bootstrap_p_vs_zero": 0.0358,
+      "bootstrap_sr_95ci": [
+        -0.04,
+        1.35
+      ],
+      "yearly": {
+        "2020": {
+          "ret_pct": 116.3,
+          "max_dd_pct": -21.9,
+          "sharpe": 1.84,
+          "end_eq": 2163.23
+        },
+        "2021": {
+          "ret_pct": -4.3,
+          "max_dd_pct": -15.3,
+          "sharpe": -0.1,
+          "end_eq": 2069.37
+        },
+        "2022": {
+          "ret_pct": -20.3,
+          "max_dd_pct": -32.5,
+          "sharpe": -0.86,
+          "end_eq": 1648.75
+        },
+        "2023": {
+          "ret_pct": 34.9,
+          "max_dd_pct": -15.2,
+          "sharpe": 1.13,
+          "end_eq": 2223.37
+        },
+        "2024": {
+          "ret_pct": -0.2,
+          "max_dd_pct": -21.3,
+          "sharpe": 0.15,
+          "end_eq": 2219.42
+        },
+        "2025": {
+          "ret_pct": -4.0,
+          "max_dd_pct": -42.8,
+          "sharpe": 0.17,
+          "end_eq": 2130.53
+        },
+        "2026": {
+          "ret_pct": 121.5,
+          "max_dd_pct": -32.8,
+          "sharpe": 1.65,
+          "end_eq": 4718.55
+        }
+      },
+      "by_sleeve": {
+        "GBPUSD_H4_MR": {
+          "trades": 220,
+          "wr_pct": 44.1,
+          "net_usd": 703.19,
+          "swap_usd": 0.0,
+          "avg_r": 0.118,
+          "max_r": 3.78,
+          "min_r": -1.01
+        },
+        "GOLD_H1_TREND": {
+          "trades": 540,
+          "wr_pct": 38.9,
+          "net_usd": 3014.65,
+          "swap_usd": 0.0,
+          "avg_r": 0.307,
+          "max_r": 31.23,
+          "min_r": -1.63
+        }
+      },
+      "sleeve_corr": {
+        "GOLD_H1_TREND": {
+          "GOLD_H1_TREND": 1.0,
+          "GBPUSD_H4_MR": 0.011
+        },
+        "GBPUSD_H4_MR": {
+          "GOLD_H1_TREND": 0.011,
+          "GBPUSD_H4_MR": 1.0
+        }
+      },
+      "sample_2026_trades": [
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-06 17:00:00",
+          "exit_time": "2026-01-07 07:00:00",
+          "entry": 4487.6,
+          "exit": 4445.96,
+          "net": -41.64,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 2,
+          "lots": 0.01,
+          "entry_time": "2026-01-21 02:00:00",
+          "exit_time": "2026-01-21 21:00:00",
+          "entry": 4775.93,
+          "exit": 4776.16,
+          "net": 0.24,
+          "swap": 0.0,
+          "r": 0.006,
+          "reason": "BE_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 3,
+          "lots": 0.01,
+          "entry_time": "2026-01-21 04:00:00",
+          "exit_time": "2026-01-21 21:00:00",
+          "entry": 4835.71,
+          "exit": 4788.0,
+          "net": -47.71,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.068,
+          "entry_time": "2026-01-23 20:00:00",
+          "exit_time": "2026-01-26 00:00:00",
+          "entry": 1.36066,
+          "exit": 1.36817,
+          "net": -51.11,
+          "swap": 0.0,
+          "r": -1.007,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.072,
+          "entry_time": "2026-01-26 04:00:00",
+          "exit_time": "2026-01-27 14:00:00",
+          "entry": 1.36591,
+          "exit": 1.37368,
+          "net": -55.97,
+          "swap": 0.0,
+          "r": -1.007,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-19 02:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4672.85,
+          "exit": 5012.61,
+          "net": 339.77,
+          "swap": 0.0,
+          "r": 5.568,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 2,
+          "lots": 0.01,
+          "entry_time": "2026-01-22 07:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4797.35,
+          "exit": 5012.61,
+          "net": 215.27,
+          "swap": 0.0,
+          "r": 2.901,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 3,
+          "lots": 0.01,
+          "entry_time": "2026-01-22 21:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4916.19,
+          "exit": 5012.61,
+          "net": 96.43,
+          "swap": 0.0,
+          "r": 1.534,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.071,
+          "entry_time": "2026-01-28 00:00:00",
+          "exit_time": "2026-02-02 16:00:00",
+          "entry": 1.38413,
+          "exit": 1.36361,
+          "net": 145.65,
+          "swap": 0.0,
+          "r": 2.376,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.033,
+          "entry_time": "2026-02-05 12:00:00",
+          "exit_time": "2026-02-09 17:00:00",
+          "entry": 1.35669,
+          "exit": 1.36695,
+          "net": 33.87,
+          "swap": 0.0,
+          "r": 1.259,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-11 13:00:00",
+          "exit_time": "2026-02-11 15:00:00",
+          "entry": 5093.23,
+          "exit": 5031.9,
+          "net": -61.33,
+          "swap": 0.0,
+          "r": -1.001,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.04,
+          "entry_time": "2026-02-17 16:00:00",
+          "exit_time": "2026-02-19 14:00:00",
+          "entry": 1.35256,
+          "exit": 1.34578,
+          "net": -27.12,
+          "swap": 0.0,
+          "r": -1.007,
+          "reason": "HARD_SL"
+        }
+      ]
+    }
+  },
+  "P3_TRI_GOLD_GBPUSD_US100LongMR_2pct": {
+    "full_xm": {
+      "final_equity": 4372.77,
+      "total_ret_pct": 337.3,
+      "cagr_pct": 23.9,
+      "sharpe": 0.92,
+      "max_dd_pct": -44.9,
+      "calmar": 0.53,
+      "trades": 583,
+      "pyr_adds": 0,
+      "wr_pct": 36.7,
+      "pf": 1.37,
+      "worst_r": -1.55,
+      "best_r": 29.13,
+      "total_swap_usd": -622.4,
+      "max_mgn_pct": 0.98,
+      "min_mgn_lvl_pct": 10175.0,
+      "bootstrap_p_vs_zero": 0.0078,
+      "bootstrap_sr_95ci": [
+        0.17,
+        1.58
+      ],
+      "yearly": {
+        "2020": {
+          "ret_pct": 84.7,
+          "max_dd_pct": -21.6,
+          "sharpe": 1.76,
+          "end_eq": 1846.81
+        },
+        "2021": {
+          "ret_pct": 3.1,
+          "max_dd_pct": -13.0,
+          "sharpe": 0.26,
+          "end_eq": 1903.92
+        },
+        "2022": {
+          "ret_pct": -21.3,
+          "max_dd_pct": -33.3,
+          "sharpe": -1.15,
+          "end_eq": 1497.52
+        },
+        "2023": {
+          "ret_pct": 13.8,
+          "max_dd_pct": -11.0,
+          "sharpe": 0.86,
+          "end_eq": 1704.86
+        },
+        "2024": {
+          "ret_pct": 4.1,
+          "max_dd_pct": -11.1,
+          "sharpe": 0.35,
+          "end_eq": 1774.64
+        },
+        "2025": {
+          "ret_pct": 26.2,
+          "max_dd_pct": -16.0,
+          "sharpe": 0.9,
+          "end_eq": 2239.69
+        },
+        "2026": {
+          "ret_pct": 95.3,
+          "max_dd_pct": -15.8,
+          "sharpe": 2.2,
+          "end_eq": 4373.4
+        }
+      },
+      "by_sleeve": {
+        "GBPUSD_H4_MR": {
+          "trades": 220,
+          "wr_pct": 44.1,
+          "net_usd": 447.24,
+          "swap_usd": -115.6,
+          "avg_r": 0.1,
+          "max_r": 3.77,
+          "min_r": -1.14
+        },
+        "GOLD_H1_TREND": {
+          "trades": 263,
+          "wr_pct": 30.0,
+          "net_usd": 2802.93,
+          "swap_usd": -505.7,
+          "avg_r": 0.245,
+          "max_r": 29.13,
+          "min_r": -1.55
+        },
+        "US100_H4_MR_LONG": {
+          "trades": 100,
+          "wr_pct": 38.0,
+          "net_usd": 122.7,
+          "swap_usd": -1.02,
+          "avg_r": 0.001,
+          "max_r": 2.64,
+          "min_r": -1.2
+        }
+      },
+      "sleeve_corr": {
+        "GOLD_H1_TREND": {
+          "GOLD_H1_TREND": 1.0,
+          "GBPUSD_H4_MR": 0.015,
+          "US100_H4_MR_LONG": -0.001
+        },
+        "GBPUSD_H4_MR": {
+          "GOLD_H1_TREND": 0.015,
+          "GBPUSD_H4_MR": 1.0,
+          "US100_H4_MR_LONG": -0.038
+        },
+        "US100_H4_MR_LONG": {
+          "GOLD_H1_TREND": -0.001,
+          "GBPUSD_H4_MR": -0.038,
+          "US100_H4_MR_LONG": 1.0
+        }
+      },
+      "sample_2026_trades": [
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-06 17:00:00",
+          "exit_time": "2026-01-07 07:00:00",
+          "entry": 4487.6,
+          "exit": 4445.96,
+          "net": -42.33,
+          "swap": -0.7,
+          "r": -1.019,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.066,
+          "entry_time": "2026-01-23 20:00:00",
+          "exit_time": "2026-01-26 00:00:00",
+          "entry": 1.36066,
+          "exit": 1.36817,
+          "net": -49.86,
+          "swap": -0.25,
+          "r": -1.013,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.065,
+          "entry_time": "2026-01-26 04:00:00",
+          "exit_time": "2026-01-27 14:00:00",
+          "entry": 1.36591,
+          "exit": 1.37368,
+          "net": -50.78,
+          "swap": -0.25,
+          "r": -1.012,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-19 02:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4672.85,
+          "exit": 5012.61,
+          "net": 330.73,
+          "swap": -9.04,
+          "r": 5.42,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.06,
+          "entry_time": "2026-01-28 00:00:00",
+          "exit_time": "2026-02-02 16:00:00",
+          "entry": 1.38413,
+          "exit": 1.36361,
+          "net": 121.93,
+          "swap": -1.15,
+          "r": 2.354,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "US100_H4_MR_LONG",
+          "symbol": "US100Cash",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.1,
+          "entry_time": "2026-02-04 20:00:00",
+          "exit_time": "2026-02-05 23:00:00",
+          "entry": 24772.91,
+          "exit": 24332.97,
+          "net": -44.01,
+          "swap": -0.01,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.062,
+          "entry_time": "2026-02-05 12:00:00",
+          "exit_time": "2026-02-09 17:00:00",
+          "entry": 1.35669,
+          "exit": 1.36695,
+          "net": 63.19,
+          "swap": -0.45,
+          "r": 1.25,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-11 13:00:00",
+          "exit_time": "2026-02-11 15:00:00",
+          "entry": 5093.23,
+          "exit": 5031.9,
+          "net": -61.33,
+          "swap": 0.0,
+          "r": -1.001,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.037,
+          "entry_time": "2026-02-17 16:00:00",
+          "exit_time": "2026-02-19 14:00:00",
+          "entry": 1.35256,
+          "exit": 1.34578,
+          "net": -25.63,
+          "swap": -0.54,
+          "r": -1.029,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-20 16:00:00",
+          "exit_time": "2026-02-20 17:00:00",
+          "entry": 5043.82,
+          "exit": 4994.25,
+          "net": -49.57,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.024,
+          "entry_time": "2026-03-03 12:00:00",
+          "exit_time": "2026-03-09 21:00:00",
+          "entry": 1.3299,
+          "exit": 1.34437,
+          "net": 34.1,
+          "swap": -0.61,
+          "r": 1.453,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-03-05 01:00:00",
+          "exit_time": "2026-03-10 16:00:00",
+          "entry": 5146.03,
+          "exit": 5205.62,
+          "net": -58.99,
+          "swap": 0.6,
+          "r": -0.701,
+          "reason": "DON_EXIT"
+        }
+      ]
+    },
+    "stress_2x_slip": {
+      "final_equity": 4101.48,
+      "total_ret_pct": 310.1,
+      "cagr_pct": 22.7,
+      "sharpe": 0.89,
+      "max_dd_pct": -45.4,
+      "calmar": 0.5,
+      "trades": 583,
+      "pyr_adds": 0,
+      "wr_pct": 36.5,
+      "pf": 1.35,
+      "worst_r": -1.56,
+      "best_r": 29.11,
+      "total_swap_usd": -601.7,
+      "max_mgn_pct": 0.98,
+      "min_mgn_lvl_pct": 10184.0,
+      "bootstrap_p_vs_zero": 0.0098,
+      "bootstrap_sr_95ci": [
+        0.13,
+        1.54
+      ],
+      "yearly": {
+        "2020": {
+          "ret_pct": 80.8,
+          "max_dd_pct": -21.6,
+          "sharpe": 1.73,
+          "end_eq": 1807.63
+        },
+        "2021": {
+          "ret_pct": 3.1,
+          "max_dd_pct": -13.2,
+          "sharpe": 0.26,
+          "end_eq": 1863.12
+        },
+        "2022": {
+          "ret_pct": -21.4,
+          "max_dd_pct": -33.6,
+          "sharpe": -1.13,
+          "end_eq": 1465.3
+        },
+        "2023": {
+          "ret_pct": 13.8,
+          "max_dd_pct": -11.1,
+          "sharpe": 0.85,
+          "end_eq": 1667.74
+        },
+        "2024": {
+          "ret_pct": 4.0,
+          "max_dd_pct": -11.4,
+          "sharpe": 0.34,
+          "end_eq": 1734.09
+        },
+        "2025": {
+          "ret_pct": 26.4,
+          "max_dd_pct": -16.5,
+          "sharpe": 0.89,
+          "end_eq": 2191.56
+        },
+        "2026": {
+          "ret_pct": 87.2,
+          "max_dd_pct": -15.5,
+          "sharpe": 2.05,
+          "end_eq": 4102.47
+        }
+      },
+      "by_sleeve": {
+        "GBPUSD_H4_MR": {
+          "trades": 220,
+          "wr_pct": 43.6,
+          "net_usd": 248.59,
+          "swap_usd": -110.14,
+          "avg_r": 0.08,
+          "max_r": 3.77,
+          "min_r": -1.14
+        },
+        "GOLD_H1_TREND": {
+          "trades": 263,
+          "wr_pct": 30.0,
+          "net_usd": 2722.52,
+          "swap_usd": -490.46,
+          "avg_r": 0.238,
+          "max_r": 29.11,
+          "min_r": -1.56
+        },
+        "US100_H4_MR_LONG": {
+          "trades": 100,
+          "wr_pct": 38.0,
+          "net_usd": 130.38,
+          "swap_usd": -1.01,
+          "avg_r": -0.002,
+          "max_r": 2.64,
+          "min_r": -1.2
+        }
+      },
+      "sleeve_corr": {
+        "GOLD_H1_TREND": {
+          "GOLD_H1_TREND": 1.0,
+          "GBPUSD_H4_MR": 0.013,
+          "US100_H4_MR_LONG": 0.002
+        },
+        "GBPUSD_H4_MR": {
+          "GOLD_H1_TREND": 0.013,
+          "GBPUSD_H4_MR": 1.0,
+          "US100_H4_MR_LONG": -0.037
+        },
+        "US100_H4_MR_LONG": {
+          "GOLD_H1_TREND": 0.002,
+          "GBPUSD_H4_MR": -0.037,
+          "US100_H4_MR_LONG": 1.0
+        }
+      },
+      "sample_2026_trades": [
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-06 17:00:00",
+          "exit_time": "2026-01-07 07:00:00",
+          "entry": 4487.67,
+          "exit": 4445.96,
+          "net": -42.41,
+          "swap": -0.7,
+          "r": -1.02,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.065,
+          "entry_time": "2026-01-23 20:00:00",
+          "exit_time": "2026-01-26 00:00:00",
+          "entry": 1.3606,
+          "exit": 1.36817,
+          "net": -49.46,
+          "swap": -0.25,
+          "r": -1.02,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.064,
+          "entry_time": "2026-01-26 04:00:00",
+          "exit_time": "2026-01-27 14:00:00",
+          "entry": 1.36585,
+          "exit": 1.37368,
+          "net": -50.35,
+          "swap": -0.25,
+          "r": -1.019,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-19 02:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4672.92,
+          "exit": 5012.54,
+          "net": 330.58,
+          "swap": -9.04,
+          "r": 5.417,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.059,
+          "entry_time": "2026-01-28 00:00:00",
+          "exit_time": "2026-02-02 16:00:00",
+          "entry": 1.384,
+          "exit": 1.36367,
+          "net": 118.81,
+          "swap": -1.13,
+          "r": 2.332,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "US100_H4_MR_LONG",
+          "symbol": "US100Cash",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.1,
+          "entry_time": "2026-02-04 20:00:00",
+          "exit_time": "2026-02-05 23:00:00",
+          "entry": 24773.51,
+          "exit": 24332.97,
+          "net": -44.07,
+          "swap": -0.01,
+          "r": -1.003,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.061,
+          "entry_time": "2026-02-05 12:00:00",
+          "exit_time": "2026-02-09 17:00:00",
+          "entry": 1.35673,
+          "exit": 1.3669,
+          "net": 61.59,
+          "swap": -0.45,
+          "r": 1.238,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-11 13:00:00",
+          "exit_time": "2026-02-11 15:00:00",
+          "entry": 5093.3,
+          "exit": 5031.9,
+          "net": -61.4,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.036,
+          "entry_time": "2026-02-17 16:00:00",
+          "exit_time": "2026-02-19 14:00:00",
+          "entry": 1.3526,
+          "exit": 1.34578,
+          "net": -25.11,
+          "swap": -0.53,
+          "r": -1.037,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-20 16:00:00",
+          "exit_time": "2026-02-20 17:00:00",
+          "entry": 5043.9,
+          "exit": 4994.25,
+          "net": -49.65,
+          "swap": 0.0,
+          "r": -1.003,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.024,
+          "entry_time": "2026-03-03 12:00:00",
+          "exit_time": "2026-03-09 21:00:00",
+          "entry": 1.32994,
+          "exit": 1.34432,
+          "net": 33.9,
+          "swap": -0.61,
+          "r": 1.445,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-03-05 02:00:00",
+          "exit_time": "2026-03-10 16:00:00",
+          "entry": 5164.86,
+          "exit": 5205.7,
+          "net": -40.24,
+          "swap": 0.6,
+          "r": -0.487,
+          "reason": "DON_EXIT"
+        }
+      ]
+    },
+    "swap_free": {
+      "final_equity": 5280.49,
+      "total_ret_pct": 428.0,
+      "cagr_pct": 27.3,
+      "sharpe": 1.05,
+      "max_dd_pct": -41.2,
+      "calmar": 0.66,
+      "trades": 584,
+      "pyr_adds": 0,
+      "wr_pct": 40.9,
+      "pf": 1.39,
+      "worst_r": -1.28,
+      "best_r": 31.23,
+      "total_swap_usd": 0.0,
+      "max_mgn_pct": 1.01,
+      "min_mgn_lvl_pct": 9881.0,
+      "bootstrap_p_vs_zero": 0.0036,
+      "bootstrap_sr_95ci": [
+        0.28,
+        1.7
+      ],
+      "yearly": {
+        "2020": {
+          "ret_pct": 117.8,
+          "max_dd_pct": -20.4,
+          "sharpe": 2.17,
+          "end_eq": 2177.55
+        },
+        "2021": {
+          "ret_pct": 7.9,
+          "max_dd_pct": -10.8,
+          "sharpe": 0.5,
+          "end_eq": 2348.89
+        },
+        "2022": {
+          "ret_pct": -21.4,
+          "max_dd_pct": -33.1,
+          "sharpe": -1.27,
+          "end_eq": 1845.13
+        },
+        "2023": {
+          "ret_pct": 17.6,
+          "max_dd_pct": -9.7,
+          "sharpe": 1.04,
+          "end_eq": 2170.51
+        },
+        "2024": {
+          "ret_pct": -1.3,
+          "max_dd_pct": -12.0,
+          "sharpe": 0.04,
+          "end_eq": 2141.49
+        },
+        "2025": {
+          "ret_pct": 31.3,
+          "max_dd_pct": -14.5,
+          "sharpe": 1.11,
+          "end_eq": 2812.3
+        },
+        "2026": {
+          "ret_pct": 87.8,
+          "max_dd_pct": -15.9,
+          "sharpe": 2.23,
+          "end_eq": 5281.24
+        }
+      },
+      "by_sleeve": {
+        "GBPUSD_H4_MR": {
+          "trades": 219,
+          "wr_pct": 43.8,
+          "net_usd": 563.71,
+          "swap_usd": 0.0,
+          "avg_r": 0.11,
+          "max_r": 3.78,
+          "min_r": -1.01
+        },
+        "GOLD_H1_TREND": {
+          "trades": 263,
+          "wr_pct": 39.2,
+          "net_usd": 3420.02,
+          "swap_usd": 0.0,
+          "avg_r": 0.343,
+          "max_r": 31.23,
+          "min_r": -1.28
+        },
+        "US100_H4_MR_LONG": {
+          "trades": 102,
+          "wr_pct": 39.2,
+          "net_usd": 296.5,
+          "swap_usd": 0.0,
+          "avg_r": 0.045,
+          "max_r": 2.74,
+          "min_r": -1.2
+        }
+      },
+      "sleeve_corr": {
+        "GOLD_H1_TREND": {
+          "GOLD_H1_TREND": 1.0,
+          "GBPUSD_H4_MR": 0.016,
+          "US100_H4_MR_LONG": -0.014
+        },
+        "GBPUSD_H4_MR": {
+          "GOLD_H1_TREND": 0.016,
+          "GBPUSD_H4_MR": 1.0,
+          "US100_H4_MR_LONG": -0.032
+        },
+        "US100_H4_MR_LONG": {
+          "GOLD_H1_TREND": -0.014,
+          "GBPUSD_H4_MR": -0.032,
+          "US100_H4_MR_LONG": 1.0
+        }
+      },
+      "sample_2026_trades": [
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.013,
+          "entry_time": "2026-01-06 17:00:00",
+          "exit_time": "2026-01-07 07:00:00",
+          "entry": 4487.6,
+          "exit": 4445.96,
+          "net": -54.13,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.081,
+          "entry_time": "2026-01-23 20:00:00",
+          "exit_time": "2026-01-26 00:00:00",
+          "entry": 1.36066,
+          "exit": 1.36817,
+          "net": -60.88,
+          "swap": 0.0,
+          "r": -1.007,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.08,
+          "entry_time": "2026-01-26 04:00:00",
+          "exit_time": "2026-01-27 14:00:00",
+          "entry": 1.36591,
+          "exit": 1.37368,
+          "net": -62.19,
+          "swap": 0.0,
+          "r": -1.007,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-19 02:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4672.85,
+          "exit": 5012.61,
+          "net": 339.77,
+          "swap": 0.0,
+          "r": 5.568,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.072,
+          "entry_time": "2026-01-28 00:00:00",
+          "exit_time": "2026-02-02 16:00:00",
+          "entry": 1.38413,
+          "exit": 1.36361,
+          "net": 147.7,
+          "swap": 0.0,
+          "r": 2.376,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "US100_H4_MR_LONG",
+          "symbol": "US100Cash",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.1,
+          "entry_time": "2026-02-04 20:00:00",
+          "exit_time": "2026-02-05 23:00:00",
+          "entry": 24772.91,
+          "exit": 24332.97,
+          "net": -43.99,
+          "swap": 0.0,
+          "r": -1.001,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.076,
+          "entry_time": "2026-02-05 12:00:00",
+          "exit_time": "2026-02-09 17:00:00",
+          "entry": 1.35669,
+          "exit": 1.36695,
+          "net": 78.01,
+          "swap": 0.0,
+          "r": 1.259,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-11 13:00:00",
+          "exit_time": "2026-02-11 15:00:00",
+          "entry": 5093.23,
+          "exit": 5031.9,
+          "net": -61.33,
+          "swap": 0.0,
+          "r": -1.001,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.091,
+          "entry_time": "2026-02-17 16:00:00",
+          "exit_time": "2026-02-19 14:00:00",
+          "entry": 1.35256,
+          "exit": 1.34578,
+          "net": -61.7,
+          "swap": 0.0,
+          "r": -1.007,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.012,
+          "entry_time": "2026-02-20 16:00:00",
+          "exit_time": "2026-02-20 17:00:00",
+          "entry": 5043.82,
+          "exit": 4994.25,
+          "net": -59.49,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.03,
+          "entry_time": "2026-03-03 12:00:00",
+          "exit_time": "2026-03-09 21:00:00",
+          "entry": 1.3299,
+          "exit": 1.34437,
+          "net": 43.39,
+          "swap": 0.0,
+          "r": 1.48,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-03-04 13:00:00",
+          "exit_time": "2026-03-10 16:00:00",
+          "entry": 5189.62,
+          "exit": 5205.62,
+          "net": -16.01,
+          "swap": 0.0,
+          "r": -0.155,
+          "reason": "DON_EXIT"
+        }
+      ]
+    }
+  },
+  "P4_TRI_GOLD_GBPUSD_US100LongMR_2pct_PYR": {
+    "full_xm": {
+      "final_equity": 3994.72,
+      "total_ret_pct": 299.5,
+      "cagr_pct": 22.3,
+      "sharpe": 0.62,
+      "max_dd_pct": -67.3,
+      "calmar": 0.33,
+      "trades": 856,
+      "pyr_adds": 276,
+      "wr_pct": 34.2,
+      "pf": 1.27,
+      "worst_r": -1.88,
+      "best_r": 29.13,
+      "total_swap_usd": -876.8,
+      "max_mgn_pct": 1.42,
+      "min_mgn_lvl_pct": 7049.0,
+      "bootstrap_p_vs_zero": 0.0622,
+      "bootstrap_sr_95ci": [
+        -0.16,
+        1.25
+      ],
+      "yearly": {
+        "2020": {
+          "ret_pct": 82.2,
+          "max_dd_pct": -24.4,
+          "sharpe": 1.44,
+          "end_eq": 1822.45
+        },
+        "2021": {
+          "ret_pct": -10.7,
+          "max_dd_pct": -22.9,
+          "sharpe": -0.35,
+          "end_eq": 1627.82
+        },
+        "2022": {
+          "ret_pct": -31.8,
+          "max_dd_pct": -46.4,
+          "sharpe": -0.91,
+          "end_eq": 1110.25
+        },
+        "2023": {
+          "ret_pct": 36.1,
+          "max_dd_pct": -22.3,
+          "sharpe": 1.02,
+          "end_eq": 1511.48
+        },
+        "2024": {
+          "ret_pct": -7.5,
+          "max_dd_pct": -24.5,
+          "sharpe": -0.05,
+          "end_eq": 1397.94
+        },
+        "2025": {
+          "ret_pct": -4.7,
+          "max_dd_pct": -56.8,
+          "sharpe": 0.31,
+          "end_eq": 1332.83
+        },
+        "2026": {
+          "ret_pct": 199.8,
+          "max_dd_pct": -41.7,
+          "sharpe": 1.83,
+          "end_eq": 3995.43
+        }
+      },
+      "by_sleeve": {
+        "GBPUSD_H4_MR": {
+          "trades": 220,
+          "wr_pct": 44.1,
+          "net_usd": 387.91,
+          "swap_usd": -73.31,
+          "avg_r": 0.1,
+          "max_r": 3.77,
+          "min_r": -1.14
+        },
+        "GOLD_H1_TREND": {
+          "trades": 538,
+          "wr_pct": 29.6,
+          "net_usd": 2504.45,
+          "swap_usd": -802.79,
+          "avg_r": 0.226,
+          "max_r": 29.13,
+          "min_r": -1.88
+        },
+        "US100_H4_MR_LONG": {
+          "trades": 98,
+          "wr_pct": 37.8,
+          "net_usd": 102.42,
+          "swap_usd": -0.95,
+          "avg_r": -0.006,
+          "max_r": 2.64,
+          "min_r": -1.2
+        }
+      },
+      "sleeve_corr": {
+        "GOLD_H1_TREND": {
+          "GOLD_H1_TREND": 1.0,
+          "GBPUSD_H4_MR": 0.004,
+          "US100_H4_MR_LONG": -0.008
+        },
+        "GBPUSD_H4_MR": {
+          "GOLD_H1_TREND": 0.004,
+          "GBPUSD_H4_MR": 1.0,
+          "US100_H4_MR_LONG": -0.014
+        },
+        "US100_H4_MR_LONG": {
+          "GOLD_H1_TREND": -0.008,
+          "GBPUSD_H4_MR": -0.014,
+          "US100_H4_MR_LONG": 1.0
+        }
+      },
+      "sample_2026_trades": [
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-06 17:00:00",
+          "exit_time": "2026-01-07 07:00:00",
+          "entry": 4487.6,
+          "exit": 4445.96,
+          "net": -42.33,
+          "swap": -0.7,
+          "r": -1.019,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 3,
+          "lots": 0.01,
+          "entry_time": "2026-01-21 04:00:00",
+          "exit_time": "2026-01-21 21:00:00",
+          "entry": 4835.71,
+          "exit": 4788.0,
+          "net": -47.71,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 3,
+          "lots": 0.01,
+          "entry_time": "2026-01-23 03:00:00",
+          "exit_time": "2026-01-23 10:00:00",
+          "entry": 4965.34,
+          "exit": 4904.86,
+          "net": -60.47,
+          "swap": 0.0,
+          "r": -1.001,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.023,
+          "entry_time": "2026-01-23 20:00:00",
+          "exit_time": "2026-01-26 00:00:00",
+          "entry": 1.36066,
+          "exit": 1.36817,
+          "net": -17.37,
+          "swap": -0.09,
+          "r": -1.013,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.026,
+          "entry_time": "2026-01-26 04:00:00",
+          "exit_time": "2026-01-27 14:00:00",
+          "entry": 1.36591,
+          "exit": 1.37368,
+          "net": -20.31,
+          "swap": -0.1,
+          "r": -1.012,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-19 13:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4663.98,
+          "exit": 5012.61,
+          "net": 339.6,
+          "swap": -9.04,
+          "r": 7.533,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 2,
+          "lots": 0.01,
+          "entry_time": "2026-01-20 12:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4732.73,
+          "exit": 5012.61,
+          "net": 271.55,
+          "swap": -8.34,
+          "r": 7.666,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 3,
+          "lots": 0.01,
+          "entry_time": "2026-01-23 13:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4930.1,
+          "exit": 5012.61,
+          "net": 77.65,
+          "swap": -4.87,
+          "r": 1.377,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.054,
+          "entry_time": "2026-01-28 00:00:00",
+          "exit_time": "2026-02-02 16:00:00",
+          "entry": 1.38413,
+          "exit": 1.36361,
+          "net": 109.74,
+          "swap": -1.04,
+          "r": 2.354,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "US100_H4_MR_LONG",
+          "symbol": "US100Cash",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.1,
+          "entry_time": "2026-02-04 20:00:00",
+          "exit_time": "2026-02-05 23:00:00",
+          "entry": 24772.91,
+          "exit": 24332.97,
+          "net": -44.01,
+          "swap": -0.01,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.024,
+          "entry_time": "2026-02-05 12:00:00",
+          "exit_time": "2026-02-09 17:00:00",
+          "entry": 1.35669,
+          "exit": 1.36695,
+          "net": 24.46,
+          "swap": -0.18,
+          "r": 1.25,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-11 13:00:00",
+          "exit_time": "2026-02-11 15:00:00",
+          "entry": 5093.23,
+          "exit": 5031.9,
+          "net": -61.33,
+          "swap": 0.0,
+          "r": -1.001,
+          "reason": "HARD_SL"
+        }
+      ]
+    },
+    "stress_2x_slip": {
+      "final_equity": 3947.44,
+      "total_ret_pct": 294.7,
+      "cagr_pct": 22.0,
+      "sharpe": 0.62,
+      "max_dd_pct": -66.2,
+      "calmar": 0.33,
+      "trades": 851,
+      "pyr_adds": 274,
+      "wr_pct": 34.7,
+      "pf": 1.27,
+      "worst_r": -1.88,
+      "best_r": 29.11,
+      "total_swap_usd": -848.8,
+      "max_mgn_pct": 1.44,
+      "min_mgn_lvl_pct": 6927.0,
+      "bootstrap_p_vs_zero": 0.0624,
+      "bootstrap_sr_95ci": [
+        -0.16,
+        1.25
+      ],
+      "yearly": {
+        "2020": {
+          "ret_pct": 74.0,
+          "max_dd_pct": -24.0,
+          "sharpe": 1.35,
+          "end_eq": 1740.47
+        },
+        "2021": {
+          "ret_pct": -11.8,
+          "max_dd_pct": -23.8,
+          "sharpe": -0.4,
+          "end_eq": 1534.7
+        },
+        "2022": {
+          "ret_pct": -32.7,
+          "max_dd_pct": -48.0,
+          "sharpe": -0.87,
+          "end_eq": 1032.91
+        },
+        "2023": {
+          "ret_pct": 35.9,
+          "max_dd_pct": -24.2,
+          "sharpe": 0.98,
+          "end_eq": 1404.24
+        },
+        "2024": {
+          "ret_pct": -8.8,
+          "max_dd_pct": -25.5,
+          "sharpe": -0.07,
+          "end_eq": 1280.5
+        },
+        "2025": {
+          "ret_pct": 3.1,
+          "max_dd_pct": -56.3,
+          "sharpe": 0.42,
+          "end_eq": 1320.15
+        },
+        "2026": {
+          "ret_pct": 199.1,
+          "max_dd_pct": -42.3,
+          "sharpe": 1.84,
+          "end_eq": 3948.55
+        }
+      },
+      "by_sleeve": {
+        "GBPUSD_H4_MR": {
+          "trades": 219,
+          "wr_pct": 43.8,
+          "net_usd": 291.5,
+          "swap_usd": -70.15,
+          "avg_r": 0.085,
+          "max_r": 3.77,
+          "min_r": -1.14
+        },
+        "GOLD_H1_TREND": {
+          "trades": 536,
+          "wr_pct": 30.2,
+          "net_usd": 2468.89,
+          "swap_usd": -778.12,
+          "avg_r": 0.226,
+          "max_r": 29.11,
+          "min_r": -1.88
+        },
+        "US100_H4_MR_LONG": {
+          "trades": 96,
+          "wr_pct": 38.5,
+          "net_usd": 186.88,
+          "swap_usd": -0.94,
+          "avg_r": 0.012,
+          "max_r": 2.64,
+          "min_r": -1.2
+        }
+      },
+      "sleeve_corr": {
+        "GOLD_H1_TREND": {
+          "GOLD_H1_TREND": 1.0,
+          "GBPUSD_H4_MR": -0.0,
+          "US100_H4_MR_LONG": -0.014
+        },
+        "GBPUSD_H4_MR": {
+          "GOLD_H1_TREND": -0.0,
+          "GBPUSD_H4_MR": 1.0,
+          "US100_H4_MR_LONG": -0.009
+        },
+        "US100_H4_MR_LONG": {
+          "GOLD_H1_TREND": -0.014,
+          "GBPUSD_H4_MR": -0.009,
+          "US100_H4_MR_LONG": 1.0
+        }
+      },
+      "sample_2026_trades": [
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-06 17:00:00",
+          "exit_time": "2026-01-07 07:00:00",
+          "entry": 4487.67,
+          "exit": 4445.96,
+          "net": -42.41,
+          "swap": -0.7,
+          "r": -1.02,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 3,
+          "lots": 0.01,
+          "entry_time": "2026-01-21 03:00:00",
+          "exit_time": "2026-01-21 21:00:00",
+          "entry": 4784.94,
+          "exit": 4785.1,
+          "net": 0.16,
+          "swap": 0.0,
+          "r": 0.004,
+          "reason": "BE_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.024,
+          "entry_time": "2026-01-23 20:00:00",
+          "exit_time": "2026-01-26 00:00:00",
+          "entry": 1.3606,
+          "exit": 1.36817,
+          "net": -18.26,
+          "swap": -0.09,
+          "r": -1.02,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.055,
+          "entry_time": "2026-01-26 04:00:00",
+          "exit_time": "2026-01-27 14:00:00",
+          "entry": 1.36585,
+          "exit": 1.37368,
+          "net": -43.27,
+          "swap": -0.21,
+          "r": -1.019,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-19 14:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4660.94,
+          "exit": 5012.54,
+          "net": 342.57,
+          "swap": -9.04,
+          "r": 7.922,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 2,
+          "lots": 0.01,
+          "entry_time": "2026-01-20 11:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4729.65,
+          "exit": 5012.54,
+          "net": 274.55,
+          "swap": -8.34,
+          "r": 7.839,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 3,
+          "lots": 0.01,
+          "entry_time": "2026-01-23 01:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4937.46,
+          "exit": 5012.54,
+          "net": 70.21,
+          "swap": -4.87,
+          "r": 1.159,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.055,
+          "entry_time": "2026-01-28 00:00:00",
+          "exit_time": "2026-02-02 16:00:00",
+          "entry": 1.384,
+          "exit": 1.36367,
+          "net": 110.75,
+          "swap": -1.06,
+          "r": 2.332,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "US100_H4_MR_LONG",
+          "symbol": "US100Cash",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.1,
+          "entry_time": "2026-02-04 20:00:00",
+          "exit_time": "2026-02-05 23:00:00",
+          "entry": 24773.51,
+          "exit": 24332.97,
+          "net": -44.07,
+          "swap": -0.01,
+          "r": -1.003,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.024,
+          "entry_time": "2026-02-05 12:00:00",
+          "exit_time": "2026-02-09 17:00:00",
+          "entry": 1.35673,
+          "exit": 1.3669,
+          "net": 24.23,
+          "swap": -0.18,
+          "r": 1.238,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-11 13:00:00",
+          "exit_time": "2026-02-11 15:00:00",
+          "entry": 5093.3,
+          "exit": 5031.9,
+          "net": -61.4,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.028,
+          "entry_time": "2026-02-17 16:00:00",
+          "exit_time": "2026-02-19 14:00:00",
+          "entry": 1.3526,
+          "exit": 1.34578,
+          "net": -19.53,
+          "swap": -0.41,
+          "r": -1.037,
+          "reason": "HARD_SL"
+        }
+      ]
+    },
+    "swap_free": {
+      "final_equity": 4876.25,
+      "total_ret_pct": 387.6,
+      "cagr_pct": 25.8,
+      "sharpe": 0.75,
+      "max_dd_pct": -55.8,
+      "calmar": 0.46,
+      "trades": 863,
+      "pyr_adds": 280,
+      "wr_pct": 40.1,
+      "pf": 1.3,
+      "worst_r": -1.63,
+      "best_r": 31.23,
+      "total_swap_usd": 0.0,
+      "max_mgn_pct": 1.08,
+      "min_mgn_lvl_pct": 9272.0,
+      "bootstrap_p_vs_zero": 0.0312,
+      "bootstrap_sr_95ci": [
+        -0.03,
+        1.37
+      ],
+      "yearly": {
+        "2020": {
+          "ret_pct": 108.2,
+          "max_dd_pct": -22.6,
+          "sharpe": 1.74,
+          "end_eq": 2081.57
+        },
+        "2021": {
+          "ret_pct": -2.6,
+          "max_dd_pct": -19.7,
+          "sharpe": -0.01,
+          "end_eq": 2026.98
+        },
+        "2022": {
+          "ret_pct": -26.9,
+          "max_dd_pct": -40.8,
+          "sharpe": -0.98,
+          "end_eq": 1480.96
+        },
+        "2023": {
+          "ret_pct": 40.7,
+          "max_dd_pct": -15.5,
+          "sharpe": 1.26,
+          "end_eq": 2083.75
+        },
+        "2024": {
+          "ret_pct": -0.3,
+          "max_dd_pct": -19.4,
+          "sharpe": 0.14,
+          "end_eq": 2078.09
+        },
+        "2025": {
+          "ret_pct": 7.8,
+          "max_dd_pct": -39.7,
+          "sharpe": 0.38,
+          "end_eq": 2239.59
+        },
+        "2026": {
+          "ret_pct": 117.8,
+          "max_dd_pct": -31.7,
+          "sharpe": 1.67,
+          "end_eq": 4877.04
+        }
+      },
+      "by_sleeve": {
+        "GBPUSD_H4_MR": {
+          "trades": 219,
+          "wr_pct": 43.8,
+          "net_usd": 490.76,
+          "swap_usd": 0.0,
+          "avg_r": 0.11,
+          "max_r": 3.78,
+          "min_r": -1.01
+        },
+        "GOLD_H1_TREND": {
+          "trades": 543,
+          "wr_pct": 38.9,
+          "net_usd": 3107.44,
+          "swap_usd": 0.0,
+          "avg_r": 0.303,
+          "max_r": 31.23,
+          "min_r": -1.63
+        },
+        "US100_H4_MR_LONG": {
+          "trades": 101,
+          "wr_pct": 38.6,
+          "net_usd": 278.05,
+          "swap_usd": 0.0,
+          "avg_r": 0.028,
+          "max_r": 2.74,
+          "min_r": -1.2
+        }
+      },
+      "sleeve_corr": {
+        "GOLD_H1_TREND": {
+          "GOLD_H1_TREND": 1.0,
+          "GBPUSD_H4_MR": 0.019,
+          "US100_H4_MR_LONG": -0.022
+        },
+        "GBPUSD_H4_MR": {
+          "GOLD_H1_TREND": 0.019,
+          "GBPUSD_H4_MR": 1.0,
+          "US100_H4_MR_LONG": -0.04
+        },
+        "US100_H4_MR_LONG": {
+          "GOLD_H1_TREND": -0.022,
+          "GBPUSD_H4_MR": -0.04,
+          "US100_H4_MR_LONG": 1.0
+        }
+      },
+      "sample_2026_trades": [
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-06 17:00:00",
+          "exit_time": "2026-01-07 07:00:00",
+          "entry": 4487.6,
+          "exit": 4445.96,
+          "net": -41.64,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 2,
+          "lots": 0.01,
+          "entry_time": "2026-01-21 02:00:00",
+          "exit_time": "2026-01-21 21:00:00",
+          "entry": 4775.93,
+          "exit": 4776.16,
+          "net": 0.24,
+          "swap": 0.0,
+          "r": 0.006,
+          "reason": "BE_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 3,
+          "lots": 0.01,
+          "entry_time": "2026-01-21 04:00:00",
+          "exit_time": "2026-01-21 21:00:00",
+          "entry": 4835.71,
+          "exit": 4788.0,
+          "net": -47.71,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.072,
+          "entry_time": "2026-01-23 20:00:00",
+          "exit_time": "2026-01-26 00:00:00",
+          "entry": 1.36066,
+          "exit": 1.36817,
+          "net": -54.11,
+          "swap": 0.0,
+          "r": -1.007,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.076,
+          "entry_time": "2026-01-26 04:00:00",
+          "exit_time": "2026-01-27 14:00:00",
+          "entry": 1.36591,
+          "exit": 1.37368,
+          "net": -59.08,
+          "swap": 0.0,
+          "r": -1.007,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-19 02:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4672.85,
+          "exit": 5012.61,
+          "net": 339.77,
+          "swap": 0.0,
+          "r": 5.568,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 2,
+          "lots": 0.01,
+          "entry_time": "2026-01-21 22:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4781.55,
+          "exit": 5012.61,
+          "net": 231.07,
+          "swap": 0.0,
+          "r": 2.957,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 3,
+          "lots": 0.01,
+          "entry_time": "2026-01-22 20:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4904.7,
+          "exit": 5012.61,
+          "net": 107.91,
+          "swap": 0.0,
+          "r": 1.682,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.074,
+          "entry_time": "2026-01-28 00:00:00",
+          "exit_time": "2026-02-02 16:00:00",
+          "entry": 1.38413,
+          "exit": 1.36361,
+          "net": 151.8,
+          "swap": 0.0,
+          "r": 2.376,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "US100_H4_MR_LONG",
+          "symbol": "US100Cash",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.1,
+          "entry_time": "2026-02-04 20:00:00",
+          "exit_time": "2026-02-05 23:00:00",
+          "entry": 24772.91,
+          "exit": 24332.97,
+          "net": -43.99,
+          "swap": 0.0,
+          "r": -1.001,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.035,
+          "entry_time": "2026-02-05 12:00:00",
+          "exit_time": "2026-02-09 17:00:00",
+          "entry": 1.35669,
+          "exit": 1.36695,
+          "net": 35.93,
+          "swap": 0.0,
+          "r": 1.259,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-11 13:00:00",
+          "exit_time": "2026-02-11 15:00:00",
+          "entry": 5093.23,
+          "exit": 5031.9,
+          "net": -61.33,
+          "swap": 0.0,
+          "r": -1.001,
+          "reason": "HARD_SL"
+        }
+      ]
+    }
+  },
+  "P5_QUAD_GOLD_GBPUSD_US100_US500_2pct": {
+    "full_xm": {
+      "final_equity": 4154.21,
+      "total_ret_pct": 315.4,
+      "cagr_pct": 23.0,
+      "sharpe": 0.88,
+      "max_dd_pct": -43.5,
+      "calmar": 0.53,
+      "trades": 694,
+      "pyr_adds": 0,
+      "wr_pct": 37.3,
+      "pf": 1.35,
+      "worst_r": -1.55,
+      "best_r": 29.13,
+      "total_swap_usd": -533.6,
+      "max_mgn_pct": 0.86,
+      "min_mgn_lvl_pct": 11577.0,
+      "bootstrap_p_vs_zero": 0.008,
+      "bootstrap_sr_95ci": [
+        0.16,
+        1.56
+      ],
+      "yearly": {
+        "2020": {
+          "ret_pct": 59.1,
+          "max_dd_pct": -21.0,
+          "sharpe": 1.43,
+          "end_eq": 1591.2
+        },
+        "2021": {
+          "ret_pct": 5.2,
+          "max_dd_pct": -12.4,
+          "sharpe": 0.38,
+          "end_eq": 1674.71
+        },
+        "2022": {
+          "ret_pct": -18.6,
+          "max_dd_pct": -34.6,
+          "sharpe": -0.82,
+          "end_eq": 1362.9
+        },
+        "2023": {
+          "ret_pct": 11.5,
+          "max_dd_pct": -11.1,
+          "sharpe": 0.75,
+          "end_eq": 1519.43
+        },
+        "2024": {
+          "ret_pct": 0.3,
+          "max_dd_pct": -13.5,
+          "sharpe": 0.14,
+          "end_eq": 1523.25
+        },
+        "2025": {
+          "ret_pct": 32.4,
+          "max_dd_pct": -15.9,
+          "sharpe": 0.98,
+          "end_eq": 2016.22
+        },
+        "2026": {
+          "ret_pct": 106.1,
+          "max_dd_pct": -17.7,
+          "sharpe": 2.32,
+          "end_eq": 4154.76
+        }
+      },
+      "by_sleeve": {
+        "GBPUSD_H4_MR": {
+          "trades": 220,
+          "wr_pct": 44.1,
+          "net_usd": 425.09,
+          "swap_usd": -98.12,
+          "avg_r": 0.1,
+          "max_r": 3.77,
+          "min_r": -1.14
+        },
+        "GOLD_H1_TREND": {
+          "trades": 263,
+          "wr_pct": 30.4,
+          "net_usd": 2531.66,
+          "swap_usd": -433.75,
+          "avg_r": 0.247,
+          "max_r": 29.13,
+          "min_r": -1.55
+        },
+        "US100_H4_MR_LONG": {
+          "trades": 100,
+          "wr_pct": 38.0,
+          "net_usd": 150.8,
+          "swap_usd": -1.01,
+          "avg_r": 0.001,
+          "max_r": 2.64,
+          "min_r": -1.2
+        },
+        "US500_H4_MR_LONG": {
+          "trades": 111,
+          "wr_pct": 39.6,
+          "net_usd": 46.69,
+          "swap_usd": -0.63,
+          "avg_r": 0.042,
+          "max_r": 2.93,
+          "min_r": -1.33
+        }
+      },
+      "sleeve_corr": {
+        "GOLD_H1_TREND": {
+          "GOLD_H1_TREND": 1.0,
+          "GBPUSD_H4_MR": 0.015,
+          "US100_H4_MR_LONG": 0.004,
+          "US500_H4_MR_LONG": -0.027
+        },
+        "GBPUSD_H4_MR": {
+          "GOLD_H1_TREND": 0.015,
+          "GBPUSD_H4_MR": 1.0,
+          "US100_H4_MR_LONG": -0.043,
+          "US500_H4_MR_LONG": 0.074
+        },
+        "US100_H4_MR_LONG": {
+          "GOLD_H1_TREND": 0.004,
+          "GBPUSD_H4_MR": -0.043,
+          "US100_H4_MR_LONG": 1.0,
+          "US500_H4_MR_LONG": 0.327
+        },
+        "US500_H4_MR_LONG": {
+          "GOLD_H1_TREND": -0.027,
+          "GBPUSD_H4_MR": 0.074,
+          "US100_H4_MR_LONG": 0.327,
+          "US500_H4_MR_LONG": 1.0
+        }
+      },
+      "sample_2026_trades": [
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-06 17:00:00",
+          "exit_time": "2026-01-07 07:00:00",
+          "entry": 4487.6,
+          "exit": 4445.96,
+          "net": -42.33,
+          "swap": -0.7,
+          "r": -1.019,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "US500_H4_MR_LONG",
+          "symbol": "US500Cash",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.5,
+          "entry_time": "2026-01-20 12:00:00",
+          "exit_time": "2026-01-22 10:00:00",
+          "entry": 6817.08,
+          "exit": 6915.48,
+          "net": 49.17,
+          "swap": -0.02,
+          "r": 1.84,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.054,
+          "entry_time": "2026-01-23 20:00:00",
+          "exit_time": "2026-01-26 00:00:00",
+          "entry": 1.36066,
+          "exit": 1.36817,
+          "net": -40.79,
+          "swap": -0.21,
+          "r": -1.013,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.053,
+          "entry_time": "2026-01-26 04:00:00",
+          "exit_time": "2026-01-27 14:00:00",
+          "entry": 1.36591,
+          "exit": 1.37368,
+          "net": -41.4,
+          "swap": -0.2,
+          "r": -1.012,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-19 02:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4672.85,
+          "exit": 5012.61,
+          "net": 330.73,
+          "swap": -9.04,
+          "r": 5.42,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.049,
+          "entry_time": "2026-01-28 00:00:00",
+          "exit_time": "2026-02-02 16:00:00",
+          "entry": 1.38413,
+          "exit": 1.36361,
+          "net": 99.58,
+          "swap": -0.94,
+          "r": 2.354,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "US100_H4_MR_LONG",
+          "symbol": "US100Cash",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.1,
+          "entry_time": "2026-02-04 20:00:00",
+          "exit_time": "2026-02-05 23:00:00",
+          "entry": 24772.91,
+          "exit": 24332.97,
+          "net": -44.01,
+          "swap": -0.01,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.025,
+          "entry_time": "2026-02-05 12:00:00",
+          "exit_time": "2026-02-09 17:00:00",
+          "entry": 1.35669,
+          "exit": 1.36695,
+          "net": 25.48,
+          "swap": -0.18,
+          "r": 1.25,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-11 13:00:00",
+          "exit_time": "2026-02-11 15:00:00",
+          "entry": 5093.23,
+          "exit": 5031.9,
+          "net": -61.33,
+          "swap": 0.0,
+          "r": -1.001,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.029,
+          "entry_time": "2026-02-17 16:00:00",
+          "exit_time": "2026-02-19 14:00:00",
+          "entry": 1.35256,
+          "exit": 1.34578,
+          "net": -20.09,
+          "swap": -0.42,
+          "r": -1.029,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-20 16:00:00",
+          "exit_time": "2026-02-20 17:00:00",
+          "entry": 5043.82,
+          "exit": 4994.25,
+          "net": -49.57,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.019,
+          "entry_time": "2026-03-03 12:00:00",
+          "exit_time": "2026-03-09 21:00:00",
+          "entry": 1.3299,
+          "exit": 1.34437,
+          "net": 27.0,
+          "swap": -0.49,
+          "r": 1.453,
+          "reason": "TP_MEAN"
+        }
+      ]
+    },
+    "stress_2x_slip": {
+      "final_equity": 3373.97,
+      "total_ret_pct": 237.4,
+      "cagr_pct": 19.3,
+      "sharpe": 0.74,
+      "max_dd_pct": -45.8,
+      "calmar": 0.42,
+      "trades": 689,
+      "pyr_adds": 0,
+      "wr_pct": 37.4,
+      "pf": 1.29,
+      "worst_r": -1.56,
+      "best_r": 29.11,
+      "total_swap_usd": -461.2,
+      "max_mgn_pct": 0.85,
+      "min_mgn_lvl_pct": 11740.0,
+      "bootstrap_p_vs_zero": 0.0234,
+      "bootstrap_sr_95ci": [
+        0.02,
+        1.41
+      ],
+      "yearly": {
+        "2020": {
+          "ret_pct": 30.3,
+          "max_dd_pct": -21.6,
+          "sharpe": 0.93,
+          "end_eq": 1303.09
+        },
+        "2021": {
+          "ret_pct": 5.5,
+          "max_dd_pct": -15.2,
+          "sharpe": 0.39,
+          "end_eq": 1375.4
+        },
+        "2022": {
+          "ret_pct": -18.0,
+          "max_dd_pct": -37.8,
+          "sharpe": -0.63,
+          "end_eq": 1127.16
+        },
+        "2023": {
+          "ret_pct": 11.0,
+          "max_dd_pct": -13.7,
+          "sharpe": 0.67,
+          "end_eq": 1250.95
+        },
+        "2024": {
+          "ret_pct": -9.0,
+          "max_dd_pct": -20.8,
+          "sharpe": -0.29,
+          "end_eq": 1138.38
+        },
+        "2025": {
+          "ret_pct": 55.7,
+          "max_dd_pct": -15.8,
+          "sharpe": 1.32,
+          "end_eq": 1772.72
+        },
+        "2026": {
+          "ret_pct": 90.4,
+          "max_dd_pct": -20.0,
+          "sharpe": 1.99,
+          "end_eq": 3374.7
+        }
+      },
+      "by_sleeve": {
+        "GBPUSD_H4_MR": {
+          "trades": 219,
+          "wr_pct": 43.8,
+          "net_usd": 198.27,
+          "swap_usd": -78.54,
+          "avg_r": 0.085,
+          "max_r": 3.77,
+          "min_r": -1.14
+        },
+        "GOLD_H1_TREND": {
+          "trades": 263,
+          "wr_pct": 30.8,
+          "net_usd": 2034.0,
+          "swap_usd": -381.19,
+          "avg_r": 0.243,
+          "max_r": 29.11,
+          "min_r": -1.56
+        },
+        "US100_H4_MR_LONG": {
+          "trades": 95,
+          "wr_pct": 37.9,
+          "net_usd": 104.86,
+          "swap_usd": -0.89,
+          "avg_r": -0.011,
+          "max_r": 2.64,
+          "min_r": -1.2
+        },
+        "US500_H4_MR_LONG": {
+          "trades": 112,
+          "wr_pct": 40.2,
+          "net_usd": 36.77,
+          "swap_usd": -0.53,
+          "avg_r": 0.063,
+          "max_r": 2.93,
+          "min_r": -1.34
+        }
+      },
+      "sleeve_corr": {
+        "GOLD_H1_TREND": {
+          "GOLD_H1_TREND": 1.0,
+          "GBPUSD_H4_MR": 0.019,
+          "US100_H4_MR_LONG": 0.006,
+          "US500_H4_MR_LONG": -0.033
+        },
+        "GBPUSD_H4_MR": {
+          "GOLD_H1_TREND": 0.019,
+          "GBPUSD_H4_MR": 1.0,
+          "US100_H4_MR_LONG": -0.026,
+          "US500_H4_MR_LONG": 0.085
+        },
+        "US100_H4_MR_LONG": {
+          "GOLD_H1_TREND": 0.006,
+          "GBPUSD_H4_MR": -0.026,
+          "US100_H4_MR_LONG": 1.0,
+          "US500_H4_MR_LONG": 0.313
+        },
+        "US500_H4_MR_LONG": {
+          "GOLD_H1_TREND": -0.033,
+          "GBPUSD_H4_MR": 0.085,
+          "US100_H4_MR_LONG": 0.313,
+          "US500_H4_MR_LONG": 1.0
+        }
+      },
+      "sample_2026_trades": [
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-06 17:00:00",
+          "exit_time": "2026-01-07 07:00:00",
+          "entry": 4487.67,
+          "exit": 4445.96,
+          "net": -42.41,
+          "swap": -0.7,
+          "r": -1.02,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "US500_H4_MR_LONG",
+          "symbol": "US500Cash",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.5,
+          "entry_time": "2026-01-20 12:00:00",
+          "exit_time": "2026-01-22 10:00:00",
+          "entry": 6817.23,
+          "exit": 6915.32,
+          "net": 49.02,
+          "swap": -0.02,
+          "r": 1.835,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.048,
+          "entry_time": "2026-01-23 20:00:00",
+          "exit_time": "2026-01-26 00:00:00",
+          "entry": 1.3606,
+          "exit": 1.36817,
+          "net": -36.52,
+          "swap": -0.18,
+          "r": -1.02,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.048,
+          "entry_time": "2026-01-26 04:00:00",
+          "exit_time": "2026-01-27 14:00:00",
+          "entry": 1.36585,
+          "exit": 1.37368,
+          "net": -37.76,
+          "swap": -0.18,
+          "r": -1.019,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-19 03:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4675.64,
+          "exit": 5012.54,
+          "net": 327.87,
+          "swap": -9.04,
+          "r": 5.436,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.044,
+          "entry_time": "2026-01-28 00:00:00",
+          "exit_time": "2026-02-02 16:00:00",
+          "entry": 1.384,
+          "exit": 1.36367,
+          "net": 88.6,
+          "swap": -0.84,
+          "r": 2.332,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "US100_H4_MR_LONG",
+          "symbol": "US100Cash",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.1,
+          "entry_time": "2026-02-04 20:00:00",
+          "exit_time": "2026-02-05 23:00:00",
+          "entry": 24773.51,
+          "exit": 24332.97,
+          "net": -44.07,
+          "swap": -0.01,
+          "r": -1.003,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.022,
+          "entry_time": "2026-02-05 12:00:00",
+          "exit_time": "2026-02-09 17:00:00",
+          "entry": 1.35673,
+          "exit": 1.3669,
+          "net": 22.21,
+          "swap": -0.16,
+          "r": 1.238,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-11 13:00:00",
+          "exit_time": "2026-02-11 15:00:00",
+          "entry": 5093.3,
+          "exit": 5031.9,
+          "net": -61.4,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.026,
+          "entry_time": "2026-02-17 16:00:00",
+          "exit_time": "2026-02-19 14:00:00",
+          "entry": 1.3526,
+          "exit": 1.34578,
+          "net": -18.14,
+          "swap": -0.38,
+          "r": -1.037,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-20 16:00:00",
+          "exit_time": "2026-02-20 17:00:00",
+          "entry": 5043.9,
+          "exit": 4994.25,
+          "net": -49.65,
+          "swap": 0.0,
+          "r": -1.003,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.017,
+          "entry_time": "2026-03-03 12:00:00",
+          "exit_time": "2026-03-09 21:00:00",
+          "entry": 1.32994,
+          "exit": 1.34432,
+          "net": 24.01,
+          "swap": -0.44,
+          "r": 1.445,
+          "reason": "TP_MEAN"
+        }
+      ]
+    },
+    "swap_free": {
+      "final_equity": 4945.59,
+      "total_ret_pct": 394.6,
+      "cagr_pct": 26.1,
+      "sharpe": 0.97,
+      "max_dd_pct": -41.1,
+      "calmar": 0.63,
+      "trades": 691,
+      "pyr_adds": 0,
+      "wr_pct": 40.8,
+      "pf": 1.36,
+      "worst_r": -1.33,
+      "best_r": 31.23,
+      "total_swap_usd": 0.0,
+      "max_mgn_pct": 0.97,
+      "min_mgn_lvl_pct": 10273.0,
+      "bootstrap_p_vs_zero": 0.0038,
+      "bootstrap_sr_95ci": [
+        0.26,
+        1.64
+      ],
+      "yearly": {
+        "2020": {
+          "ret_pct": 78.6,
+          "max_dd_pct": -19.9,
+          "sharpe": 1.76,
+          "end_eq": 1786.34
+        },
+        "2021": {
+          "ret_pct": 7.3,
+          "max_dd_pct": -10.9,
+          "sharpe": 0.46,
+          "end_eq": 1916.16
+        },
+        "2022": {
+          "ret_pct": -19.1,
+          "max_dd_pct": -33.9,
+          "sharpe": -0.96,
+          "end_eq": 1550.13
+        },
+        "2023": {
+          "ret_pct": 15.2,
+          "max_dd_pct": -8.4,
+          "sharpe": 1.01,
+          "end_eq": 1785.92
+        },
+        "2024": {
+          "ret_pct": 7.8,
+          "max_dd_pct": -16.5,
+          "sharpe": 0.43,
+          "end_eq": 1925.68
+        },
+        "2025": {
+          "ret_pct": 30.2,
+          "max_dd_pct": -15.8,
+          "sharpe": 0.97,
+          "end_eq": 2506.92
+        },
+        "2026": {
+          "ret_pct": 97.3,
+          "max_dd_pct": -14.5,
+          "sharpe": 2.39,
+          "end_eq": 4946.23
+        }
+      },
+      "by_sleeve": {
+        "GBPUSD_H4_MR": {
+          "trades": 219,
+          "wr_pct": 44.3,
+          "net_usd": 624.72,
+          "swap_usd": 0.0,
+          "avg_r": 0.123,
+          "max_r": 3.78,
+          "min_r": -1.01
+        },
+        "GOLD_H1_TREND": {
+          "trades": 263,
+          "wr_pct": 39.2,
+          "net_usd": 3156.38,
+          "swap_usd": 0.0,
+          "avg_r": 0.341,
+          "max_r": 31.23,
+          "min_r": -1.28
+        },
+        "US100_H4_MR_LONG": {
+          "trades": 100,
+          "wr_pct": 38.0,
+          "net_usd": 151.9,
+          "swap_usd": 0.0,
+          "avg_r": 0.001,
+          "max_r": 2.64,
+          "min_r": -1.2
+        },
+        "US500_H4_MR_LONG": {
+          "trades": 109,
+          "wr_pct": 40.4,
+          "net_usd": 12.52,
+          "swap_usd": 0.0,
+          "avg_r": 0.069,
+          "max_r": 2.93,
+          "min_r": -1.33
+        }
+      },
+      "sleeve_corr": {
+        "GOLD_H1_TREND": {
+          "GOLD_H1_TREND": 1.0,
+          "GBPUSD_H4_MR": 0.021,
+          "US100_H4_MR_LONG": -0.002,
+          "US500_H4_MR_LONG": -0.019
+        },
+        "GBPUSD_H4_MR": {
+          "GOLD_H1_TREND": 0.021,
+          "GBPUSD_H4_MR": 1.0,
+          "US100_H4_MR_LONG": -0.056,
+          "US500_H4_MR_LONG": 0.063
+        },
+        "US100_H4_MR_LONG": {
+          "GOLD_H1_TREND": -0.002,
+          "GBPUSD_H4_MR": -0.056,
+          "US100_H4_MR_LONG": 1.0,
+          "US500_H4_MR_LONG": 0.381
+        },
+        "US500_H4_MR_LONG": {
+          "GOLD_H1_TREND": -0.019,
+          "GBPUSD_H4_MR": 0.063,
+          "US100_H4_MR_LONG": 0.381,
+          "US500_H4_MR_LONG": 1.0
+        }
+      },
+      "sample_2026_trades": [
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-06 17:00:00",
+          "exit_time": "2026-01-07 07:00:00",
+          "entry": 4487.6,
+          "exit": 4445.96,
+          "net": -41.64,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "US500_H4_MR_LONG",
+          "symbol": "US500Cash",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.7,
+          "entry_time": "2026-01-20 12:00:00",
+          "exit_time": "2026-01-22 10:00:00",
+          "entry": 6817.08,
+          "exit": 6915.48,
+          "net": 68.88,
+          "swap": 0.0,
+          "r": 1.841,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.066,
+          "entry_time": "2026-01-23 20:00:00",
+          "exit_time": "2026-01-26 00:00:00",
+          "entry": 1.36066,
+          "exit": 1.36817,
+          "net": -49.6,
+          "swap": 0.0,
+          "r": -1.007,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.065,
+          "entry_time": "2026-01-26 04:00:00",
+          "exit_time": "2026-01-27 14:00:00",
+          "entry": 1.36591,
+          "exit": 1.37368,
+          "net": -50.53,
+          "swap": 0.0,
+          "r": -1.007,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-01-19 02:00:00",
+          "exit_time": "2026-01-30 12:00:00",
+          "entry": 4672.85,
+          "exit": 5012.61,
+          "net": 339.77,
+          "swap": 0.0,
+          "r": 5.568,
+          "reason": "DON_EXIT"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "SELL",
+          "tranche": 1,
+          "lots": 0.059,
+          "entry_time": "2026-01-28 00:00:00",
+          "exit_time": "2026-02-02 16:00:00",
+          "entry": 1.38413,
+          "exit": 1.36361,
+          "net": 121.03,
+          "swap": 0.0,
+          "r": 2.376,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "US100_H4_MR_LONG",
+          "symbol": "US100Cash",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.1,
+          "entry_time": "2026-02-04 20:00:00",
+          "exit_time": "2026-02-05 23:00:00",
+          "entry": 24772.91,
+          "exit": 24332.97,
+          "net": -43.99,
+          "swap": 0.0,
+          "r": -1.001,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.062,
+          "entry_time": "2026-02-05 12:00:00",
+          "exit_time": "2026-02-09 17:00:00",
+          "entry": 1.35669,
+          "exit": 1.36695,
+          "net": 63.64,
+          "swap": 0.0,
+          "r": 1.259,
+          "reason": "TP_MEAN"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-11 13:00:00",
+          "exit_time": "2026-02-11 15:00:00",
+          "entry": 5093.23,
+          "exit": 5031.9,
+          "net": -61.33,
+          "swap": 0.0,
+          "r": -1.001,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.074,
+          "entry_time": "2026-02-17 16:00:00",
+          "exit_time": "2026-02-19 14:00:00",
+          "entry": 1.35256,
+          "exit": 1.34578,
+          "net": -50.17,
+          "swap": 0.0,
+          "r": -1.007,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GOLD_H1_TREND",
+          "symbol": "GOLD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.01,
+          "entry_time": "2026-02-20 16:00:00",
+          "exit_time": "2026-02-20 17:00:00",
+          "entry": 5043.82,
+          "exit": 4994.25,
+          "net": -49.57,
+          "swap": 0.0,
+          "r": -1.002,
+          "reason": "HARD_SL"
+        },
+        {
+          "sleeve": "GBPUSD_H4_MR",
+          "symbol": "GBPUSD",
+          "side": "BUY",
+          "tranche": 1,
+          "lots": 0.024,
+          "entry_time": "2026-03-03 12:00:00",
+          "exit_time": "2026-03-09 21:00:00",
+          "entry": 1.3299,
+          "exit": 1.34437,
+          "net": 34.72,
+          "swap": 0.0,
+          "r": 1.48,
+          "reason": "TP_MEAN"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "config": "sl2.0_tp1.5_1d",
+  "hold_out_bars": 39872,
+  "long": {
+    "spearman_ic": 0.0111,
+    "ic_p_value": 0.0267,
+    "mean_r_with_cost": -0.0048,
+    "mean_r_zero_cost": 0.0236,
+    "top_decile_r_with_cost": 0.031,
+    "top_decile_r_zero_cost": 0.0697,
+    "bottom_decile_r_with_cost": -0.0449
+  },
+  "short": {
+    "spearman_ic": 0.0287,
+    "ic_p_value": 0.0,
+    "mean_r_with_cost": -0.0501,
+    "mean_r_zero_cost": -0.0233,
+    "top_decile_r_with_cost": 0.0956,
+    "top_decile_r_zero_cost": 0.1122,
+    "bottom_decile_r_with_cost": -0.1409
+  },
+  "avg_spread_cost_r": 0.0287,
+  "avg_hold_bars": 17.2,
+  "note": "IC p-values assume independent rows; with overlapping trades the effective sample is ~N/avg_hold_bars."
+}

@@ -1,0 +1,1512 @@
+{
+  "M1_H1_DON55_20_4Asset_Agg2pct_Pyr": {
+    "HIST_2022_2024": {
+      "name": "M1_H1_DON55_20_4Asset_Agg2pct_Pyr",
+      "window": "2022-01-01 .. 2024-12-31",
+      "initial_equity": 1000.0,
+      "final_equity": 49.92,
+      "total_ret_pct": -95.01,
+      "cagr_pct": -73.99,
+      "sharpe": -1.025,
+      "max_dd_pct": -97.42,
+      "calmar": -0.759,
+      "trades": 1447,
+      "pyramid_adds": 556,
+      "win_rate_pct": 29.0,
+      "profit_factor": 0.899,
+      "exp_r": -0.083,
+      "worst_r": -1.93,
+      "best_r": 12.77,
+      "total_swap_usd": -352.24,
+      "starved_pct": 30.5,
+      "max_margin_used_pct": 4.97,
+      "min_margin_level_pct": 2010.1,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 401,
+          "win_rate_pct": 28.4,
+          "net_pnl_usd": -431.97,
+          "swap_usd": -40.05,
+          "avg_r": -0.144,
+          "max_r": 7.58
+        },
+        "GBPUSD": {
+          "trades": 360,
+          "win_rate_pct": 28.6,
+          "net_pnl_usd": -605.37,
+          "swap_usd": -33.86,
+          "avg_r": -0.164,
+          "max_r": 12.77
+        },
+        "GOLD": {
+          "trades": 288,
+          "win_rate_pct": 26.0,
+          "net_pnl_usd": -700.69,
+          "swap_usd": -167.04,
+          "avg_r": -0.15,
+          "max_r": 6.83
+        },
+        "USDJPY": {
+          "trades": 398,
+          "win_rate_pct": 32.2,
+          "net_pnl_usd": 787.95,
+          "swap_usd": -111.3,
+          "avg_r": 0.098,
+          "max_r": 10.38
+        }
+      }
+    },
+    "VAL_2025": {
+      "name": "M1_H1_DON55_20_4Asset_Agg2pct_Pyr",
+      "window": "2025-01-01 .. 2025-12-31",
+      "initial_equity": 1000.0,
+      "final_equity": 1021.25,
+      "total_ret_pct": 2.12,
+      "cagr_pct": 2.14,
+      "sharpe": 0.279,
+      "max_dd_pct": -52.72,
+      "calmar": 0.041,
+      "trades": 669,
+      "pyramid_adds": 297,
+      "win_rate_pct": 30.9,
+      "profit_factor": 1.005,
+      "exp_r": -0.024,
+      "worst_r": -2.78,
+      "best_r": 8.13,
+      "total_swap_usd": -230.56,
+      "starved_pct": 20.5,
+      "max_margin_used_pct": 3.0,
+      "min_margin_level_pct": 3334.9,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 168,
+          "win_rate_pct": 29.8,
+          "net_pnl_usd": -249.87,
+          "swap_usd": -29.2,
+          "avg_r": -0.128,
+          "max_r": 8.13
+        },
+        "GBPUSD": {
+          "trades": 175,
+          "win_rate_pct": 33.7,
+          "net_pnl_usd": -125.73,
+          "swap_usd": -20.98,
+          "avg_r": -0.09,
+          "max_r": 4.38
+        },
+        "GOLD": {
+          "trades": 152,
+          "win_rate_pct": 32.2,
+          "net_pnl_usd": 477.9,
+          "swap_usd": -117.75,
+          "avg_r": 0.172,
+          "max_r": 4.75
+        },
+        "USDJPY": {
+          "trades": 174,
+          "win_rate_pct": 28.2,
+          "net_pnl_usd": -81.05,
+          "swap_usd": -62.63,
+          "avg_r": -0.027,
+          "max_r": 6.97
+        }
+      }
+    },
+    "OOS_2026": {
+      "name": "M1_H1_DON55_20_4Asset_Agg2pct_Pyr",
+      "window": "2026-01-08 .. 2026-11-23",
+      "initial_equity": 1000.0,
+      "final_equity": 599.6,
+      "total_ret_pct": -40.04,
+      "cagr_pct": -44.33,
+      "sharpe": -0.393,
+      "max_dd_pct": -72.24,
+      "calmar": -0.614,
+      "trades": 500,
+      "pyramid_adds": 195,
+      "win_rate_pct": 29.4,
+      "profit_factor": 0.891,
+      "exp_r": -0.145,
+      "worst_r": -2.55,
+      "best_r": 8.84,
+      "total_swap_usd": -101.56,
+      "starved_pct": 47.1,
+      "max_margin_used_pct": 6.25,
+      "min_margin_level_pct": 1599.4,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 152,
+          "win_rate_pct": 29.6,
+          "net_pnl_usd": -148.62,
+          "swap_usd": -15.45,
+          "avg_r": -0.103,
+          "max_r": 6.27
+        },
+        "GBPUSD": {
+          "trades": 161,
+          "win_rate_pct": 31.7,
+          "net_pnl_usd": -120.86,
+          "swap_usd": -24.67,
+          "avg_r": -0.101,
+          "max_r": 5.8
+        },
+        "GOLD": {
+          "trades": 27,
+          "win_rate_pct": 40.7,
+          "net_pnl_usd": 407.19,
+          "swap_usd": -19.98,
+          "avg_r": 0.536,
+          "max_r": 8.84
+        },
+        "USDJPY": {
+          "trades": 160,
+          "win_rate_pct": 25.0,
+          "net_pnl_usd": -538.1,
+          "swap_usd": -41.46,
+          "avg_r": -0.344,
+          "max_r": 6.32
+        }
+      }
+    },
+    "FULL_2022_2026": {
+      "name": "M1_H1_DON55_20_4Asset_Agg2pct_Pyr",
+      "window": "2022-01-01 .. 2026-11-23",
+      "initial_equity": 1000.0,
+      "final_equity": 49.92,
+      "total_ret_pct": -95.01,
+      "cagr_pct": -73.99,
+      "sharpe": -1.025,
+      "max_dd_pct": -97.42,
+      "calmar": -0.759,
+      "trades": 1447,
+      "pyramid_adds": 556,
+      "win_rate_pct": 29.0,
+      "profit_factor": 0.899,
+      "exp_r": -0.083,
+      "worst_r": -1.93,
+      "best_r": 12.77,
+      "total_swap_usd": -352.24,
+      "starved_pct": 30.5,
+      "max_margin_used_pct": 4.97,
+      "min_margin_level_pct": 2010.1,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 401,
+          "win_rate_pct": 28.4,
+          "net_pnl_usd": -431.97,
+          "swap_usd": -40.05,
+          "avg_r": -0.144,
+          "max_r": 7.58
+        },
+        "GBPUSD": {
+          "trades": 360,
+          "win_rate_pct": 28.6,
+          "net_pnl_usd": -605.37,
+          "swap_usd": -33.86,
+          "avg_r": -0.164,
+          "max_r": 12.77
+        },
+        "GOLD": {
+          "trades": 288,
+          "win_rate_pct": 26.0,
+          "net_pnl_usd": -700.69,
+          "swap_usd": -167.04,
+          "avg_r": -0.15,
+          "max_r": 6.83
+        },
+        "USDJPY": {
+          "trades": 398,
+          "win_rate_pct": 32.2,
+          "net_pnl_usd": 787.95,
+          "swap_usd": -111.3,
+          "avg_r": 0.098,
+          "max_r": 10.38
+        }
+      }
+    }
+  },
+  "M2_H1_DON100_50_4Asset_Agg2pct_Pyr": {
+    "HIST_2022_2024": {
+      "name": "M2_H1_DON100_50_4Asset_Agg2pct_Pyr",
+      "window": "2022-01-01 .. 2024-12-31",
+      "initial_equity": 1000.0,
+      "final_equity": 209.25,
+      "total_ret_pct": -79.08,
+      "cagr_pct": -40.71,
+      "sharpe": -0.37,
+      "max_dd_pct": -91.39,
+      "calmar": -0.445,
+      "trades": 1594,
+      "pyramid_adds": 751,
+      "win_rate_pct": 28.5,
+      "profit_factor": 0.921,
+      "exp_r": -0.058,
+      "worst_r": -2.34,
+      "best_r": 12.77,
+      "total_swap_usd": -359.57,
+      "starved_pct": 20.9,
+      "max_margin_used_pct": 3.56,
+      "min_margin_level_pct": 2811.0,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 423,
+          "win_rate_pct": 26.7,
+          "net_pnl_usd": -674.06,
+          "swap_usd": -45.35,
+          "avg_r": -0.147,
+          "max_r": 9.4
+        },
+        "GBPUSD": {
+          "trades": 410,
+          "win_rate_pct": 25.9,
+          "net_pnl_usd": -605.46,
+          "swap_usd": -43.85,
+          "avg_r": -0.193,
+          "max_r": 12.77
+        },
+        "GOLD": {
+          "trades": 307,
+          "win_rate_pct": 27.7,
+          "net_pnl_usd": -383.27,
+          "swap_usd": -175.83,
+          "avg_r": -0.066,
+          "max_r": 9.88
+        },
+        "USDJPY": {
+          "trades": 454,
+          "win_rate_pct": 33.3,
+          "net_pnl_usd": 872.04,
+          "swap_usd": -94.53,
+          "avg_r": 0.153,
+          "max_r": 10.86
+        }
+      }
+    },
+    "VAL_2025": {
+      "name": "M2_H1_DON100_50_4Asset_Agg2pct_Pyr",
+      "window": "2025-01-01 .. 2025-12-31",
+      "initial_equity": 1000.0,
+      "final_equity": 369.26,
+      "total_ret_pct": -63.07,
+      "cagr_pct": -63.3,
+      "sharpe": -1.331,
+      "max_dd_pct": -67.93,
+      "calmar": -0.932,
+      "trades": 470,
+      "pyramid_adds": 213,
+      "win_rate_pct": 26.6,
+      "profit_factor": 0.741,
+      "exp_r": -0.206,
+      "worst_r": -1.44,
+      "best_r": 5.29,
+      "total_swap_usd": -121.76,
+      "starved_pct": 44.6,
+      "max_margin_used_pct": 2.5,
+      "min_margin_level_pct": 3997.6,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 129,
+          "win_rate_pct": 27.9,
+          "net_pnl_usd": -229.4,
+          "swap_usd": -12.53,
+          "avg_r": -0.305,
+          "max_r": 4.67
+        },
+        "GBPUSD": {
+          "trades": 125,
+          "win_rate_pct": 29.6,
+          "net_pnl_usd": -57.37,
+          "swap_usd": -12.92,
+          "avg_r": -0.123,
+          "max_r": 4.13
+        },
+        "GOLD": {
+          "trades": 79,
+          "win_rate_pct": 26.6,
+          "net_pnl_usd": -122.72,
+          "swap_usd": -61.55,
+          "avg_r": -0.056,
+          "max_r": 3.83
+        },
+        "USDJPY": {
+          "trades": 137,
+          "win_rate_pct": 22.6,
+          "net_pnl_usd": -221.25,
+          "swap_usd": -34.75,
+          "avg_r": -0.274,
+          "max_r": 5.29
+        }
+      }
+    },
+    "OOS_2026": {
+      "name": "M2_H1_DON100_50_4Asset_Agg2pct_Pyr",
+      "window": "2026-01-08 .. 2026-11-23",
+      "initial_equity": 1000.0,
+      "final_equity": 576.45,
+      "total_ret_pct": -42.35,
+      "cagr_pct": -46.78,
+      "sharpe": -0.71,
+      "max_dd_pct": -71.86,
+      "calmar": -0.651,
+      "trades": 368,
+      "pyramid_adds": 163,
+      "win_rate_pct": 29.3,
+      "profit_factor": 0.81,
+      "exp_r": -0.235,
+      "worst_r": -2.55,
+      "best_r": 6.32,
+      "total_swap_usd": -58.03,
+      "starved_pct": 52.8,
+      "max_margin_used_pct": 3.67,
+      "min_margin_level_pct": 2726.3,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 124,
+          "win_rate_pct": 29.8,
+          "net_pnl_usd": -95.28,
+          "swap_usd": -8.75,
+          "avg_r": -0.264,
+          "max_r": 5.9
+        },
+        "GBPUSD": {
+          "trades": 123,
+          "win_rate_pct": 32.5,
+          "net_pnl_usd": -278.44,
+          "swap_usd": -17.81,
+          "avg_r": -0.166,
+          "max_r": 5.8
+        },
+        "GOLD": {
+          "trades": 5,
+          "win_rate_pct": 80.0,
+          "net_pnl_usd": 276.31,
+          "swap_usd": -1.24,
+          "avg_r": 2.055,
+          "max_r": 5.24
+        },
+        "USDJPY": {
+          "trades": 116,
+          "win_rate_pct": 23.3,
+          "net_pnl_usd": -326.13,
+          "swap_usd": -30.23,
+          "avg_r": -0.377,
+          "max_r": 6.32
+        }
+      }
+    },
+    "FULL_2022_2026": {
+      "name": "M2_H1_DON100_50_4Asset_Agg2pct_Pyr",
+      "window": "2022-01-01 .. 2026-11-23",
+      "initial_equity": 1000.0,
+      "final_equity": 49.68,
+      "total_ret_pct": -95.03,
+      "cagr_pct": -49.39,
+      "sharpe": -0.662,
+      "max_dd_pct": -97.96,
+      "calmar": -0.504,
+      "trades": 1770,
+      "pyramid_adds": 814,
+      "win_rate_pct": 28.4,
+      "profit_factor": 0.908,
+      "exp_r": -0.078,
+      "worst_r": -2.34,
+      "best_r": 12.77,
+      "total_swap_usd": -371.15,
+      "starved_pct": 61.7,
+      "max_margin_used_pct": 7.39,
+      "min_margin_level_pct": 1353.8,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 488,
+          "win_rate_pct": 26.6,
+          "net_pnl_usd": -756.94,
+          "swap_usd": -47.51,
+          "avg_r": -0.18,
+          "max_r": 9.4
+        },
+        "GBPUSD": {
+          "trades": 451,
+          "win_rate_pct": 26.6,
+          "net_pnl_usd": -630.94,
+          "swap_usd": -46.1,
+          "avg_r": -0.187,
+          "max_r": 12.77
+        },
+        "GOLD": {
+          "trades": 307,
+          "win_rate_pct": 27.7,
+          "net_pnl_usd": -383.27,
+          "swap_usd": -175.83,
+          "avg_r": -0.066,
+          "max_r": 9.88
+        },
+        "USDJPY": {
+          "trades": 524,
+          "win_rate_pct": 31.9,
+          "net_pnl_usd": 820.83,
+          "swap_usd": -101.7,
+          "avg_r": 0.103,
+          "max_r": 10.86
+        }
+      }
+    }
+  },
+  "M3_H1_DON100_50_4Asset_NoPyr": {
+    "HIST_2022_2024": {
+      "name": "M3_H1_DON100_50_4Asset_NoPyr",
+      "window": "2022-01-01 .. 2024-12-31",
+      "initial_equity": 1000.0,
+      "final_equity": 238.71,
+      "total_ret_pct": -76.13,
+      "cagr_pct": -38.04,
+      "sharpe": -0.759,
+      "max_dd_pct": -84.08,
+      "calmar": -0.452,
+      "trades": 928,
+      "pyramid_adds": 0,
+      "win_rate_pct": 27.7,
+      "profit_factor": 0.868,
+      "exp_r": -0.106,
+      "worst_r": -1.93,
+      "best_r": 12.77,
+      "total_swap_usd": -232.06,
+      "starved_pct": 19.0,
+      "max_margin_used_pct": 3.38,
+      "min_margin_level_pct": 2957.6,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 242,
+          "win_rate_pct": 24.0,
+          "net_pnl_usd": -425.68,
+          "swap_usd": -28.75,
+          "avg_r": -0.197,
+          "max_r": 7.03
+        },
+        "GBPUSD": {
+          "trades": 264,
+          "win_rate_pct": 25.0,
+          "net_pnl_usd": -589.2,
+          "swap_usd": -27.43,
+          "avg_r": -0.288,
+          "max_r": 12.77
+        },
+        "GOLD": {
+          "trades": 178,
+          "win_rate_pct": 28.1,
+          "net_pnl_usd": -375.21,
+          "swap_usd": -103.85,
+          "avg_r": -0.099,
+          "max_r": 9.88
+        },
+        "USDJPY": {
+          "trades": 244,
+          "win_rate_pct": 34.0,
+          "net_pnl_usd": 628.8,
+          "swap_usd": -72.03,
+          "avg_r": 0.175,
+          "max_r": 8.87
+        }
+      }
+    },
+    "VAL_2025": {
+      "name": "M3_H1_DON100_50_4Asset_NoPyr",
+      "window": "2025-01-01 .. 2025-12-31",
+      "initial_equity": 1000.0,
+      "final_equity": 879.53,
+      "total_ret_pct": -12.05,
+      "cagr_pct": -12.12,
+      "sharpe": -0.224,
+      "max_dd_pct": -43.78,
+      "calmar": -0.277,
+      "trades": 298,
+      "pyramid_adds": 0,
+      "win_rate_pct": 29.5,
+      "profit_factor": 0.947,
+      "exp_r": -0.076,
+      "worst_r": -1.32,
+      "best_r": 5.53,
+      "total_swap_usd": -123.09,
+      "starved_pct": 20.3,
+      "max_margin_used_pct": 1.69,
+      "min_margin_level_pct": 5917.2,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 79,
+          "win_rate_pct": 29.1,
+          "net_pnl_usd": -291.93,
+          "swap_usd": -12.3,
+          "avg_r": -0.301,
+          "max_r": 4.67
+        },
+        "GBPUSD": {
+          "trades": 75,
+          "win_rate_pct": 29.3,
+          "net_pnl_usd": -30.73,
+          "swap_usd": -12.8,
+          "avg_r": -0.07,
+          "max_r": 3.63
+        },
+        "GOLD": {
+          "trades": 64,
+          "win_rate_pct": 35.9,
+          "net_pnl_usd": 389.43,
+          "swap_usd": -62.79,
+          "avg_r": 0.302,
+          "max_r": 5.53
+        },
+        "USDJPY": {
+          "trades": 80,
+          "win_rate_pct": 25.0,
+          "net_pnl_usd": -187.23,
+          "swap_usd": -35.2,
+          "avg_r": -0.163,
+          "max_r": 5.29
+        }
+      }
+    },
+    "OOS_2026": {
+      "name": "M3_H1_DON100_50_4Asset_NoPyr",
+      "window": "2026-01-08 .. 2026-11-23",
+      "initial_equity": 1000.0,
+      "final_equity": 800.94,
+      "total_ret_pct": -19.91,
+      "cagr_pct": -22.44,
+      "sharpe": -0.28,
+      "max_dd_pct": -56.25,
+      "calmar": -0.399,
+      "trades": 227,
+      "pyramid_adds": 0,
+      "win_rate_pct": 31.3,
+      "profit_factor": 0.897,
+      "exp_r": -0.164,
+      "worst_r": -1.43,
+      "best_r": 6.32,
+      "total_swap_usd": -50.78,
+      "starved_pct": 47.5,
+      "max_margin_used_pct": 3.44,
+      "min_margin_level_pct": 2908.6,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 70,
+          "win_rate_pct": 32.9,
+          "net_pnl_usd": -8.66,
+          "swap_usd": -8.73,
+          "avg_r": -0.151,
+          "max_r": 4.15
+        },
+        "GBPUSD": {
+          "trades": 67,
+          "win_rate_pct": 35.8,
+          "net_pnl_usd": -194.52,
+          "swap_usd": -15.5,
+          "avg_r": -0.151,
+          "max_r": 5.8
+        },
+        "GOLD": {
+          "trades": 11,
+          "win_rate_pct": 54.5,
+          "net_pnl_usd": 238.79,
+          "swap_usd": -3.12,
+          "avg_r": 0.789,
+          "max_r": 5.24
+        },
+        "USDJPY": {
+          "trades": 79,
+          "win_rate_pct": 22.8,
+          "net_pnl_usd": -234.68,
+          "swap_usd": -23.44,
+          "avg_r": -0.318,
+          "max_r": 6.32
+        }
+      }
+    },
+    "FULL_2022_2026": {
+      "name": "M3_H1_DON100_50_4Asset_NoPyr",
+      "window": "2022-01-01 .. 2026-11-23",
+      "initial_equity": 1000.0,
+      "final_equity": 49.5,
+      "total_ret_pct": -95.05,
+      "cagr_pct": -47.66,
+      "sharpe": -0.992,
+      "max_dd_pct": -96.69,
+      "calmar": -0.493,
+      "trades": 1254,
+      "pyramid_adds": 0,
+      "win_rate_pct": 27.6,
+      "profit_factor": 0.853,
+      "exp_r": -0.135,
+      "worst_r": -2.55,
+      "best_r": 12.77,
+      "total_swap_usd": -255.67,
+      "starved_pct": 45.3,
+      "max_margin_used_pct": 3.81,
+      "min_margin_level_pct": 2622.2,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 349,
+          "win_rate_pct": 26.1,
+          "net_pnl_usd": -480.98,
+          "swap_usd": -33.73,
+          "avg_r": -0.204,
+          "max_r": 7.03
+        },
+        "GBPUSD": {
+          "trades": 352,
+          "win_rate_pct": 25.6,
+          "net_pnl_usd": -647.76,
+          "swap_usd": -32.83,
+          "avg_r": -0.27,
+          "max_r": 12.77
+        },
+        "GOLD": {
+          "trades": 178,
+          "win_rate_pct": 28.1,
+          "net_pnl_usd": -375.21,
+          "swap_usd": -103.85,
+          "avg_r": -0.099,
+          "max_r": 9.88
+        },
+        "USDJPY": {
+          "trades": 375,
+          "win_rate_pct": 30.7,
+          "net_pnl_usd": 553.45,
+          "swap_usd": -85.26,
+          "avg_r": 0.04,
+          "max_r": 8.87
+        }
+      }
+    }
+  },
+  "M4_H1_DON100_50_H4EMA50_4Asset_Pyr": {
+    "HIST_2022_2024": {
+      "name": "M4_H1_DON100_50_H4EMA50_4Asset_Pyr",
+      "window": "2022-01-01 .. 2024-12-31",
+      "initial_equity": 1000.0,
+      "final_equity": 140.51,
+      "total_ret_pct": -85.95,
+      "cagr_pct": -48.1,
+      "sharpe": -0.55,
+      "max_dd_pct": -93.76,
+      "calmar": -0.513,
+      "trades": 1529,
+      "pyramid_adds": 719,
+      "win_rate_pct": 28.3,
+      "profit_factor": 0.905,
+      "exp_r": -0.063,
+      "worst_r": -2.34,
+      "best_r": 12.77,
+      "total_swap_usd": -325.34,
+      "starved_pct": 23.9,
+      "max_margin_used_pct": 3.95,
+      "min_margin_level_pct": 2532.0,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 414,
+          "win_rate_pct": 26.8,
+          "net_pnl_usd": -628.01,
+          "swap_usd": -38.07,
+          "avg_r": -0.165,
+          "max_r": 9.4
+        },
+        "GBPUSD": {
+          "trades": 393,
+          "win_rate_pct": 25.7,
+          "net_pnl_usd": -534.6,
+          "swap_usd": -38.39,
+          "avg_r": -0.196,
+          "max_r": 12.77
+        },
+        "GOLD": {
+          "trades": 288,
+          "win_rate_pct": 26.7,
+          "net_pnl_usd": -476.18,
+          "swap_usd": -162.97,
+          "avg_r": -0.084,
+          "max_r": 9.88
+        },
+        "USDJPY": {
+          "trades": 434,
+          "win_rate_pct": 33.2,
+          "net_pnl_usd": 779.3,
+          "swap_usd": -85.9,
+          "avg_r": 0.168,
+          "max_r": 10.86
+        }
+      }
+    },
+    "VAL_2025": {
+      "name": "M4_H1_DON100_50_H4EMA50_4Asset_Pyr",
+      "window": "2025-01-01 .. 2025-12-31",
+      "initial_equity": 1000.0,
+      "final_equity": 390.26,
+      "total_ret_pct": -60.97,
+      "cagr_pct": -61.2,
+      "sharpe": -1.287,
+      "max_dd_pct": -66.08,
+      "calmar": -0.926,
+      "trades": 460,
+      "pyramid_adds": 209,
+      "win_rate_pct": 27.2,
+      "profit_factor": 0.749,
+      "exp_r": -0.191,
+      "worst_r": -1.44,
+      "best_r": 4.67,
+      "total_swap_usd": -123.63,
+      "starved_pct": 44.1,
+      "max_margin_used_pct": 2.46,
+      "min_margin_level_pct": 4057.8,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 127,
+          "win_rate_pct": 28.3,
+          "net_pnl_usd": -227.51,
+          "swap_usd": -12.84,
+          "avg_r": -0.303,
+          "max_r": 4.67
+        },
+        "GBPUSD": {
+          "trades": 120,
+          "win_rate_pct": 30.8,
+          "net_pnl_usd": -26.2,
+          "swap_usd": -12.95,
+          "avg_r": -0.062,
+          "max_r": 4.13
+        },
+        "GOLD": {
+          "trades": 79,
+          "win_rate_pct": 26.6,
+          "net_pnl_usd": -133.62,
+          "swap_usd": -62.94,
+          "avg_r": -0.057,
+          "max_r": 3.83
+        },
+        "USDJPY": {
+          "trades": 134,
+          "win_rate_pct": 23.1,
+          "net_pnl_usd": -222.41,
+          "swap_usd": -34.89,
+          "avg_r": -0.279,
+          "max_r": 4.54
+        }
+      }
+    },
+    "OOS_2026": {
+      "name": "M4_H1_DON100_50_H4EMA50_4Asset_Pyr",
+      "window": "2026-01-08 .. 2026-11-23",
+      "initial_equity": 1000.0,
+      "final_equity": 497.85,
+      "total_ret_pct": -50.21,
+      "cagr_pct": -55.0,
+      "sharpe": -1.086,
+      "max_dd_pct": -74.45,
+      "calmar": -0.739,
+      "trades": 346,
+      "pyramid_adds": 154,
+      "win_rate_pct": 29.5,
+      "profit_factor": 0.741,
+      "exp_r": -0.27,
+      "worst_r": -2.55,
+      "best_r": 5.9,
+      "total_swap_usd": -45.72,
+      "starved_pct": 54.9,
+      "max_margin_used_pct": 3.67,
+      "min_margin_level_pct": 2726.3,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 117,
+          "win_rate_pct": 30.8,
+          "net_pnl_usd": -111.31,
+          "swap_usd": -7.2,
+          "avg_r": -0.253,
+          "max_r": 5.9
+        },
+        "GBPUSD": {
+          "trades": 118,
+          "win_rate_pct": 31.4,
+          "net_pnl_usd": -331.44,
+          "swap_usd": -13.71,
+          "avg_r": -0.274,
+          "max_r": 4.23
+        },
+        "GOLD": {
+          "trades": 4,
+          "win_rate_pct": 75.0,
+          "net_pnl_usd": 202.88,
+          "swap_usd": -1.39,
+          "avg_r": 1.936,
+          "max_r": 5.24
+        },
+        "USDJPY": {
+          "trades": 107,
+          "win_rate_pct": 24.3,
+          "net_pnl_usd": -262.27,
+          "swap_usd": -23.42,
+          "avg_r": -0.367,
+          "max_r": 5.51
+        }
+      }
+    },
+    "FULL_2022_2026": {
+      "name": "M4_H1_DON100_50_H4EMA50_4Asset_Pyr",
+      "window": "2022-01-01 .. 2026-11-23",
+      "initial_equity": 1000.0,
+      "final_equity": 49.11,
+      "total_ret_pct": -95.09,
+      "cagr_pct": -49.44,
+      "sharpe": -0.652,
+      "max_dd_pct": -97.82,
+      "calmar": -0.505,
+      "trades": 1661,
+      "pyramid_adds": 763,
+      "win_rate_pct": 28.2,
+      "profit_factor": 0.897,
+      "exp_r": -0.078,
+      "worst_r": -2.34,
+      "best_r": 12.77,
+      "total_swap_usd": -333.8,
+      "starved_pct": 64.4,
+      "max_margin_used_pct": 7.36,
+      "min_margin_level_pct": 1358.6,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 458,
+          "win_rate_pct": 27.1,
+          "net_pnl_usd": -662.75,
+          "swap_usd": -39.18,
+          "avg_r": -0.174,
+          "max_r": 9.4
+        },
+        "GBPUSD": {
+          "trades": 419,
+          "win_rate_pct": 26.0,
+          "net_pnl_usd": -559.68,
+          "swap_usd": -39.17,
+          "avg_r": -0.203,
+          "max_r": 12.77
+        },
+        "GOLD": {
+          "trades": 288,
+          "win_rate_pct": 26.7,
+          "net_pnl_usd": -476.18,
+          "swap_usd": -162.97,
+          "avg_r": -0.084,
+          "max_r": 9.88
+        },
+        "USDJPY": {
+          "trades": 496,
+          "win_rate_pct": 32.1,
+          "net_pnl_usd": 747.72,
+          "swap_usd": -92.48,
+          "avg_r": 0.121,
+          "max_r": 10.86
+        }
+      }
+    }
+  },
+  "M5_H4_DON55_20_4Asset_Agg2pct_Pyr": {
+    "HIST_2022_2024": {
+      "name": "M5_H4_DON55_20_4Asset_Agg2pct_Pyr",
+      "window": "2022-01-01 .. 2024-12-31",
+      "initial_equity": 1000.0,
+      "final_equity": 966.31,
+      "total_ret_pct": -3.37,
+      "cagr_pct": -1.14,
+      "sharpe": 0.252,
+      "max_dd_pct": -61.05,
+      "calmar": -0.019,
+      "trades": 594,
+      "pyramid_adds": 285,
+      "win_rate_pct": 31.0,
+      "profit_factor": 0.993,
+      "exp_r": 0.049,
+      "worst_r": -1.47,
+      "best_r": 10.27,
+      "total_swap_usd": -404.22,
+      "starved_pct": 9.4,
+      "max_margin_used_pct": 1.65,
+      "min_margin_level_pct": 6075.1,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 144,
+          "win_rate_pct": 27.1,
+          "net_pnl_usd": -368.46,
+          "swap_usd": -36.39,
+          "avg_r": -0.204,
+          "max_r": 4.64
+        },
+        "GBPUSD": {
+          "trades": 148,
+          "win_rate_pct": 28.4,
+          "net_pnl_usd": 143.38,
+          "swap_usd": -37.31,
+          "avg_r": 0.047,
+          "max_r": 8.04
+        },
+        "GOLD": {
+          "trades": 143,
+          "win_rate_pct": 28.0,
+          "net_pnl_usd": -426.04,
+          "swap_usd": -269.97,
+          "avg_r": -0.108,
+          "max_r": 7.93
+        },
+        "USDJPY": {
+          "trades": 159,
+          "win_rate_pct": 39.6,
+          "net_pnl_usd": 617.42,
+          "swap_usd": -60.54,
+          "avg_r": 0.421,
+          "max_r": 10.27
+        }
+      }
+    },
+    "VAL_2025": {
+      "name": "M5_H4_DON55_20_4Asset_Agg2pct_Pyr",
+      "window": "2025-01-01 .. 2025-12-31",
+      "initial_equity": 1000.0,
+      "final_equity": 299.85,
+      "total_ret_pct": -70.01,
+      "cagr_pct": -70.24,
+      "sharpe": -3.098,
+      "max_dd_pct": -70.88,
+      "calmar": -0.991,
+      "trades": 137,
+      "pyramid_adds": 41,
+      "win_rate_pct": 16.8,
+      "profit_factor": 0.223,
+      "exp_r": -0.567,
+      "worst_r": -1.5,
+      "best_r": 4.56,
+      "total_swap_usd": -54.31,
+      "starved_pct": 61.1,
+      "max_margin_used_pct": 1.58,
+      "min_margin_level_pct": 6321.8,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 40,
+          "win_rate_pct": 22.5,
+          "net_pnl_usd": -149.77,
+          "swap_usd": -11.74,
+          "avg_r": -0.474,
+          "max_r": 4.56
+        },
+        "GBPUSD": {
+          "trades": 45,
+          "win_rate_pct": 17.8,
+          "net_pnl_usd": -222.97,
+          "swap_usd": -8.77,
+          "avg_r": -0.536,
+          "max_r": 2.53
+        },
+        "GOLD": {
+          "trades": 7,
+          "win_rate_pct": 14.3,
+          "net_pnl_usd": -59.31,
+          "swap_usd": -16.68,
+          "avg_r": -0.327,
+          "max_r": 2.12
+        },
+        "USDJPY": {
+          "trades": 45,
+          "win_rate_pct": 11.1,
+          "net_pnl_usd": -268.1,
+          "swap_usd": -17.12,
+          "avg_r": -0.719,
+          "max_r": 2.21
+        }
+      }
+    },
+    "OOS_2026": {
+      "name": "M5_H4_DON55_20_4Asset_Agg2pct_Pyr",
+      "window": "2026-01-08 .. 2026-11-23",
+      "initial_equity": 1000.0,
+      "final_equity": 946.49,
+      "total_ret_pct": -5.35,
+      "cagr_pct": -6.1,
+      "sharpe": 0.047,
+      "max_dd_pct": -32.16,
+      "calmar": -0.19,
+      "trades": 126,
+      "pyramid_adds": 62,
+      "win_rate_pct": 34.1,
+      "profit_factor": 0.923,
+      "exp_r": -0.061,
+      "worst_r": -1.25,
+      "best_r": 5.6,
+      "total_swap_usd": -33.95,
+      "starved_pct": 59.7,
+      "max_margin_used_pct": 1.95,
+      "min_margin_level_pct": 5136.3,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 40,
+          "win_rate_pct": 35.0,
+          "net_pnl_usd": -18.7,
+          "swap_usd": -5.63,
+          "avg_r": -0.017,
+          "max_r": 5.6
+        },
+        "GBPUSD": {
+          "trades": 40,
+          "win_rate_pct": 32.5,
+          "net_pnl_usd": 12.34,
+          "swap_usd": -12.12,
+          "avg_r": -0.033,
+          "max_r": 3.91
+        },
+        "USDJPY": {
+          "trades": 46,
+          "win_rate_pct": 34.8,
+          "net_pnl_usd": -47.15,
+          "swap_usd": -16.2,
+          "avg_r": -0.122,
+          "max_r": 3.63
+        }
+      }
+    },
+    "FULL_2022_2026": {
+      "name": "M5_H4_DON55_20_4Asset_Agg2pct_Pyr",
+      "window": "2022-01-01 .. 2026-11-23",
+      "initial_equity": 1000.0,
+      "final_equity": 494.47,
+      "total_ret_pct": -50.55,
+      "cagr_pct": -13.42,
+      "sharpe": -0.073,
+      "max_dd_pct": -72.85,
+      "calmar": -0.184,
+      "trades": 872,
+      "pyramid_adds": 398,
+      "win_rate_pct": 29.4,
+      "profit_factor": 0.917,
+      "exp_r": -0.056,
+      "worst_r": -1.5,
+      "best_r": 10.27,
+      "total_swap_usd": -545.75,
+      "starved_pct": 34.2,
+      "max_margin_used_pct": 1.97,
+      "min_margin_level_pct": 5078.2,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 226,
+          "win_rate_pct": 27.4,
+          "net_pnl_usd": -545.05,
+          "swap_usd": -53.14,
+          "avg_r": -0.224,
+          "max_r": 5.6
+        },
+        "GBPUSD": {
+          "trades": 236,
+          "win_rate_pct": 26.7,
+          "net_pnl_usd": -94.06,
+          "swap_usd": -55.86,
+          "avg_r": -0.089,
+          "max_r": 8.04
+        },
+        "GOLD": {
+          "trades": 160,
+          "win_rate_pct": 28.7,
+          "net_pnl_usd": -181.44,
+          "swap_usd": -340.86,
+          "avg_r": -0.042,
+          "max_r": 7.93
+        },
+        "USDJPY": {
+          "trades": 250,
+          "win_rate_pct": 34.0,
+          "net_pnl_usd": 315.02,
+          "swap_usd": -95.89,
+          "avg_r": 0.118,
+          "max_r": 10.27
+        }
+      }
+    }
+  },
+  "M6_H1_DON100_50_5Asset_Agg2pct_Pyr": {
+    "HIST_2022_2024": {
+      "name": "M6_H1_DON100_50_5Asset_Agg2pct_Pyr",
+      "window": "2022-01-01 .. 2024-12-31",
+      "initial_equity": 1000.0,
+      "final_equity": 93.86,
+      "total_ret_pct": -90.61,
+      "cagr_pct": -54.64,
+      "sharpe": -0.413,
+      "max_dd_pct": -95.11,
+      "calmar": -0.575,
+      "trades": 1788,
+      "pyramid_adds": 845,
+      "win_rate_pct": 29.9,
+      "profit_factor": 0.906,
+      "exp_r": -0.048,
+      "worst_r": -2.34,
+      "best_r": 12.77,
+      "total_swap_usd": -268.91,
+      "starved_pct": 46.7,
+      "max_margin_used_pct": 5.47,
+      "min_margin_level_pct": 1828.3,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 409,
+          "win_rate_pct": 27.1,
+          "net_pnl_usd": -398.4,
+          "swap_usd": -34.35,
+          "avg_r": -0.125,
+          "max_r": 9.4
+        },
+        "GBPUSD": {
+          "trades": 395,
+          "win_rate_pct": 26.1,
+          "net_pnl_usd": -315.83,
+          "swap_usd": -35.06,
+          "avg_r": -0.184,
+          "max_r": 12.77
+        },
+        "GOLD": {
+          "trades": 260,
+          "win_rate_pct": 27.3,
+          "net_pnl_usd": -385.09,
+          "swap_usd": -127.65,
+          "avg_r": -0.095,
+          "max_r": 9.88
+        },
+        "US100Cash": {
+          "trades": 308,
+          "win_rate_pct": 35.1,
+          "net_pnl_usd": -251.62,
+          "swap_usd": -1.07,
+          "avg_r": -0.047,
+          "max_r": 5.98
+        },
+        "USDJPY": {
+          "trades": 416,
+          "win_rate_pct": 34.1,
+          "net_pnl_usd": 444.8,
+          "swap_usd": -70.77,
+          "avg_r": 0.187,
+          "max_r": 10.86
+        }
+      }
+    },
+    "VAL_2025": {
+      "name": "M6_H1_DON100_50_5Asset_Agg2pct_Pyr",
+      "window": "2025-01-01 .. 2025-12-31",
+      "initial_equity": 1000.0,
+      "final_equity": 443.36,
+      "total_ret_pct": -55.66,
+      "cagr_pct": -55.89,
+      "sharpe": -0.734,
+      "max_dd_pct": -67.57,
+      "calmar": -0.827,
+      "trades": 589,
+      "pyramid_adds": 275,
+      "win_rate_pct": 28.4,
+      "profit_factor": 0.842,
+      "exp_r": -0.16,
+      "worst_r": -1.37,
+      "best_r": 8.82,
+      "total_swap_usd": -127.16,
+      "starved_pct": 45.2,
+      "max_margin_used_pct": 2.47,
+      "min_margin_level_pct": 4055.9,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 125,
+          "win_rate_pct": 27.2,
+          "net_pnl_usd": -228.55,
+          "swap_usd": -13.06,
+          "avg_r": -0.32,
+          "max_r": 4.67
+        },
+        "GBPUSD": {
+          "trades": 123,
+          "win_rate_pct": 30.1,
+          "net_pnl_usd": -30.56,
+          "swap_usd": -13.4,
+          "avg_r": -0.109,
+          "max_r": 4.13
+        },
+        "GOLD": {
+          "trades": 82,
+          "win_rate_pct": 26.8,
+          "net_pnl_usd": -70.03,
+          "swap_usd": -64.03,
+          "avg_r": -0.014,
+          "max_r": 3.83
+        },
+        "US100Cash": {
+          "trades": 126,
+          "win_rate_pct": 34.9,
+          "net_pnl_usd": 2.22,
+          "swap_usd": -0.6,
+          "avg_r": -0.023,
+          "max_r": 8.82
+        },
+        "USDJPY": {
+          "trades": 133,
+          "win_rate_pct": 22.6,
+          "net_pnl_usd": -229.72,
+          "swap_usd": -36.06,
+          "avg_r": -0.277,
+          "max_r": 5.29
+        }
+      }
+    },
+    "OOS_2026": {
+      "name": "M6_H1_DON100_50_5Asset_Agg2pct_Pyr",
+      "window": "2026-01-08 .. 2026-11-23",
+      "initial_equity": 1000.0,
+      "final_equity": 513.74,
+      "total_ret_pct": -48.63,
+      "cagr_pct": -53.35,
+      "sharpe": -0.399,
+      "max_dd_pct": -73.25,
+      "calmar": -0.728,
+      "trades": 458,
+      "pyramid_adds": 204,
+      "win_rate_pct": 30.6,
+      "profit_factor": 0.84,
+      "exp_r": -0.197,
+      "worst_r": -2.55,
+      "best_r": 6.64,
+      "total_swap_usd": -52.45,
+      "starved_pct": 55.5,
+      "max_margin_used_pct": 3.67,
+      "min_margin_level_pct": 2726.3,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 124,
+          "win_rate_pct": 29.8,
+          "net_pnl_usd": -117.09,
+          "swap_usd": -7.57,
+          "avg_r": -0.264,
+          "max_r": 5.9
+        },
+        "GBPUSD": {
+          "trades": 122,
+          "win_rate_pct": 32.8,
+          "net_pnl_usd": -256.29,
+          "swap_usd": -15.97,
+          "avg_r": -0.159,
+          "max_r": 5.8
+        },
+        "GOLD": {
+          "trades": 3,
+          "win_rate_pct": 100.0,
+          "net_pnl_usd": 242.55,
+          "swap_usd": -1.39,
+          "avg_r": 2.915,
+          "max_r": 5.24
+        },
+        "US100Cash": {
+          "trades": 93,
+          "win_rate_pct": 35.5,
+          "net_pnl_usd": -103.21,
+          "swap_usd": -0.44,
+          "avg_r": -0.034,
+          "max_r": 6.64
+        },
+        "USDJPY": {
+          "trades": 116,
+          "win_rate_pct": 23.3,
+          "net_pnl_usd": -252.22,
+          "swap_usd": -27.07,
+          "avg_r": -0.377,
+          "max_r": 6.32
+        }
+      }
+    },
+    "FULL_2022_2026": {
+      "name": "M6_H1_DON100_50_5Asset_Agg2pct_Pyr",
+      "window": "2022-01-01 .. 2026-11-23",
+      "initial_equity": 1000.0,
+      "final_equity": 49.62,
+      "total_ret_pct": -95.04,
+      "cagr_pct": -48.96,
+      "sharpe": -0.44,
+      "max_dd_pct": -97.41,
+      "calmar": -0.503,
+      "trades": 1891,
+      "pyramid_adds": 880,
+      "win_rate_pct": 29.9,
+      "profit_factor": 0.903,
+      "exp_r": -0.056,
+      "worst_r": -2.34,
+      "best_r": 12.77,
+      "total_swap_usd": -270.02,
+      "starved_pct": 74.0,
+      "max_margin_used_pct": 7.15,
+      "min_margin_level_pct": 1399.1,
+      "by_symbol": {
+        "EURUSD": {
+          "trades": 453,
+          "win_rate_pct": 28.0,
+          "net_pnl_usd": -410.05,
+          "swap_usd": -35.35,
+          "avg_r": -0.124,
+          "max_r": 9.4
+        },
+        "GBPUSD": {
+          "trades": 406,
+          "win_rate_pct": 25.6,
+          "net_pnl_usd": -338.1,
+          "swap_usd": -35.46,
+          "avg_r": -0.198,
+          "max_r": 12.77
+        },
+        "GOLD": {
+          "trades": 260,
+          "win_rate_pct": 27.3,
+          "net_pnl_usd": -385.09,
+          "swap_usd": -127.65,
+          "avg_r": -0.095,
+          "max_r": 9.88
+        },
+        "US100Cash": {
+          "trades": 308,
+          "win_rate_pct": 35.1,
+          "net_pnl_usd": -251.62,
+          "swap_usd": -1.07,
+          "avg_r": -0.047,
+          "max_r": 5.98
+        },
+        "USDJPY": {
+          "trades": 464,
+          "win_rate_pct": 33.4,
+          "net_pnl_usd": 434.49,
+          "swap_usd": -70.48,
+          "avg_r": 0.151,
+          "max_r": 10.86
+        }
+      }
+    }
+  },
+  "M7_GOLD_ONLY_H1_DON100_50_Pyr": {
+    "HIST_2022_2024": {
+      "name": "M7_GOLD_ONLY_H1_DON100_50_Pyr",
+      "window": "2022-01-01 .. 2024-12-31",
+      "initial_equity": 1000.0,
+      "final_equity": 561.8,
+      "total_ret_pct": -43.82,
+      "cagr_pct": -17.54,
+      "sharpe": -0.2,
+      "max_dd_pct": -60.26,
+      "calmar": -0.291,
+      "trades": 393,
+      "pyramid_adds": 194,
+      "win_rate_pct": 27.2,
+      "profit_factor": 0.855,
+      "exp_r": -0.062,
+      "worst_r": -1.57,
+      "best_r": 9.88,
+      "total_swap_usd": -218.82,
+      "starved_pct": 8.3,
+      "max_margin_used_pct": 0.0,
+      "min_margin_level_pct": null,
+      "by_symbol": {
+        "GOLD": {
+          "trades": 393,
+          "win_rate_pct": 27.2,
+          "net_pnl_usd": -438.2,
+          "swap_usd": -218.82,
+          "avg_r": -0.062,
+          "max_r": 9.88
+        }
+      }
+    },
+    "VAL_2025": {
+      "name": "M7_GOLD_ONLY_H1_DON100_50_Pyr",
+      "window": "2025-01-01 .. 2025-12-31",
+      "initial_equity": 1000.0,
+      "final_equity": 900.34,
+      "total_ret_pct": -9.97,
+      "cagr_pct": -10.05,
+      "sharpe": 0.05,
+      "max_dd_pct": -45.27,
+      "calmar": -0.222,
+      "trades": 141,
+      "pyramid_adds": 79,
+      "win_rate_pct": 26.2,
+      "profit_factor": 0.945,
+      "exp_r": -0.016,
+      "worst_r": -1.18,
+      "best_r": 3.88,
+      "total_swap_usd": -115.38,
+      "starved_pct": 43.1,
+      "max_margin_used_pct": 0.0,
+      "min_margin_level_pct": null,
+      "by_symbol": {
+        "GOLD": {
+          "trades": 141,
+          "win_rate_pct": 26.2,
+          "net_pnl_usd": -99.66,
+          "swap_usd": -115.38,
+          "avg_r": -0.016,
+          "max_r": 3.88
+        }
+      }
+    },
+    "OOS_2026": {
+      "name": "M7_GOLD_ONLY_H1_DON100_50_Pyr",
+      "window": "2026-01-08 .. 2026-11-23",
+      "initial_equity": 1000.0,
+      "final_equity": 993.55,
+      "total_ret_pct": -0.64,
+      "cagr_pct": -0.74,
+      "sharpe": 0.116,
+      "max_dd_pct": -38.12,
+      "calmar": -0.02,
+      "trades": 23,
+      "pyramid_adds": 10,
+      "win_rate_pct": 34.8,
+      "profit_factor": 0.987,
+      "exp_r": 0.103,
+      "worst_r": -1.39,
+      "best_r": 5.24,
+      "total_swap_usd": -9.4,
+      "starved_pct": 93.8,
+      "max_margin_used_pct": 0.0,
+      "min_margin_level_pct": null,
+      "by_symbol": {
+        "GOLD": {
+          "trades": 23,
+          "win_rate_pct": 34.8,
+          "net_pnl_usd": -6.45,
+          "swap_usd": -9.4,
+          "avg_r": 0.103,
+          "max_r": 5.24
+        }
+      }
+    },
+    "FULL_2022_2026": {
+      "name": "M7_GOLD_ONLY_H1_DON100_50_Pyr",
+      "window": "2022-01-01 .. 2026-11-23",
+      "initial_equity": 1000.0,
+      "final_equity": 536.81,
+      "total_ret_pct": -46.32,
+      "cagr_pct": -11.97,
+      "sharpe": -0.129,
+      "max_dd_pct": -60.26,
+      "calmar": -0.199,
+      "trades": 444,
+      "pyramid_adds": 219,
+      "win_rate_pct": 26.8,
+      "profit_factor": 0.868,
+      "exp_r": -0.057,
+      "worst_r": -1.57,
+      "best_r": 9.88,
+      "total_swap_usd": -263.39,
+      "starved_pct": 70.2,
+      "max_margin_used_pct": 0.0,
+      "min_margin_level_pct": null,
+      "by_symbol": {
+        "GOLD": {
+          "trades": 444,
+          "win_rate_pct": 26.8,
+          "net_pnl_usd": -463.19,
+          "swap_usd": -263.39,
+          "avg_r": -0.057,
+          "max_r": 9.88
+        }
+      }
+    }
+  }
+}

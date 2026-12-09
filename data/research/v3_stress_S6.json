@@ -1,0 +1,53 @@
+{
+  "strategy": "S6",
+  "full_period": {
+    "sharpe": -0.004,
+    "max_dd": -0.1992,
+    "n_orders": 133,
+    "n_stops": 27,
+    "halted": true,
+    "dd_mode_share": {
+      "FREEZE": 0.005,
+      "HALF": 0.17,
+      "HALT": 0.562,
+      "NORMAL": 0.263
+    },
+    "total_cost_pct_of_capital": 1.32,
+    "total_swap_pct_of_capital": -17.9,
+    "final_equity": 9766.16
+  },
+  "windows": {
+    "GFC_2008": {
+      "tested": true,
+      "max_dd": -0.0751,
+      "return": -0.0189,
+      "passes_dd_20": true
+    },
+    "GOLD_PEAK_2011": {
+      "tested": true,
+      "max_dd": -0.0584,
+      "return": 0.038,
+      "passes_dd_20": true
+    },
+    "GOLD_CRASH_2013": {
+      "tested": true,
+      "max_dd": -0.0502,
+      "return": 0.0813,
+      "passes_dd_20": true
+    },
+    "COVID_2020": {
+      "tested": false,
+      "note": "strategy halted at -20% on 2018-02-06; flat afterwards"
+    },
+    "GEOPOLITICS_2022_2026": {
+      "tested": false,
+      "note": "strategy halted at -20% on 2018-02-06; flat afterwards"
+    }
+  },
+  "halt_date": "2018-02-06",
+  "all_tested_windows_pass": true,
+  "untested_windows": [
+    "COVID_2020",
+    "GEOPOLITICS_2022_2026"
+  ]
+}

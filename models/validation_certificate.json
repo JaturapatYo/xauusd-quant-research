@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "created_at": "2026-10-17T13:37:41.646732+00:00",
+  "strategy_id": "S6",
+  "n_trials": 10,
+  "hold_out_period": [
+    "2023-01-01",
+    "2026-10-16"
+  ],
+  "hold_out": {
+    "sharpe": 1.12,
+    "bh_sharpe": 1.179,
+    "cagr": 0.0741,
+    "vol_ann": 0.064,
+    "max_dd": -0.0746,
+    "rolling_12m_positive": 0.904,
+    "worst_year": -0.0086,
+    "dsr": 0.934,
+    "ci95_mean_daily": [
+      1.1e-05,
+      0.000563
+    ],
+    "days": 979
+  },
+  "code_files": {
+    "signals.py": "1447babb5d7883fd38124ac8fb9bb7611baeb76a5e25ac984ce89800ec730728",
+    "sizing.py": "71a8207f65b723e9146758bf6e42bbda319940b0567e2d0614b2ac4cffda00d5"
+  },
+  "source": "research.v3_run certify",
+  "passed_at_creation": false,
+  "decision_at_creation": "Hold-out failed: G1 Sharpe > 1.15 and > buy-and-hold, G5 DSR >= 0.95"
+}

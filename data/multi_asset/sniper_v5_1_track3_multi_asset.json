@@ -1,0 +1,4580 @@
+{
+  "track": "track3_multi_asset",
+  "generated_at_utc": "2026-12-04T09:59:11.392158+00:00",
+  "holdout_unlocked": true,
+  "total_trials": 16,
+  "max_trials_budget": 16,
+  "n_combined_dsr": 48,
+  "prefix_invariance_self_check": {
+    "passed": true,
+    "checked_indices": [
+      240,
+      360,
+      480,
+      519
+    ],
+    "primitives": 5
+  },
+  "blind_vault_splits": {
+    "design": "2019-01-01 00:00:00 .. 2025-02-28 23:59:59",
+    "embargo_1": "2025-03-01 00:00:00 .. 2025-03-07 23:59:59",
+    "val": "2025-03-08 00:00:00 .. 2025-12-31 23:59:59",
+    "embargo_2": "2026-01-01 00:00:00 .. 2026-01-07 23:59:59",
+    "holdout": "2026-01-08 00:00:00 .. 2026-11-23 23:59:59"
+  },
+  "symbol_specs": {
+    "GOLD": {
+      "symbol": "GOLD",
+      "digits": 2,
+      "point": 0.01,
+      "contract_size": 100.0,
+      "tick_size": 0.01,
+      "tick_value": 1.0,
+      "volume_min": 0.01,
+      "volume_max": 50.0,
+      "volume_step": 0.001,
+      "swap_mode": 1,
+      "swap_long": -69.5,
+      "swap_short": 0.0,
+      "triple_swap_weekday": 2,
+      "fallback_spread_pts": 30.0,
+      "slip_pts": 2.0
+    },
+    "EURUSD": {
+      "symbol": "EURUSD",
+      "digits": 5,
+      "point": 1e-05,
+      "contract_size": 100000.0,
+      "tick_size": 1e-05,
+      "tick_value": 1.0,
+      "volume_min": 0.01,
+      "volume_max": 50.0,
+      "volume_step": 0.001,
+      "swap_mode": 1,
+      "swap_long": -7.83,
+      "swap_short": 0.0,
+      "triple_swap_weekday": 2,
+      "fallback_spread_pts": 16.0,
+      "slip_pts": 2.0
+    },
+    "USDJPY": {
+      "symbol": "USDJPY",
+      "digits": 3,
+      "point": 0.001,
+      "contract_size": 100000.0,
+      "tick_size": 0.001,
+      "tick_value": 0.6265585644290171,
+      "volume_min": 0.01,
+      "volume_max": 50.0,
+      "volume_step": 0.001,
+      "swap_mode": 1,
+      "swap_long": 2.11,
+      "swap_short": -29.59,
+      "triple_swap_weekday": 2,
+      "fallback_spread_pts": 16.0,
+      "slip_pts": 2.0
+    },
+    "GBPUSD": {
+      "symbol": "GBPUSD",
+      "digits": 5,
+      "point": 1e-05,
+      "contract_size": 100000.0,
+      "tick_size": 1e-05,
+      "tick_value": 1.0,
+      "volume_min": 0.01,
+      "volume_max": 50.0,
+      "volume_step": 0.001,
+      "swap_mode": 1,
+      "swap_long": -3.66,
+      "swap_short": -3.84,
+      "triple_swap_weekday": 2,
+      "fallback_spread_pts": 19.0,
+      "slip_pts": 2.0
+    },
+    "US100Cash": {
+      "symbol": "US100Cash",
+      "digits": 2,
+      "point": 0.01,
+      "contract_size": 1.0,
+      "tick_size": 0.01,
+      "tick_value": 0.01,
+      "volume_min": 0.1,
+      "volume_max": 240.0,
+      "volume_step": 0.1,
+      "swap_mode": 3,
+      "swap_long": -4.48,
+      "swap_short": 0.0,
+      "triple_swap_weekday": 4,
+      "fallback_spread_pts": 220.0,
+      "slip_pts": 10.0
+    },
+    "US500Cash": {
+      "symbol": "US500Cash",
+      "digits": 2,
+      "point": 0.01,
+      "contract_size": 1.0,
+      "tick_size": 0.01,
+      "tick_value": 0.01,
+      "volume_min": 0.1,
+      "volume_max": 870.0,
+      "volume_step": 0.1,
+      "swap_mode": 3,
+      "swap_long": -1.24,
+      "swap_short": 0.0,
+      "triple_swap_weekday": 4,
+      "fallback_spread_pts": 65.0,
+      "slip_pts": 3.0
+    },
+    "OILCash": {
+      "symbol": "OILCash",
+      "digits": 2,
+      "point": 0.01,
+      "contract_size": 100.0,
+      "tick_size": 0.01,
+      "tick_value": 1.0,
+      "volume_min": 0.01,
+      "volume_max": 420.0,
+      "volume_step": 0.01,
+      "swap_mode": 3,
+      "swap_long": 0.0,
+      "swap_short": 0.0,
+      "triple_swap_weekday": 4,
+      "fallback_spread_pts": 4.0,
+      "slip_pts": 1.0
+    }
+  },
+  "trials": [
+    {
+      "trial_num": 1,
+      "id": "S1_GOLD_H4_SWEEP_OF",
+      "kind": "sleeve",
+      "symbol": "GOLD",
+      "tf": "H4",
+      "archetype": "sweep_of",
+      "risk_pct": 0.0125,
+      "train": {
+        "start_eq": 1000.0,
+        "end_eq": 1117.24,
+        "total_ret_pct": 11.72,
+        "cagr_pct": 1.82,
+        "max_dd_pct": -23.16,
+        "calmar": 0.08,
+        "sharpe": 0.19,
+        "pf": 1.108,
+        "wr_pct": 41.0,
+        "avg_r": 0.0754,
+        "med_hold_hrs": 68.0,
+        "total_swap_usd": -190.71,
+        "trades": 100,
+        "trades_per_day": 0.05,
+        "p_boot": 0.3285,
+        "dsr": 0.0404,
+        "halted": false,
+        "per_sleeve": {
+          "S1_GOLD_H4_SWEEP_OF": {
+            "trades": 100,
+            "wr_pct": 41.0,
+            "pf": 1.108,
+            "net_pnl": 117.24,
+            "avg_r": 0.075
+          }
+        }
+      },
+      "val": {
+        "start_eq": 1000.0,
+        "end_eq": 974.89,
+        "total_ret_pct": -2.51,
+        "cagr_pct": -3.08,
+        "max_dd_pct": -5.31,
+        "calmar": -0.58,
+        "sharpe": -0.37,
+        "pf": 0.178,
+        "wr_pct": 50.0,
+        "avg_r": -0.4419,
+        "med_hold_hrs": 72.0,
+        "total_swap_usd": -5.56,
+        "trades": 2,
+        "trades_per_day": 0.01,
+        "p_boot": 1.0,
+        "dsr": 0.0052,
+        "halted": false,
+        "per_sleeve": {
+          "S1_GOLD_H4_SWEEP_OF": {
+            "trades": 2,
+            "wr_pct": 50.0,
+            "pf": 0.178,
+            "net_pnl": -25.11,
+            "avg_r": -0.442
+          }
+        }
+      }
+    },
+    {
+      "trial_num": 2,
+      "id": "S2_GBPUSD_H4_MR",
+      "kind": "sleeve",
+      "symbol": "GBPUSD",
+      "tf": "H4",
+      "archetype": "h4_mr",
+      "risk_pct": 0.0125,
+      "train": {
+        "start_eq": 1000.0,
+        "end_eq": 1551.46,
+        "total_ret_pct": 55.15,
+        "cagr_pct": 7.39,
+        "max_dd_pct": -9.03,
+        "calmar": 0.82,
+        "sharpe": 0.92,
+        "pf": 1.536,
+        "wr_pct": 50.0,
+        "avg_r": 0.2601,
+        "med_hold_hrs": 54.0,
+        "total_swap_usd": -36.7,
+        "trades": 130,
+        "trades_per_day": 0.07,
+        "p_boot": 0.011,
+        "dsr": 0.6121,
+        "halted": false,
+        "per_sleeve": {
+          "S2_GBPUSD_H4_MR": {
+            "trades": 130,
+            "wr_pct": 50.0,
+            "pf": 1.536,
+            "net_pnl": 551.46,
+            "avg_r": 0.26
+          }
+        }
+      },
+      "val": {
+        "start_eq": 1000.0,
+        "end_eq": 1015.13,
+        "total_ret_pct": 1.51,
+        "cagr_pct": 1.86,
+        "max_dd_pct": -5.49,
+        "calmar": 0.34,
+        "sharpe": 0.27,
+        "pf": 1.111,
+        "wr_pct": 42.1,
+        "avg_r": 0.0751,
+        "med_hold_hrs": 60.0,
+        "total_swap_usd": -4.45,
+        "trades": 19,
+        "trades_per_day": 0.07,
+        "p_boot": 0.3935,
+        "dsr": 0.0229,
+        "halted": false,
+        "per_sleeve": {
+          "S2_GBPUSD_H4_MR": {
+            "trades": 19,
+            "wr_pct": 42.1,
+            "pf": 1.111,
+            "net_pnl": 15.13,
+            "avg_r": 0.075
+          }
+        }
+      }
+    },
+    {
+      "trial_num": 3,
+      "id": "S3_OIL_H4_MR",
+      "kind": "sleeve",
+      "symbol": "OILCash",
+      "tf": "H4",
+      "archetype": "h4_mr",
+      "risk_pct": 0.0125,
+      "train": {
+        "start_eq": 1000.0,
+        "end_eq": 1168.32,
+        "total_ret_pct": 16.83,
+        "cagr_pct": 2.56,
+        "max_dd_pct": -11.67,
+        "calmar": 0.22,
+        "sharpe": 0.33,
+        "pf": 1.153,
+        "wr_pct": 42.7,
+        "avg_r": 0.1081,
+        "med_hold_hrs": 60.0,
+        "total_swap_usd": 0.0,
+        "trades": 150,
+        "trades_per_day": 0.08,
+        "p_boot": 0.155,
+        "dsr": 0.0882,
+        "halted": false,
+        "per_sleeve": {
+          "S3_OIL_H4_MR": {
+            "trades": 150,
+            "wr_pct": 42.7,
+            "pf": 1.153,
+            "net_pnl": 168.32,
+            "avg_r": 0.108
+          }
+        }
+      },
+      "val": {
+        "start_eq": 1000.0,
+        "end_eq": 952.67,
+        "total_ret_pct": -4.73,
+        "cagr_pct": -5.8,
+        "max_dd_pct": -9.49,
+        "calmar": -0.61,
+        "sharpe": -0.69,
+        "pf": 0.688,
+        "wr_pct": 31.6,
+        "avg_r": -0.2161,
+        "med_hold_hrs": 48.0,
+        "total_swap_usd": 0.0,
+        "trades": 19,
+        "trades_per_day": 0.07,
+        "p_boot": 0.7885,
+        "dsr": 0.0016,
+        "halted": false,
+        "per_sleeve": {
+          "S3_OIL_H4_MR": {
+            "trades": 19,
+            "wr_pct": 31.6,
+            "pf": 0.688,
+            "net_pnl": -47.33,
+            "avg_r": -0.216
+          }
+        }
+      }
+    },
+    {
+      "trial_num": 4,
+      "id": "S4_OIL_H4_SWEEP_OF",
+      "kind": "sleeve",
+      "symbol": "OILCash",
+      "tf": "H4",
+      "archetype": "sweep_of",
+      "risk_pct": 0.0125,
+      "train": {
+        "start_eq": 1000.0,
+        "end_eq": 1158.3,
+        "total_ret_pct": 15.83,
+        "cagr_pct": 2.41,
+        "max_dd_pct": -8.14,
+        "calmar": 0.3,
+        "sharpe": 0.36,
+        "pf": 1.215,
+        "wr_pct": 45.4,
+        "avg_r": 0.1413,
+        "med_hold_hrs": 96.0,
+        "total_swap_usd": 0.0,
+        "trades": 108,
+        "trades_per_day": 0.06,
+        "p_boot": 0.144,
+        "dsr": 0.0983,
+        "halted": false,
+        "per_sleeve": {
+          "S4_OIL_H4_SWEEP_OF": {
+            "trades": 108,
+            "wr_pct": 45.4,
+            "pf": 1.215,
+            "net_pnl": 158.3,
+            "avg_r": 0.141
+          }
+        }
+      },
+      "val": {
+        "start_eq": 1000.0,
+        "end_eq": 927.51,
+        "total_ret_pct": -7.25,
+        "cagr_pct": -8.85,
+        "max_dd_pct": -8.96,
+        "calmar": -0.99,
+        "sharpe": -1.59,
+        "pf": 0.139,
+        "wr_pct": 16.7,
+        "avg_r": -0.5408,
+        "med_hold_hrs": 94.0,
+        "total_swap_usd": 0.0,
+        "trades": 12,
+        "trades_per_day": 0.05,
+        "p_boot": 0.999,
+        "dsr": 0.0,
+        "halted": false,
+        "per_sleeve": {
+          "S4_OIL_H4_SWEEP_OF": {
+            "trades": 12,
+            "wr_pct": 16.7,
+            "pf": 0.139,
+            "net_pnl": -72.49,
+            "avg_r": -0.541
+          }
+        }
+      }
+    },
+    {
+      "trial_num": 5,
+      "id": "S5_US100_H4_D1PB_L",
+      "kind": "sleeve",
+      "symbol": "US100Cash",
+      "tf": "H4",
+      "archetype": "d1_pullback",
+      "risk_pct": 0.0125,
+      "train": {
+        "start_eq": 1000.0,
+        "end_eq": 1475.32,
+        "total_ret_pct": 47.53,
+        "cagr_pct": 6.52,
+        "max_dd_pct": -24.17,
+        "calmar": 0.27,
+        "sharpe": 0.57,
+        "pf": 1.375,
+        "wr_pct": 41.0,
+        "avg_r": 0.2062,
+        "med_hold_hrs": 156.0,
+        "total_swap_usd": -164.07,
+        "trades": 105,
+        "trades_per_day": 0.05,
+        "p_boot": 0.09,
+        "dsr": 0.2424,
+        "halted": false,
+        "per_sleeve": {
+          "S5_US100_H4_D1PB_L": {
+            "trades": 105,
+            "wr_pct": 41.0,
+            "pf": 1.375,
+            "net_pnl": 475.32,
+            "avg_r": 0.206
+          }
+        }
+      },
+      "val": {
+        "start_eq": 1000.0,
+        "end_eq": 837.36,
+        "total_ret_pct": -16.26,
+        "cagr_pct": -19.63,
+        "max_dd_pct": -20.91,
+        "calmar": -0.94,
+        "sharpe": -0.97,
+        "pf": 0.571,
+        "wr_pct": 25.0,
+        "avg_r": -0.3455,
+        "med_hold_hrs": 46.0,
+        "total_swap_usd": -32.45,
+        "trades": 20,
+        "trades_per_day": 0.08,
+        "p_boot": 0.8865,
+        "dsr": 0.0005,
+        "halted": false,
+        "per_sleeve": {
+          "S5_US100_H4_D1PB_L": {
+            "trades": 20,
+            "wr_pct": 25.0,
+            "pf": 0.571,
+            "net_pnl": -162.64,
+            "avg_r": -0.345
+          }
+        }
+      }
+    },
+    {
+      "trial_num": 6,
+      "id": "S6_US500_H4_D1PB_L",
+      "kind": "sleeve",
+      "symbol": "US500Cash",
+      "tf": "H4",
+      "archetype": "d1_pullback",
+      "risk_pct": 0.0125,
+      "train": {
+        "start_eq": 1000.0,
+        "end_eq": 1196.35,
+        "total_ret_pct": 19.63,
+        "cagr_pct": 2.95,
+        "max_dd_pct": -11.24,
+        "calmar": 0.26,
+        "sharpe": 0.38,
+        "pf": 1.221,
+        "wr_pct": 37.0,
+        "avg_r": 0.1815,
+        "med_hold_hrs": 124.0,
+        "total_swap_usd": -40.52,
+        "trades": 119,
+        "trades_per_day": 0.06,
+        "p_boot": 0.104,
+        "dsr": 0.1148,
+        "halted": false,
+        "per_sleeve": {
+          "S6_US500_H4_D1PB_L": {
+            "trades": 119,
+            "wr_pct": 37.0,
+            "pf": 1.221,
+            "net_pnl": 196.35,
+            "avg_r": 0.182
+          }
+        }
+      },
+      "val": {
+        "start_eq": 1000.0,
+        "end_eq": 1019.17,
+        "total_ret_pct": 1.92,
+        "cagr_pct": 2.37,
+        "max_dd_pct": -5.64,
+        "calmar": 0.42,
+        "sharpe": 0.32,
+        "pf": 1.235,
+        "wr_pct": 46.2,
+        "avg_r": 0.2265,
+        "med_hold_hrs": 260.0,
+        "total_swap_usd": -6.32,
+        "trades": 13,
+        "trades_per_day": 0.05,
+        "p_boot": 0.3015,
+        "dsr": 0.0268,
+        "halted": false,
+        "per_sleeve": {
+          "S6_US500_H4_D1PB_L": {
+            "trades": 13,
+            "wr_pct": 46.2,
+            "pf": 1.235,
+            "net_pnl": 19.17,
+            "avg_r": 0.226
+          }
+        }
+      }
+    },
+    {
+      "trial_num": 7,
+      "id": "S7_US100_H1_SWEEP_OF",
+      "kind": "sleeve",
+      "symbol": "US100Cash",
+      "tf": "H1",
+      "archetype": "sweep_of",
+      "risk_pct": 0.0125,
+      "train": {
+        "start_eq": 1000.0,
+        "end_eq": 1157.48,
+        "total_ret_pct": 15.75,
+        "cagr_pct": 2.4,
+        "max_dd_pct": -25.28,
+        "calmar": 0.1,
+        "sharpe": 0.26,
+        "pf": 1.054,
+        "wr_pct": 33.3,
+        "avg_r": 0.0466,
+        "med_hold_hrs": 22.0,
+        "total_swap_usd": -61.45,
+        "trades": 333,
+        "trades_per_day": 0.21,
+        "p_boot": 0.269,
+        "dsr": 0.0544,
+        "halted": true,
+        "per_sleeve": {
+          "S7_US100_H1_SWEEP_OF": {
+            "trades": 333,
+            "wr_pct": 33.3,
+            "pf": 1.054,
+            "net_pnl": 157.48,
+            "avg_r": 0.047
+          }
+        }
+      },
+      "val": {
+        "start_eq": 1000.0,
+        "end_eq": 887.63,
+        "total_ret_pct": -11.24,
+        "cagr_pct": -13.64,
+        "max_dd_pct": -15.99,
+        "calmar": -0.85,
+        "sharpe": -0.8,
+        "pf": 0.785,
+        "wr_pct": 28.6,
+        "avg_r": -0.1126,
+        "med_hold_hrs": 10.0,
+        "total_swap_usd": -13.47,
+        "trades": 49,
+        "trades_per_day": 0.23,
+        "p_boot": 0.718,
+        "dsr": 0.0015,
+        "halted": false,
+        "per_sleeve": {
+          "S7_US100_H1_SWEEP_OF": {
+            "trades": 49,
+            "wr_pct": 28.6,
+            "pf": 0.785,
+            "net_pnl": -112.37,
+            "avg_r": -0.113
+          }
+        }
+      }
+    },
+    {
+      "trial_num": 8,
+      "id": "S8_US500_H1_D1PB",
+      "kind": "sleeve",
+      "symbol": "US500Cash",
+      "tf": "H1",
+      "archetype": "d1_pullback",
+      "risk_pct": 0.0125,
+      "train": {
+        "start_eq": 1000.0,
+        "end_eq": 1176.38,
+        "total_ret_pct": 17.64,
+        "cagr_pct": 2.67,
+        "max_dd_pct": -15.98,
+        "calmar": 0.17,
+        "sharpe": 0.28,
+        "pf": 1.068,
+        "wr_pct": 33.2,
+        "avg_r": 0.0715,
+        "med_hold_hrs": 25.0,
+        "total_swap_usd": -50.7,
+        "trades": 337,
+        "trades_per_day": 0.21,
+        "p_boot": 0.203,
+        "dsr": 0.0586,
+        "halted": false,
+        "per_sleeve": {
+          "S8_US500_H1_D1PB": {
+            "trades": 337,
+            "wr_pct": 33.2,
+            "pf": 1.068,
+            "net_pnl": 176.38,
+            "avg_r": 0.072
+          }
+        }
+      },
+      "val": {
+        "start_eq": 1000.0,
+        "end_eq": 1075.64,
+        "total_ret_pct": 7.56,
+        "cagr_pct": 9.39,
+        "max_dd_pct": -6.38,
+        "calmar": 1.47,
+        "sharpe": 0.72,
+        "pf": 1.197,
+        "wr_pct": 36.7,
+        "avg_r": 0.1987,
+        "med_hold_hrs": 32.0,
+        "total_swap_usd": -9.35,
+        "trades": 49,
+        "trades_per_day": 0.23,
+        "p_boot": 0.2175,
+        "dsr": 0.0529,
+        "halted": false,
+        "per_sleeve": {
+          "S8_US500_H1_D1PB": {
+            "trades": 49,
+            "wr_pct": 36.7,
+            "pf": 1.197,
+            "net_pnl": 75.64,
+            "avg_r": 0.199
+          }
+        }
+      }
+    },
+    {
+      "trial_num": 9,
+      "id": "S9_GBPUSD_H4_SWEEP_OF",
+      "kind": "sleeve",
+      "symbol": "GBPUSD",
+      "tf": "H4",
+      "archetype": "sweep_of",
+      "risk_pct": 0.0125,
+      "train": {
+        "start_eq": 1000.0,
+        "end_eq": 885.38,
+        "total_ret_pct": -11.46,
+        "cagr_pct": -1.96,
+        "max_dd_pct": -18.76,
+        "calmar": -0.1,
+        "sharpe": -0.23,
+        "pf": 0.829,
+        "wr_pct": 37.1,
+        "avg_r": -0.0397,
+        "med_hold_hrs": 76.0,
+        "total_swap_usd": -29.51,
+        "trades": 105,
+        "trades_per_day": 0.05,
+        "p_boot": 0.644,
+        "dsr": 0.002,
+        "halted": false,
+        "per_sleeve": {
+          "S9_GBPUSD_H4_SWEEP_OF": {
+            "trades": 105,
+            "wr_pct": 37.1,
+            "pf": 0.829,
+            "net_pnl": -114.62,
+            "avg_r": -0.04
+          }
+        }
+      },
+      "val": {
+        "start_eq": 1000.0,
+        "end_eq": 971.23,
+        "total_ret_pct": -2.88,
+        "cagr_pct": -3.53,
+        "max_dd_pct": -9.21,
+        "calmar": -0.38,
+        "sharpe": -0.4,
+        "pf": 0.665,
+        "wr_pct": 27.3,
+        "avg_r": -0.2063,
+        "med_hold_hrs": 116.0,
+        "total_swap_usd": -4.45,
+        "trades": 11,
+        "trades_per_day": 0.04,
+        "p_boot": 0.7325,
+        "dsr": 0.0033,
+        "halted": false,
+        "per_sleeve": {
+          "S9_GBPUSD_H4_SWEEP_OF": {
+            "trades": 11,
+            "wr_pct": 27.3,
+            "pf": 0.665,
+            "net_pnl": -28.77,
+            "avg_r": -0.206
+          }
+        }
+      }
+    },
+    {
+      "trial_num": 10,
+      "id": "S10_GOLD_H4_D1PB",
+      "kind": "sleeve",
+      "symbol": "GOLD",
+      "tf": "H4",
+      "archetype": "d1_pullback",
+      "risk_pct": 0.0125,
+      "train": {
+        "start_eq": 1000.0,
+        "end_eq": 793.05,
+        "total_ret_pct": -20.7,
+        "cagr_pct": -3.69,
+        "max_dd_pct": -27.89,
+        "calmar": -0.13,
+        "sharpe": -0.2,
+        "pf": 0.829,
+        "wr_pct": 28.4,
+        "avg_r": -0.1385,
+        "med_hold_hrs": 132.0,
+        "total_swap_usd": -340.27,
+        "trades": 81,
+        "trades_per_day": 0.04,
+        "p_boot": 0.7555,
+        "dsr": 0.0026,
+        "halted": true,
+        "per_sleeve": {
+          "S10_GOLD_H4_D1PB": {
+            "trades": 81,
+            "wr_pct": 28.4,
+            "pf": 0.829,
+            "net_pnl": -206.95,
+            "avg_r": -0.138
+          }
+        }
+      },
+      "val": {
+        "start_eq": 1000.0,
+        "end_eq": 1190.01,
+        "total_ret_pct": 19.0,
+        "cagr_pct": 23.88,
+        "max_dd_pct": -14.06,
+        "calmar": 1.7,
+        "sharpe": 1.19,
+        "pf": 2.362,
+        "wr_pct": 50.0,
+        "avg_r": 0.8245,
+        "med_hold_hrs": 96.0,
+        "total_swap_usd": -33.36,
+        "trades": 8,
+        "trades_per_day": 0.03,
+        "p_boot": 0.1515,
+        "dsr": 0.1348,
+        "halted": false,
+        "per_sleeve": {
+          "S10_GOLD_H4_D1PB": {
+            "trades": 8,
+            "wr_pct": 50.0,
+            "pf": 2.362,
+            "net_pnl": 190.01,
+            "avg_r": 0.825
+          }
+        }
+      }
+    },
+    {
+      "trial_num": 11,
+      "id": "P1_5ASSET_CORE_1_0PCT",
+      "kind": "portfolio",
+      "sleeves": [
+        "S2_GBPUSD_H4_MR",
+        "S3_OIL_H4_MR",
+        "S4_OIL_H4_SWEEP_OF",
+        "S6_US500_H4_D1PB_L",
+        "S7_US100_H1_SWEEP_OF"
+      ],
+      "risk_pct": 0.01,
+      "selection_score": -50.94,
+      "train": {
+        "start_eq": 1000.0,
+        "end_eq": 2185.84,
+        "total_ret_pct": 118.58,
+        "cagr_pct": 13.54,
+        "max_dd_pct": -18.75,
+        "calmar": 0.72,
+        "sharpe": 0.81,
+        "pf": 1.133,
+        "wr_pct": 38.7,
+        "avg_r": 0.1024,
+        "med_hold_hrs": 41.0,
+        "total_swap_usd": -184.13,
+        "trades": 949,
+        "trades_per_day": 0.49,
+        "p_boot": 0.013,
+        "dsr": 0.4874,
+        "halted": false,
+        "per_sleeve": {
+          "S2_GBPUSD_H4_MR": {
+            "trades": 130,
+            "wr_pct": 50.0,
+            "pf": 1.537,
+            "net_pnl": 590.8,
+            "avg_r": 0.26
+          },
+          "S3_OIL_H4_MR": {
+            "trades": 150,
+            "wr_pct": 42.7,
+            "pf": 1.16,
+            "net_pnl": 219.47,
+            "avg_r": 0.108
+          },
+          "S4_OIL_H4_SWEEP_OF": {
+            "trades": 108,
+            "wr_pct": 45.4,
+            "pf": 1.235,
+            "net_pnl": 231.85,
+            "avg_r": 0.141
+          },
+          "S6_US500_H4_D1PB_L": {
+            "trades": 119,
+            "wr_pct": 37.0,
+            "pf": 1.319,
+            "net_pnl": 379.1,
+            "avg_r": 0.182
+          },
+          "S7_US100_H1_SWEEP_OF": {
+            "trades": 442,
+            "wr_pct": 32.8,
+            "pf": 0.945,
+            "net_pnl": -235.39,
+            "avg_r": 0.023
+          }
+        }
+      },
+      "val": {
+        "start_eq": 1000.0,
+        "end_eq": 854.28,
+        "total_ret_pct": -14.57,
+        "cagr_pct": -17.61,
+        "max_dd_pct": -18.65,
+        "calmar": -0.94,
+        "sharpe": -0.82,
+        "pf": 0.825,
+        "wr_pct": 32.5,
+        "avg_r": -0.0955,
+        "med_hold_hrs": 37.0,
+        "total_swap_usd": -20.78,
+        "trades": 114,
+        "trades_per_day": 0.45,
+        "p_boot": 0.756,
+        "dsr": 0.0011,
+        "halted": false,
+        "per_sleeve": {
+          "S2_GBPUSD_H4_MR": {
+            "trades": 19,
+            "wr_pct": 42.1,
+            "pf": 1.015,
+            "net_pnl": 1.42,
+            "avg_r": 0.075
+          },
+          "S3_OIL_H4_MR": {
+            "trades": 19,
+            "wr_pct": 31.6,
+            "pf": 0.775,
+            "net_pnl": -20.27,
+            "avg_r": -0.216
+          },
+          "S4_OIL_H4_SWEEP_OF": {
+            "trades": 12,
+            "wr_pct": 16.7,
+            "pf": 0.091,
+            "net_pnl": -59.69,
+            "avg_r": -0.541
+          },
+          "S6_US500_H4_D1PB_L": {
+            "trades": 15,
+            "wr_pct": 46.7,
+            "pf": 1.634,
+            "net_pnl": 39.64,
+            "avg_r": 0.253
+          },
+          "S7_US100_H1_SWEEP_OF": {
+            "trades": 49,
+            "wr_pct": 28.6,
+            "pf": 0.793,
+            "net_pnl": -106.82,
+            "avg_r": -0.113
+          }
+        }
+      }
+    },
+    {
+      "trial_num": 12,
+      "id": "P2_6ASSET_GOLD_1_0PCT",
+      "kind": "portfolio",
+      "sleeves": [
+        "S1_GOLD_H4_SWEEP_OF",
+        "S2_GBPUSD_H4_MR",
+        "S3_OIL_H4_MR",
+        "S4_OIL_H4_SWEEP_OF",
+        "S6_US500_H4_D1PB_L",
+        "S7_US100_H1_SWEEP_OF"
+      ],
+      "risk_pct": 0.01,
+      "selection_score": -50.94,
+      "train": {
+        "start_eq": 1000.0,
+        "end_eq": 2289.69,
+        "total_ret_pct": 128.97,
+        "cagr_pct": 14.39,
+        "max_dd_pct": -20.79,
+        "calmar": 0.69,
+        "sharpe": 0.79,
+        "pf": 1.133,
+        "wr_pct": 38.9,
+        "avg_r": 0.1006,
+        "med_hold_hrs": 44.0,
+        "total_swap_usd": -383.6,
+        "trades": 1046,
+        "trades_per_day": 0.54,
+        "p_boot": 0.013,
+        "dsr": 0.4693,
+        "halted": false,
+        "per_sleeve": {
+          "S1_GOLD_H4_SWEEP_OF": {
+            "trades": 101,
+            "wr_pct": 41.6,
+            "pf": 1.194,
+            "net_pnl": 213.82,
+            "avg_r": 0.102
+          },
+          "S2_GBPUSD_H4_MR": {
+            "trades": 128,
+            "wr_pct": 50.8,
+            "pf": 1.6,
+            "net_pnl": 609.78,
+            "avg_r": 0.28
+          },
+          "S3_OIL_H4_MR": {
+            "trades": 149,
+            "wr_pct": 42.3,
+            "pf": 1.15,
+            "net_pnl": 189.47,
+            "avg_r": 0.097
+          },
+          "S4_OIL_H4_SWEEP_OF": {
+            "trades": 108,
+            "wr_pct": 45.4,
+            "pf": 1.191,
+            "net_pnl": 183.86,
+            "avg_r": 0.141
+          },
+          "S6_US500_H4_D1PB_L": {
+            "trades": 119,
+            "wr_pct": 37.0,
+            "pf": 1.291,
+            "net_pnl": 334.98,
+            "avg_r": 0.182
+          },
+          "S7_US100_H1_SWEEP_OF": {
+            "trades": 441,
+            "wr_pct": 32.7,
+            "pf": 0.942,
+            "net_pnl": -242.23,
+            "avg_r": 0.018
+          }
+        }
+      },
+      "val": {
+        "start_eq": 1000.0,
+        "end_eq": 854.28,
+        "total_ret_pct": -14.57,
+        "cagr_pct": -17.61,
+        "max_dd_pct": -18.65,
+        "calmar": -0.94,
+        "sharpe": -0.82,
+        "pf": 0.825,
+        "wr_pct": 32.5,
+        "avg_r": -0.0955,
+        "med_hold_hrs": 37.0,
+        "total_swap_usd": -20.78,
+        "trades": 114,
+        "trades_per_day": 0.45,
+        "p_boot": 0.756,
+        "dsr": 0.0011,
+        "halted": false,
+        "per_sleeve": {
+          "S2_GBPUSD_H4_MR": {
+            "trades": 19,
+            "wr_pct": 42.1,
+            "pf": 1.015,
+            "net_pnl": 1.42,
+            "avg_r": 0.075
+          },
+          "S3_OIL_H4_MR": {
+            "trades": 19,
+            "wr_pct": 31.6,
+            "pf": 0.775,
+            "net_pnl": -20.27,
+            "avg_r": -0.216
+          },
+          "S4_OIL_H4_SWEEP_OF": {
+            "trades": 12,
+            "wr_pct": 16.7,
+            "pf": 0.091,
+            "net_pnl": -59.69,
+            "avg_r": -0.541
+          },
+          "S6_US500_H4_D1PB_L": {
+            "trades": 15,
+            "wr_pct": 46.7,
+            "pf": 1.634,
+            "net_pnl": 39.64,
+            "avg_r": 0.253
+          },
+          "S7_US100_H1_SWEEP_OF": {
+            "trades": 49,
+            "wr_pct": 28.6,
+            "pf": 0.793,
+            "net_pnl": -106.82,
+            "avg_r": -0.113
+          }
+        }
+      }
+    },
+    {
+      "trial_num": 13,
+      "id": "P3_6ASSET_GOLD_1_25PCT",
+      "kind": "portfolio",
+      "sleeves": [
+        "S1_GOLD_H4_SWEEP_OF",
+        "S2_GBPUSD_H4_MR",
+        "S3_OIL_H4_MR",
+        "S4_OIL_H4_SWEEP_OF",
+        "S6_US500_H4_D1PB_L",
+        "S7_US100_H1_SWEEP_OF"
+      ],
+      "risk_pct": 0.0125,
+      "selection_score": -51.0,
+      "train": {
+        "start_eq": 1000.0,
+        "end_eq": 2935.91,
+        "total_ret_pct": 193.59,
+        "cagr_pct": 19.11,
+        "max_dd_pct": -21.97,
+        "calmar": 0.87,
+        "sharpe": 0.88,
+        "pf": 1.138,
+        "wr_pct": 39.1,
+        "avg_r": 0.1064,
+        "med_hold_hrs": 44.0,
+        "total_swap_usd": -514.73,
+        "trades": 1043,
+        "trades_per_day": 0.54,
+        "p_boot": 0.0075,
+        "dsr": 0.5628,
+        "halted": false,
+        "per_sleeve": {
+          "S1_GOLD_H4_SWEEP_OF": {
+            "trades": 102,
+            "wr_pct": 41.2,
+            "pf": 1.171,
+            "net_pnl": 238.63,
+            "avg_r": 0.091
+          },
+          "S2_GBPUSD_H4_MR": {
+            "trades": 128,
+            "wr_pct": 50.8,
+            "pf": 1.558,
+            "net_pnl": 846.87,
+            "avg_r": 0.28
+          },
+          "S3_OIL_H4_MR": {
+            "trades": 150,
+            "wr_pct": 42.7,
+            "pf": 1.14,
+            "net_pnl": 266.47,
+            "avg_r": 0.108
+          },
+          "S4_OIL_H4_SWEEP_OF": {
+            "trades": 108,
+            "wr_pct": 45.4,
+            "pf": 1.196,
+            "net_pnl": 283.42,
+            "avg_r": 0.141
+          },
+          "S6_US500_H4_D1PB_L": {
+            "trades": 118,
+            "wr_pct": 37.3,
+            "pf": 1.263,
+            "net_pnl": 471.81,
+            "avg_r": 0.192
+          },
+          "S7_US100_H1_SWEEP_OF": {
+            "trades": 437,
+            "wr_pct": 33.0,
+            "pf": 0.971,
+            "net_pnl": -171.3,
+            "avg_r": 0.027
+          }
+        }
+      },
+      "val": {
+        "start_eq": 1000.0,
+        "end_eq": 824.11,
+        "total_ret_pct": -17.59,
+        "cagr_pct": -21.18,
+        "max_dd_pct": -21.2,
+        "calmar": -1.0,
+        "sharpe": -0.99,
+        "pf": 0.799,
+        "wr_pct": 32.5,
+        "avg_r": -0.0955,
+        "med_hold_hrs": 37.0,
+        "total_swap_usd": -20.83,
+        "trades": 114,
+        "trades_per_day": 0.45,
+        "p_boot": 0.756,
+        "dsr": 0.0006,
+        "halted": false,
+        "per_sleeve": {
+          "S2_GBPUSD_H4_MR": {
+            "trades": 19,
+            "wr_pct": 42.1,
+            "pf": 0.989,
+            "net_pnl": -1.21,
+            "avg_r": 0.075
+          },
+          "S3_OIL_H4_MR": {
+            "trades": 19,
+            "wr_pct": 31.6,
+            "pf": 0.783,
+            "net_pnl": -22.1,
+            "avg_r": -0.216
+          },
+          "S4_OIL_H4_SWEEP_OF": {
+            "trades": 12,
+            "wr_pct": 16.7,
+            "pf": 0.09,
+            "net_pnl": -69.45,
+            "avg_r": -0.541
+          },
+          "S6_US500_H4_D1PB_L": {
+            "trades": 15,
+            "wr_pct": 46.7,
+            "pf": 1.448,
+            "net_pnl": 29.25,
+            "avg_r": 0.253
+          },
+          "S7_US100_H1_SWEEP_OF": {
+            "trades": 49,
+            "wr_pct": 28.6,
+            "pf": 0.785,
+            "net_pnl": -112.37,
+            "avg_r": -0.113
+          }
+        }
+      }
+    },
+    {
+      "trial_num": 14,
+      "id": "P4_6ASSET_GOLD_1_5PCT",
+      "kind": "portfolio",
+      "sleeves": [
+        "S1_GOLD_H4_SWEEP_OF",
+        "S2_GBPUSD_H4_MR",
+        "S3_OIL_H4_MR",
+        "S4_OIL_H4_SWEEP_OF",
+        "S6_US500_H4_D1PB_L",
+        "S7_US100_H1_SWEEP_OF"
+      ],
+      "risk_pct": 0.015,
+      "selection_score": -51.01,
+      "train": {
+        "start_eq": 1000.0,
+        "end_eq": 4217.53,
+        "total_ret_pct": 321.75,
+        "cagr_pct": 26.32,
+        "max_dd_pct": -23.9,
+        "calmar": 1.1,
+        "sharpe": 1.03,
+        "pf": 1.152,
+        "wr_pct": 39.7,
+        "avg_r": 0.1276,
+        "med_hold_hrs": 44.0,
+        "total_swap_usd": -777.18,
+        "trades": 1014,
+        "trades_per_day": 0.53,
+        "p_boot": 0.002,
+        "dsr": 0.722,
+        "halted": false,
+        "per_sleeve": {
+          "S1_GOLD_H4_SWEEP_OF": {
+            "trades": 99,
+            "wr_pct": 41.4,
+            "pf": 1.194,
+            "net_pnl": 384.08,
+            "avg_r": 0.104
+          },
+          "S2_GBPUSD_H4_MR": {
+            "trades": 126,
+            "wr_pct": 50.8,
+            "pf": 1.588,
+            "net_pnl": 1295.24,
+            "avg_r": 0.282
+          },
+          "S3_OIL_H4_MR": {
+            "trades": 150,
+            "wr_pct": 42.7,
+            "pf": 1.167,
+            "net_pnl": 470.68,
+            "avg_r": 0.108
+          },
+          "S4_OIL_H4_SWEEP_OF": {
+            "trades": 107,
+            "wr_pct": 45.8,
+            "pf": 1.101,
+            "net_pnl": 230.35,
+            "avg_r": 0.152
+          },
+          "S6_US500_H4_D1PB_L": {
+            "trades": 118,
+            "wr_pct": 37.3,
+            "pf": 1.273,
+            "net_pnl": 782.61,
+            "avg_r": 0.192
+          },
+          "S7_US100_H1_SWEEP_OF": {
+            "trades": 414,
+            "wr_pct": 34.1,
+            "pf": 1.006,
+            "net_pnl": 54.57,
+            "avg_r": 0.069
+          }
+        }
+      },
+      "val": {
+        "start_eq": 1000.0,
+        "end_eq": 810.26,
+        "total_ret_pct": -18.97,
+        "cagr_pct": -22.8,
+        "max_dd_pct": -22.56,
+        "calmar": -1.01,
+        "sharpe": -0.99,
+        "pf": 0.795,
+        "wr_pct": 32.5,
+        "avg_r": -0.0955,
+        "med_hold_hrs": 37.0,
+        "total_swap_usd": -21.67,
+        "trades": 114,
+        "trades_per_day": 0.45,
+        "p_boot": 0.756,
+        "dsr": 0.0006,
+        "halted": false,
+        "per_sleeve": {
+          "S2_GBPUSD_H4_MR": {
+            "trades": 19,
+            "wr_pct": 42.1,
+            "pf": 0.908,
+            "net_pnl": -11.69,
+            "avg_r": 0.075
+          },
+          "S3_OIL_H4_MR": {
+            "trades": 19,
+            "wr_pct": 31.6,
+            "pf": 0.868,
+            "net_pnl": -14.46,
+            "avg_r": -0.216
+          },
+          "S4_OIL_H4_SWEEP_OF": {
+            "trades": 12,
+            "wr_pct": 16.7,
+            "pf": 0.087,
+            "net_pnl": -84.41,
+            "avg_r": -0.541
+          },
+          "S6_US500_H4_D1PB_L": {
+            "trades": 15,
+            "wr_pct": 46.7,
+            "pf": 1.447,
+            "net_pnl": 33.19,
+            "avg_r": 0.253
+          },
+          "S7_US100_H1_SWEEP_OF": {
+            "trades": 49,
+            "wr_pct": 28.6,
+            "pf": 0.785,
+            "net_pnl": -112.37,
+            "avg_r": -0.113
+          }
+        }
+      }
+    },
+    {
+      "trial_num": 15,
+      "id": "P5_8SLEEVE_DIV_1_0PCT",
+      "kind": "portfolio",
+      "sleeves": [
+        "S1_GOLD_H4_SWEEP_OF",
+        "S2_GBPUSD_H4_MR",
+        "S3_OIL_H4_MR",
+        "S4_OIL_H4_SWEEP_OF",
+        "S5_US100_H4_D1PB_L",
+        "S6_US500_H4_D1PB_L",
+        "S7_US100_H1_SWEEP_OF",
+        "S8_US500_H1_D1PB"
+      ],
+      "risk_pct": 0.01,
+      "selection_score": -51.09,
+      "train": {
+        "start_eq": 1000.0,
+        "end_eq": 1785.58,
+        "total_ret_pct": 78.56,
+        "cagr_pct": 9.87,
+        "max_dd_pct": -26.84,
+        "calmar": 0.37,
+        "sharpe": 0.58,
+        "pf": 1.114,
+        "wr_pct": 38.4,
+        "avg_r": 0.1037,
+        "med_hold_hrs": 44.0,
+        "total_swap_usd": -297.25,
+        "trades": 745,
+        "trades_per_day": 0.39,
+        "p_boot": 0.043,
+        "dsr": 0.2555,
+        "halted": true,
+        "per_sleeve": {
+          "S1_GOLD_H4_SWEEP_OF": {
+            "trades": 42,
+            "wr_pct": 33.3,
+            "pf": 0.514,
+            "net_pnl": -267.27,
+            "avg_r": -0.281
+          },
+          "S2_GBPUSD_H4_MR": {
+            "trades": 60,
+            "wr_pct": 51.7,
+            "pf": 1.769,
+            "net_pnl": 302.89,
+            "avg_r": 0.269
+          },
+          "S3_OIL_H4_MR": {
+            "trades": 84,
+            "wr_pct": 42.9,
+            "pf": 1.142,
+            "net_pnl": 100.24,
+            "avg_r": 0.101
+          },
+          "S4_OIL_H4_SWEEP_OF": {
+            "trades": 47,
+            "wr_pct": 42.6,
+            "pf": 0.998,
+            "net_pnl": -0.79,
+            "avg_r": -0.009
+          },
+          "S5_US100_H4_D1PB_L": {
+            "trades": 65,
+            "wr_pct": 40.0,
+            "pf": 1.256,
+            "net_pnl": 176.71,
+            "avg_r": 0.101
+          },
+          "S6_US500_H4_D1PB_L": {
+            "trades": 66,
+            "wr_pct": 36.4,
+            "pf": 1.05,
+            "net_pnl": 31.21,
+            "avg_r": 0.095
+          },
+          "S7_US100_H1_SWEEP_OF": {
+            "trades": 207,
+            "wr_pct": 37.2,
+            "pf": 1.216,
+            "net_pnl": 380.33,
+            "avg_r": 0.191
+          },
+          "S8_US500_H1_D1PB": {
+            "trades": 174,
+            "wr_pct": 33.3,
+            "pf": 1.035,
+            "net_pnl": 62.25,
+            "avg_r": 0.072
+          }
+        }
+      },
+      "val": {
+        "start_eq": 1000.0,
+        "end_eq": 770.43,
+        "total_ret_pct": -22.96,
+        "cagr_pct": -27.44,
+        "max_dd_pct": -25.1,
+        "calmar": -1.09,
+        "sharpe": -0.91,
+        "pf": 0.794,
+        "wr_pct": 32.9,
+        "avg_r": -0.0484,
+        "med_hold_hrs": 34.0,
+        "total_swap_usd": -36.39,
+        "trades": 164,
+        "trades_per_day": 0.64,
+        "p_boot": 0.639,
+        "dsr": 0.0007,
+        "halted": false,
+        "per_sleeve": {
+          "S2_GBPUSD_H4_MR": {
+            "trades": 18,
+            "wr_pct": 38.9,
+            "pf": 0.959,
+            "net_pnl": -3.48,
+            "avg_r": -0.012
+          },
+          "S3_OIL_H4_MR": {
+            "trades": 19,
+            "wr_pct": 31.6,
+            "pf": 0.663,
+            "net_pnl": -24.53,
+            "avg_r": -0.216
+          },
+          "S4_OIL_H4_SWEEP_OF": {
+            "trades": 12,
+            "wr_pct": 16.7,
+            "pf": 0.108,
+            "net_pnl": -45.1,
+            "avg_r": -0.541
+          },
+          "S5_US100_H4_D1PB_L": {
+            "trades": 14,
+            "wr_pct": 21.4,
+            "pf": 0.354,
+            "net_pnl": -157.72,
+            "avg_r": -0.511
+          },
+          "S6_US500_H4_D1PB_L": {
+            "trades": 15,
+            "wr_pct": 46.7,
+            "pf": 1.624,
+            "net_pnl": 34.25,
+            "avg_r": 0.253
+          },
+          "S7_US100_H1_SWEEP_OF": {
+            "trades": 41,
+            "wr_pct": 31.7,
+            "pf": 0.889,
+            "net_pnl": -47.86,
+            "avg_r": -0.04
+          },
+          "S8_US500_H1_D1PB": {
+            "trades": 45,
+            "wr_pct": 35.6,
+            "pf": 1.085,
+            "net_pnl": 14.85,
+            "avg_r": 0.175
+          }
+        }
+      }
+    },
+    {
+      "trial_num": 16,
+      "id": "P6_8SLEEVE_DIV_1_25PCT",
+      "kind": "portfolio",
+      "sleeves": [
+        "S1_GOLD_H4_SWEEP_OF",
+        "S2_GBPUSD_H4_MR",
+        "S3_OIL_H4_MR",
+        "S4_OIL_H4_SWEEP_OF",
+        "S5_US100_H4_D1PB_L",
+        "S6_US500_H4_D1PB_L",
+        "S7_US100_H1_SWEEP_OF",
+        "S8_US500_H1_D1PB"
+      ],
+      "risk_pct": 0.0125,
+      "selection_score": -51.1,
+      "train": {
+        "start_eq": 1000.0,
+        "end_eq": 2106.82,
+        "total_ret_pct": 110.68,
+        "cagr_pct": 12.86,
+        "max_dd_pct": -26.42,
+        "calmar": 0.49,
+        "sharpe": 0.65,
+        "pf": 1.136,
+        "wr_pct": 38.8,
+        "avg_r": 0.1235,
+        "med_hold_hrs": 44.0,
+        "total_swap_usd": -349.87,
+        "trades": 698,
+        "trades_per_day": 0.36,
+        "p_boot": 0.0205,
+        "dsr": 0.3201,
+        "halted": true,
+        "per_sleeve": {
+          "S1_GOLD_H4_SWEEP_OF": {
+            "trades": 36,
+            "wr_pct": 38.9,
+            "pf": 0.654,
+            "net_pnl": -185.07,
+            "avg_r": -0.152
+          },
+          "S2_GBPUSD_H4_MR": {
+            "trades": 54,
+            "wr_pct": 51.9,
+            "pf": 1.701,
+            "net_pnl": 334.92,
+            "avg_r": 0.278
+          },
+          "S3_OIL_H4_MR": {
+            "trades": 79,
+            "wr_pct": 43.0,
+            "pf": 1.237,
+            "net_pnl": 195.1,
+            "avg_r": 0.107
+          },
+          "S4_OIL_H4_SWEEP_OF": {
+            "trades": 45,
+            "wr_pct": 40.0,
+            "pf": 0.963,
+            "net_pnl": -17.54,
+            "avg_r": -0.058
+          },
+          "S5_US100_H4_D1PB_L": {
+            "trades": 61,
+            "wr_pct": 39.3,
+            "pf": 1.09,
+            "net_pnl": 69.48,
+            "avg_r": 0.097
+          },
+          "S6_US500_H4_D1PB_L": {
+            "trades": 65,
+            "wr_pct": 36.9,
+            "pf": 1.114,
+            "net_pnl": 96.3,
+            "avg_r": 0.13
+          },
+          "S7_US100_H1_SWEEP_OF": {
+            "trades": 190,
+            "wr_pct": 38.4,
+            "pf": 1.227,
+            "net_pnl": 467.46,
+            "avg_r": 0.229
+          },
+          "S8_US500_H1_D1PB": {
+            "trades": 168,
+            "wr_pct": 33.3,
+            "pf": 1.068,
+            "net_pnl": 146.16,
+            "avg_r": 0.077
+          }
+        }
+      },
+      "val": {
+        "start_eq": 1000.0,
+        "end_eq": 775.48,
+        "total_ret_pct": -22.45,
+        "cagr_pct": -26.86,
+        "max_dd_pct": -24.52,
+        "calmar": -1.1,
+        "sharpe": -0.87,
+        "pf": 0.802,
+        "wr_pct": 32.9,
+        "avg_r": -0.0428,
+        "med_hold_hrs": 32.0,
+        "total_swap_usd": -36.08,
+        "trades": 167,
+        "trades_per_day": 0.65,
+        "p_boot": 0.634,
+        "dsr": 0.0008,
+        "halted": false,
+        "per_sleeve": {
+          "S2_GBPUSD_H4_MR": {
+            "trades": 18,
+            "wr_pct": 38.9,
+            "pf": 0.953,
+            "net_pnl": -4.29,
+            "avg_r": -0.012
+          },
+          "S3_OIL_H4_MR": {
+            "trades": 19,
+            "wr_pct": 31.6,
+            "pf": 0.753,
+            "net_pnl": -19.51,
+            "avg_r": -0.216
+          },
+          "S4_OIL_H4_SWEEP_OF": {
+            "trades": 12,
+            "wr_pct": 16.7,
+            "pf": 0.114,
+            "net_pnl": -51.64,
+            "avg_r": -0.541
+          },
+          "S5_US100_H4_D1PB_L": {
+            "trades": 13,
+            "wr_pct": 23.1,
+            "pf": 0.437,
+            "net_pnl": -111.22,
+            "avg_r": -0.439
+          },
+          "S6_US500_H4_D1PB_L": {
+            "trades": 15,
+            "wr_pct": 46.7,
+            "pf": 1.492,
+            "net_pnl": 29.4,
+            "avg_r": 0.253
+          },
+          "S7_US100_H1_SWEEP_OF": {
+            "trades": 42,
+            "wr_pct": 31.0,
+            "pf": 0.863,
+            "net_pnl": -60.7,
+            "avg_r": -0.063
+          },
+          "S8_US500_H1_D1PB": {
+            "trades": 48,
+            "wr_pct": 35.4,
+            "pf": 0.968,
+            "net_pnl": -6.55,
+            "avg_r": 0.172
+          }
+        }
+      }
+    }
+  ],
+  "frozen_portfolio_id": "P1_5ASSET_CORE_1_0PCT",
+  "frozen_portfolio_spec": {
+    "id": "P1_5ASSET_CORE_1_0PCT",
+    "sleeves": [
+      "S2_GBPUSD_H4_MR",
+      "S3_OIL_H4_MR",
+      "S4_OIL_H4_SWEEP_OF",
+      "S6_US500_H4_D1PB_L",
+      "S7_US100_H1_SWEEP_OF"
+    ],
+    "risk_pct": 0.01
+  },
+  "selection_elapsed_sec": 23.76,
+  "blind_holdout_2026_audit": {
+    "audited_at_utc": "2026-12-04T10:03:24.770266+00:00",
+    "frozen_portfolio_id": "P1_5ASSET_CORE_1_0PCT",
+    "frozen_sleeves": [
+      "S2_GBPUSD_H4_MR",
+      "S3_OIL_H4_MR",
+      "S4_OIL_H4_SWEEP_OF",
+      "S6_US500_H4_D1PB_L",
+      "S7_US100_H1_SWEEP_OF"
+    ],
+    "frozen_risk_pct": 0.01,
+    "portfolio_results": {
+      "LOW_COST": {
+        "train": {
+          "start_eq": 1000.0,
+          "end_eq": 2402.94,
+          "total_ret_pct": 140.29,
+          "cagr_pct": 15.29,
+          "max_dd_pct": -18.1,
+          "calmar": 0.84,
+          "sharpe": 0.89,
+          "pf": 1.148,
+          "wr_pct": 39.0,
+          "avg_r": 0.1141,
+          "med_hold_hrs": 41.0,
+          "total_swap_usd": -198.88,
+          "trades": 949,
+          "trades_per_day": 0.49,
+          "p_boot": 0.008,
+          "dsr": 0.58,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 130,
+              "wr_pct": 50.0,
+              "pf": 1.537,
+              "net_pnl": 637.19,
+              "avg_r": 0.27
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 150,
+              "wr_pct": 42.7,
+              "pf": 1.204,
+              "net_pnl": 293.22,
+              "avg_r": 0.126
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 108,
+              "wr_pct": 46.3,
+              "pf": 1.277,
+              "net_pnl": 292.49,
+              "avg_r": 0.161
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 119,
+              "wr_pct": 37.0,
+              "pf": 1.285,
+              "net_pnl": 376.99,
+              "avg_r": 0.191
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 442,
+              "wr_pct": 33.3,
+              "pf": 0.956,
+              "net_pnl": -196.95,
+              "avg_r": 0.032
+            }
+          }
+        },
+        "val": {
+          "start_eq": 1000.0,
+          "end_eq": 865.96,
+          "total_ret_pct": -13.4,
+          "cagr_pct": -16.22,
+          "max_dd_pct": -17.58,
+          "calmar": -0.92,
+          "sharpe": -0.74,
+          "pf": 0.838,
+          "wr_pct": 33.3,
+          "avg_r": -0.0795,
+          "med_hold_hrs": 42.0,
+          "total_swap_usd": -20.79,
+          "trades": 114,
+          "trades_per_day": 0.45,
+          "p_boot": 0.7245,
+          "dsr": 0.0014,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 19,
+              "wr_pct": 42.1,
+              "pf": 1.004,
+              "net_pnl": 0.36,
+              "avg_r": 0.087
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 19,
+              "wr_pct": 31.6,
+              "pf": 0.777,
+              "net_pnl": -20.25,
+              "avg_r": -0.198
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 12,
+              "wr_pct": 25.0,
+              "pf": 0.146,
+              "net_pnl": -51.33,
+              "avg_r": -0.465
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 15,
+              "wr_pct": 46.7,
+              "pf": 1.648,
+              "net_pnl": 40.27,
+              "avg_r": 0.259
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 49,
+              "wr_pct": 28.6,
+              "pf": 0.799,
+              "net_pnl": -103.1,
+              "avg_r": -0.107
+            }
+          }
+        },
+        "holdout": {
+          "start_eq": 1000.0,
+          "end_eq": 1018.33,
+          "total_ret_pct": 1.83,
+          "cagr_pct": 2.1,
+          "max_dd_pct": -26.54,
+          "calmar": 0.08,
+          "sharpe": 0.19,
+          "pf": 1.018,
+          "wr_pct": 34.6,
+          "avg_r": 0.0109,
+          "med_hold_hrs": 32.0,
+          "total_swap_usd": -21.48,
+          "trades": 107,
+          "trades_per_day": 0.39,
+          "p_boot": 0.478,
+          "dsr": 0.019,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 17,
+              "wr_pct": 23.5,
+              "pf": 0.472,
+              "net_pnl": -64.24,
+              "avg_r": -0.429
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 19,
+              "wr_pct": 31.6,
+              "pf": 0.73,
+              "net_pnl": -26.72,
+              "avg_r": -0.145
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 11,
+              "wr_pct": 81.8,
+              "pf": 4.45,
+              "net_pnl": 74.7,
+              "avg_r": 1.055
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 13,
+              "wr_pct": 30.8,
+              "pf": 0.863,
+              "net_pnl": -10.79,
+              "avg_r": -0.06
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 47,
+              "wr_pct": 29.8,
+              "pf": 1.065,
+              "net_pnl": 45.38,
+              "avg_r": 0.008
+            }
+          }
+        },
+        "full": {
+          "start_eq": 1000.0,
+          "end_eq": 2132.72,
+          "total_ret_pct": 113.27,
+          "cagr_pct": 10.07,
+          "max_dd_pct": -26.7,
+          "calmar": 0.38,
+          "sharpe": 0.67,
+          "pf": 1.108,
+          "wr_pct": 38.2,
+          "avg_r": 0.0931,
+          "med_hold_hrs": 40.0,
+          "total_swap_usd": -216.47,
+          "trades": 1049,
+          "trades_per_day": 0.43,
+          "p_boot": 0.0185,
+          "dsr": 0.4366,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 146,
+              "wr_pct": 49.3,
+              "pf": 1.514,
+              "net_pnl": 660.24,
+              "avg_r": 0.257
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 167,
+              "wr_pct": 41.3,
+              "pf": 1.161,
+              "net_pnl": 250.78,
+              "avg_r": 0.086
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 119,
+              "wr_pct": 43.7,
+              "pf": 1.201,
+              "net_pnl": 227.47,
+              "avg_r": 0.097
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 130,
+              "wr_pct": 37.7,
+              "pf": 1.298,
+              "net_pnl": 411.42,
+              "avg_r": 0.203
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 487,
+              "wr_pct": 32.6,
+              "pf": 0.918,
+              "net_pnl": -417.19,
+              "avg_r": 0.016
+            }
+          }
+        }
+      },
+      "STD_XM": {
+        "train": {
+          "start_eq": 1000.0,
+          "end_eq": 2185.84,
+          "total_ret_pct": 118.58,
+          "cagr_pct": 13.54,
+          "max_dd_pct": -18.75,
+          "calmar": 0.72,
+          "sharpe": 0.81,
+          "pf": 1.133,
+          "wr_pct": 38.7,
+          "avg_r": 0.1024,
+          "med_hold_hrs": 41.0,
+          "total_swap_usd": -184.13,
+          "trades": 949,
+          "trades_per_day": 0.49,
+          "p_boot": 0.013,
+          "dsr": 0.4874,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 130,
+              "wr_pct": 50.0,
+              "pf": 1.537,
+              "net_pnl": 590.8,
+              "avg_r": 0.26
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 150,
+              "wr_pct": 42.7,
+              "pf": 1.16,
+              "net_pnl": 219.47,
+              "avg_r": 0.108
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 108,
+              "wr_pct": 45.4,
+              "pf": 1.235,
+              "net_pnl": 231.85,
+              "avg_r": 0.141
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 119,
+              "wr_pct": 37.0,
+              "pf": 1.319,
+              "net_pnl": 379.1,
+              "avg_r": 0.182
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 442,
+              "wr_pct": 32.8,
+              "pf": 0.945,
+              "net_pnl": -235.39,
+              "avg_r": 0.023
+            }
+          }
+        },
+        "val": {
+          "start_eq": 1000.0,
+          "end_eq": 854.28,
+          "total_ret_pct": -14.57,
+          "cagr_pct": -17.61,
+          "max_dd_pct": -18.65,
+          "calmar": -0.94,
+          "sharpe": -0.82,
+          "pf": 0.825,
+          "wr_pct": 32.5,
+          "avg_r": -0.0955,
+          "med_hold_hrs": 37.0,
+          "total_swap_usd": -20.78,
+          "trades": 114,
+          "trades_per_day": 0.45,
+          "p_boot": 0.756,
+          "dsr": 0.0011,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 19,
+              "wr_pct": 42.1,
+              "pf": 1.015,
+              "net_pnl": 1.42,
+              "avg_r": 0.075
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 19,
+              "wr_pct": 31.6,
+              "pf": 0.775,
+              "net_pnl": -20.27,
+              "avg_r": -0.216
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 12,
+              "wr_pct": 16.7,
+              "pf": 0.091,
+              "net_pnl": -59.69,
+              "avg_r": -0.541
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 15,
+              "wr_pct": 46.7,
+              "pf": 1.634,
+              "net_pnl": 39.64,
+              "avg_r": 0.253
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 49,
+              "wr_pct": 28.6,
+              "pf": 0.793,
+              "net_pnl": -106.82,
+              "avg_r": -0.113
+            }
+          }
+        },
+        "holdout": {
+          "start_eq": 1000.0,
+          "end_eq": 1018.76,
+          "total_ret_pct": 1.88,
+          "cagr_pct": 2.14,
+          "max_dd_pct": -26.63,
+          "calmar": 0.08,
+          "sharpe": 0.19,
+          "pf": 1.018,
+          "wr_pct": 35.2,
+          "avg_r": 0.0212,
+          "med_hold_hrs": 33.0,
+          "total_swap_usd": -21.37,
+          "trades": 108,
+          "trades_per_day": 0.39,
+          "p_boot": 0.452,
+          "dsr": 0.0191,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 17,
+              "wr_pct": 23.5,
+              "pf": 0.465,
+              "net_pnl": -65.46,
+              "avg_r": -0.435
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 20,
+              "wr_pct": 35.0,
+              "pf": 0.807,
+              "net_pnl": -19.79,
+              "avg_r": -0.051
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 11,
+              "wr_pct": 81.8,
+              "pf": 4.345,
+              "net_pnl": 73.24,
+              "avg_r": 1.026
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 13,
+              "wr_pct": 30.8,
+              "pf": 0.858,
+              "net_pnl": -11.27,
+              "avg_r": -0.064
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 47,
+              "wr_pct": 29.8,
+              "pf": 1.06,
+              "net_pnl": 42.04,
+              "avg_r": 0.005
+            }
+          }
+        },
+        "full": {
+          "start_eq": 1000.0,
+          "end_eq": 1961.28,
+          "total_ret_pct": 96.13,
+          "cagr_pct": 8.91,
+          "max_dd_pct": -26.03,
+          "calmar": 0.34,
+          "sharpe": 0.62,
+          "pf": 1.1,
+          "wr_pct": 37.9,
+          "avg_r": 0.0841,
+          "med_hold_hrs": 40.0,
+          "total_swap_usd": -194.59,
+          "trades": 1025,
+          "trades_per_day": 0.42,
+          "p_boot": 0.0325,
+          "dsr": 0.3656,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 142,
+              "wr_pct": 48.6,
+              "pf": 1.489,
+              "net_pnl": 576.84,
+              "avg_r": 0.229
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 163,
+              "wr_pct": 41.7,
+              "pf": 1.133,
+              "net_pnl": 193.63,
+              "avg_r": 0.081
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 118,
+              "wr_pct": 41.5,
+              "pf": 1.149,
+              "net_pnl": 158.1,
+              "avg_r": 0.065
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 127,
+              "wr_pct": 38.6,
+              "pf": 1.36,
+              "net_pnl": 437.53,
+              "avg_r": 0.223
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 475,
+              "wr_pct": 32.2,
+              "pf": 0.913,
+              "net_pnl": -404.82,
+              "avg_r": 0.01
+            }
+          }
+        }
+      },
+      "STRESS_1_5X": {
+        "train": {
+          "start_eq": 1000.0,
+          "end_eq": 1857.48,
+          "total_ret_pct": 85.75,
+          "cagr_pct": 10.57,
+          "max_dd_pct": -21.05,
+          "calmar": 0.5,
+          "sharpe": 0.66,
+          "pf": 1.104,
+          "wr_pct": 38.4,
+          "avg_r": 0.0858,
+          "med_hold_hrs": 41.0,
+          "total_swap_usd": -171.13,
+          "trades": 948,
+          "trades_per_day": 0.49,
+          "p_boot": 0.027,
+          "dsr": 0.3251,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 132,
+              "wr_pct": 49.2,
+              "pf": 1.467,
+              "net_pnl": 481.01,
+              "avg_r": 0.232
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 149,
+              "wr_pct": 41.6,
+              "pf": 1.127,
+              "net_pnl": 158.14,
+              "avg_r": 0.068
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 108,
+              "wr_pct": 45.4,
+              "pf": 1.222,
+              "net_pnl": 196.22,
+              "avg_r": 0.123
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 118,
+              "wr_pct": 36.4,
+              "pf": 1.244,
+              "net_pnl": 267.79,
+              "avg_r": 0.168
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 441,
+              "wr_pct": 32.9,
+              "pf": 0.939,
+              "net_pnl": -245.66,
+              "avg_r": 0.017
+            }
+          }
+        },
+        "val": {
+          "start_eq": 1000.0,
+          "end_eq": 836.14,
+          "total_ret_pct": -16.39,
+          "cagr_pct": -19.76,
+          "max_dd_pct": -19.67,
+          "calmar": -1.0,
+          "sharpe": -0.95,
+          "pf": 0.803,
+          "wr_pct": 32.2,
+          "avg_r": -0.1188,
+          "med_hold_hrs": 40.0,
+          "total_swap_usd": -20.76,
+          "trades": 115,
+          "trades_per_day": 0.45,
+          "p_boot": 0.82,
+          "dsr": 0.0007,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 19,
+              "wr_pct": 42.1,
+              "pf": 1.012,
+              "net_pnl": 1.11,
+              "avg_r": 0.02
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 19,
+              "wr_pct": 31.6,
+              "pf": 0.84,
+              "net_pnl": -12.89,
+              "avg_r": -0.228
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 12,
+              "wr_pct": 16.7,
+              "pf": 0.082,
+              "net_pnl": -59.15,
+              "avg_r": -0.55
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 15,
+              "wr_pct": 46.7,
+              "pf": 1.624,
+              "net_pnl": 36.22,
+              "avg_r": 0.247
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 50,
+              "wr_pct": 28.0,
+              "pf": 0.76,
+              "net_pnl": -129.14,
+              "avg_r": -0.136
+            }
+          }
+        },
+        "holdout": {
+          "start_eq": 1000.0,
+          "end_eq": 886.54,
+          "total_ret_pct": -11.35,
+          "cagr_pct": -12.84,
+          "max_dd_pct": -26.97,
+          "calmar": -0.48,
+          "sharpe": -0.31,
+          "pf": 0.887,
+          "wr_pct": 33.0,
+          "avg_r": -0.0822,
+          "med_hold_hrs": 28.5,
+          "total_swap_usd": -16.37,
+          "trades": 100,
+          "trades_per_day": 0.36,
+          "p_boot": 0.693,
+          "dsr": 0.0053,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 15,
+              "wr_pct": 26.7,
+              "pf": 0.553,
+              "net_pnl": -42.12,
+              "avg_r": -0.361
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 18,
+              "wr_pct": 27.8,
+              "pf": 0.489,
+              "net_pnl": -63.39,
+              "avg_r": -0.537
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 10,
+              "wr_pct": 80.0,
+              "pf": 5.614,
+              "net_pnl": 68.34,
+              "avg_r": 1.073
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 12,
+              "wr_pct": 25.0,
+              "pf": 0.701,
+              "net_pnl": -23.85,
+              "avg_r": -0.217
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 45,
+              "wr_pct": 28.9,
+              "pf": 0.924,
+              "net_pnl": -52.44,
+              "avg_r": -0.028
+            }
+          }
+        },
+        "full": {
+          "start_eq": 1000.0,
+          "end_eq": 1737.47,
+          "total_ret_pct": 73.75,
+          "cagr_pct": 7.25,
+          "max_dd_pct": -25.94,
+          "calmar": 0.28,
+          "sharpe": 0.52,
+          "pf": 1.086,
+          "wr_pct": 38.0,
+          "avg_r": 0.0788,
+          "med_hold_hrs": 41.5,
+          "total_swap_usd": -174.63,
+          "trades": 976,
+          "trades_per_day": 0.4,
+          "p_boot": 0.0465,
+          "dsr": 0.2594,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 136,
+              "wr_pct": 49.3,
+              "pf": 1.474,
+              "net_pnl": 496.89,
+              "avg_r": 0.238
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 153,
+              "wr_pct": 41.8,
+              "pf": 1.127,
+              "net_pnl": 159.7,
+              "avg_r": 0.067
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 113,
+              "wr_pct": 43.4,
+              "pf": 1.183,
+              "net_pnl": 166.65,
+              "avg_r": 0.086
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 120,
+              "wr_pct": 36.7,
+              "pf": 1.263,
+              "net_pnl": 289.64,
+              "avg_r": 0.18
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 454,
+              "wr_pct": 32.4,
+              "pf": 0.911,
+              "net_pnl": -375.41,
+              "avg_r": 0.006
+            }
+          }
+        }
+      },
+      "UNHALTED_STD_XM": {
+        "train": {
+          "start_eq": 1000.0,
+          "end_eq": 2185.84,
+          "total_ret_pct": 118.58,
+          "cagr_pct": 13.54,
+          "max_dd_pct": -18.75,
+          "calmar": 0.72,
+          "sharpe": 0.81,
+          "pf": 1.133,
+          "wr_pct": 38.7,
+          "avg_r": 0.1024,
+          "med_hold_hrs": 41.0,
+          "total_swap_usd": -184.13,
+          "trades": 949,
+          "trades_per_day": 0.49,
+          "p_boot": 0.013,
+          "dsr": 0.4874,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 130,
+              "wr_pct": 50.0,
+              "pf": 1.537,
+              "net_pnl": 590.8,
+              "avg_r": 0.26
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 150,
+              "wr_pct": 42.7,
+              "pf": 1.16,
+              "net_pnl": 219.47,
+              "avg_r": 0.108
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 108,
+              "wr_pct": 45.4,
+              "pf": 1.235,
+              "net_pnl": 231.85,
+              "avg_r": 0.141
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 119,
+              "wr_pct": 37.0,
+              "pf": 1.319,
+              "net_pnl": 379.1,
+              "avg_r": 0.182
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 442,
+              "wr_pct": 32.8,
+              "pf": 0.945,
+              "net_pnl": -235.39,
+              "avg_r": 0.023
+            }
+          }
+        },
+        "val": {
+          "start_eq": 1000.0,
+          "end_eq": 854.28,
+          "total_ret_pct": -14.57,
+          "cagr_pct": -17.61,
+          "max_dd_pct": -18.65,
+          "calmar": -0.94,
+          "sharpe": -0.82,
+          "pf": 0.825,
+          "wr_pct": 32.5,
+          "avg_r": -0.0955,
+          "med_hold_hrs": 37.0,
+          "total_swap_usd": -20.78,
+          "trades": 114,
+          "trades_per_day": 0.45,
+          "p_boot": 0.756,
+          "dsr": 0.0011,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 19,
+              "wr_pct": 42.1,
+              "pf": 1.015,
+              "net_pnl": 1.42,
+              "avg_r": 0.075
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 19,
+              "wr_pct": 31.6,
+              "pf": 0.775,
+              "net_pnl": -20.27,
+              "avg_r": -0.216
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 12,
+              "wr_pct": 16.7,
+              "pf": 0.091,
+              "net_pnl": -59.69,
+              "avg_r": -0.541
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 15,
+              "wr_pct": 46.7,
+              "pf": 1.634,
+              "net_pnl": 39.64,
+              "avg_r": 0.253
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 49,
+              "wr_pct": 28.6,
+              "pf": 0.793,
+              "net_pnl": -106.82,
+              "avg_r": -0.113
+            }
+          }
+        },
+        "holdout": {
+          "start_eq": 1000.0,
+          "end_eq": 1045.38,
+          "total_ret_pct": 4.54,
+          "cagr_pct": 5.2,
+          "max_dd_pct": -30.08,
+          "calmar": 0.17,
+          "sharpe": 0.28,
+          "pf": 1.038,
+          "wr_pct": 34.9,
+          "avg_r": 0.011,
+          "med_hold_hrs": 38.5,
+          "total_swap_usd": -27.19,
+          "trades": 126,
+          "trades_per_day": 0.46,
+          "p_boot": 0.476,
+          "dsr": 0.024,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 19,
+              "wr_pct": 31.6,
+              "pf": 0.611,
+              "net_pnl": -47.62,
+              "avg_r": -0.229
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 24,
+              "wr_pct": 33.3,
+              "pf": 0.749,
+              "net_pnl": -29.0,
+              "avg_r": -0.117
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 13,
+              "wr_pct": 69.2,
+              "pf": 3.099,
+              "net_pnl": 64.43,
+              "avg_r": 0.714
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 14,
+              "wr_pct": 28.6,
+              "pf": 0.812,
+              "net_pnl": -15.72,
+              "avg_r": -0.134
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 56,
+              "wr_pct": 30.4,
+              "pf": 1.087,
+              "net_pnl": 73.29,
+              "avg_r": 0.02
+            }
+          }
+        },
+        "full": {
+          "start_eq": 1000.0,
+          "end_eq": 1834.4,
+          "total_ret_pct": 83.44,
+          "cagr_pct": 7.99,
+          "max_dd_pct": -35.17,
+          "calmar": 0.23,
+          "sharpe": 0.51,
+          "pf": 1.074,
+          "wr_pct": 37.5,
+          "avg_r": 0.0681,
+          "med_hold_hrs": 40.5,
+          "total_swap_usd": -237.44,
+          "trades": 1196,
+          "trades_per_day": 0.49,
+          "p_boot": 0.0515,
+          "dsr": 0.2553,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 168,
+              "wr_pct": 47.0,
+              "pf": 1.421,
+              "net_pnl": 561.58,
+              "avg_r": 0.184
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 193,
+              "wr_pct": 40.4,
+              "pf": 1.098,
+              "net_pnl": 159.0,
+              "avg_r": 0.048
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 133,
+              "wr_pct": 45.1,
+              "pf": 1.233,
+              "net_pnl": 252.74,
+              "avg_r": 0.139
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 147,
+              "wr_pct": 36.7,
+              "pf": 1.279,
+              "net_pnl": 376.3,
+              "avg_r": 0.149
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 555,
+              "wr_pct": 31.9,
+              "pf": 0.913,
+              "net_pnl": -515.21,
+              "avg_r": 0.002
+            }
+          }
+        }
+      }
+    },
+    "sleeve_audit_std_xm": {
+      "S2_GBPUSD_H4_MR": {
+        "train": {
+          "start_eq": 1000.0,
+          "end_eq": 1464.69,
+          "total_ret_pct": 46.47,
+          "cagr_pct": 6.39,
+          "max_dd_pct": -7.6,
+          "calmar": 0.84,
+          "sharpe": 0.96,
+          "pf": 1.582,
+          "wr_pct": 50.0,
+          "avg_r": 0.2601,
+          "med_hold_hrs": 54.0,
+          "total_swap_usd": -28.43,
+          "trades": 130,
+          "trades_per_day": 0.07,
+          "p_boot": 0.011,
+          "dsr": 0.6556,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 130,
+              "wr_pct": 50.0,
+              "pf": 1.582,
+              "net_pnl": 464.69,
+              "avg_r": 0.26
+            }
+          }
+        },
+        "val": {
+          "start_eq": 1000.0,
+          "end_eq": 1010.93,
+          "total_ret_pct": 1.09,
+          "cagr_pct": 1.35,
+          "max_dd_pct": -4.43,
+          "calmar": 0.3,
+          "sharpe": 0.24,
+          "pf": 1.101,
+          "wr_pct": 42.1,
+          "avg_r": 0.0751,
+          "med_hold_hrs": 60.0,
+          "total_swap_usd": -3.52,
+          "trades": 19,
+          "trades_per_day": 0.07,
+          "p_boot": 0.3935,
+          "dsr": 0.0215,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 19,
+              "wr_pct": 42.1,
+              "pf": 1.101,
+              "net_pnl": 10.93,
+              "avg_r": 0.075
+            }
+          }
+        },
+        "holdout": {
+          "start_eq": 1000.0,
+          "end_eq": 957.41,
+          "total_ret_pct": -4.26,
+          "cagr_pct": -4.85,
+          "max_dd_pct": -7.79,
+          "calmar": -0.62,
+          "sharpe": -0.72,
+          "pf": 0.661,
+          "wr_pct": 31.6,
+          "avg_r": -0.2285,
+          "med_hold_hrs": 56.0,
+          "total_swap_usd": -4.88,
+          "trades": 19,
+          "trades_per_day": 0.07,
+          "p_boot": 0.797,
+          "dsr": 0.0013,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 19,
+              "wr_pct": 31.6,
+              "pf": 0.661,
+              "net_pnl": -42.59,
+              "avg_r": -0.229
+            }
+          }
+        },
+        "full": {
+          "start_eq": 1000.0,
+          "end_eq": 1417.82,
+          "total_ret_pct": 41.78,
+          "cagr_pct": 4.52,
+          "max_dd_pct": -8.93,
+          "calmar": 0.51,
+          "sharpe": 0.7,
+          "pf": 1.364,
+          "wr_pct": 47.0,
+          "avg_r": 0.1839,
+          "med_hold_hrs": 56.0,
+          "total_swap_usd": -41.05,
+          "trades": 168,
+          "trades_per_day": 0.07,
+          "p_boot": 0.0255,
+          "dsr": 0.4655,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 168,
+              "wr_pct": 47.0,
+              "pf": 1.364,
+              "net_pnl": 417.82,
+              "avg_r": 0.184
+            }
+          }
+        }
+      },
+      "S3_OIL_H4_MR": {
+        "train": {
+          "start_eq": 1000.0,
+          "end_eq": 1164.27,
+          "total_ret_pct": 16.43,
+          "cagr_pct": 2.5,
+          "max_dd_pct": -9.39,
+          "calmar": 0.27,
+          "sharpe": 0.39,
+          "pf": 1.191,
+          "wr_pct": 42.7,
+          "avg_r": 0.1081,
+          "med_hold_hrs": 60.0,
+          "total_swap_usd": 0.0,
+          "trades": 150,
+          "trades_per_day": 0.08,
+          "p_boot": 0.155,
+          "dsr": 0.118,
+          "halted": false,
+          "per_sleeve": {
+            "S3_OIL_H4_MR": {
+              "trades": 150,
+              "wr_pct": 42.7,
+              "pf": 1.191,
+              "net_pnl": 164.27,
+              "avg_r": 0.108
+            }
+          }
+        },
+        "val": {
+          "start_eq": 1000.0,
+          "end_eq": 960.89,
+          "total_ret_pct": -3.91,
+          "cagr_pct": -4.79,
+          "max_dd_pct": -7.65,
+          "calmar": -0.63,
+          "sharpe": -0.74,
+          "pf": 0.673,
+          "wr_pct": 31.6,
+          "avg_r": -0.2161,
+          "med_hold_hrs": 48.0,
+          "total_swap_usd": 0.0,
+          "trades": 19,
+          "trades_per_day": 0.07,
+          "p_boot": 0.7885,
+          "dsr": 0.0013,
+          "halted": false,
+          "per_sleeve": {
+            "S3_OIL_H4_MR": {
+              "trades": 19,
+              "wr_pct": 31.6,
+              "pf": 0.673,
+              "net_pnl": -39.11,
+              "avg_r": -0.216
+            }
+          }
+        },
+        "holdout": {
+          "start_eq": 1000.0,
+          "end_eq": 975.08,
+          "total_ret_pct": -2.49,
+          "cagr_pct": -2.84,
+          "max_dd_pct": -4.92,
+          "calmar": -0.58,
+          "sharpe": -0.42,
+          "pf": 0.81,
+          "wr_pct": 33.3,
+          "avg_r": -0.1173,
+          "med_hold_hrs": 64.0,
+          "total_swap_usd": 0.0,
+          "trades": 24,
+          "trades_per_day": 0.09,
+          "p_boot": 0.6905,
+          "dsr": 0.0039,
+          "halted": false,
+          "per_sleeve": {
+            "S3_OIL_H4_MR": {
+              "trades": 24,
+              "wr_pct": 33.3,
+              "pf": 0.81,
+              "net_pnl": -24.92,
+              "avg_r": -0.117
+            }
+          }
+        },
+        "full": {
+          "start_eq": 1000.0,
+          "end_eq": 1096.82,
+          "total_ret_pct": 9.68,
+          "cagr_pct": 1.18,
+          "max_dd_pct": -10.47,
+          "calmar": 0.11,
+          "sharpe": 0.2,
+          "pf": 1.084,
+          "wr_pct": 40.4,
+          "avg_r": 0.0482,
+          "med_hold_hrs": 60.0,
+          "total_swap_usd": 0.0,
+          "trades": 193,
+          "trades_per_day": 0.08,
+          "p_boot": 0.295,
+          "dsr": 0.0512,
+          "halted": false,
+          "per_sleeve": {
+            "S3_OIL_H4_MR": {
+              "trades": 193,
+              "wr_pct": 40.4,
+              "pf": 1.084,
+              "net_pnl": 96.82,
+              "avg_r": 0.048
+            }
+          }
+        }
+      },
+      "S4_OIL_H4_SWEEP_OF": {
+        "train": {
+          "start_eq": 1000.0,
+          "end_eq": 1135.1,
+          "total_ret_pct": 13.51,
+          "cagr_pct": 2.08,
+          "max_dd_pct": -6.6,
+          "calmar": 0.32,
+          "sharpe": 0.38,
+          "pf": 1.238,
+          "wr_pct": 45.4,
+          "avg_r": 0.1413,
+          "med_hold_hrs": 96.0,
+          "total_swap_usd": 0.0,
+          "trades": 108,
+          "trades_per_day": 0.06,
+          "p_boot": 0.144,
+          "dsr": 0.1097,
+          "halted": false,
+          "per_sleeve": {
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 108,
+              "wr_pct": 45.4,
+              "pf": 1.238,
+              "net_pnl": 135.1,
+              "avg_r": 0.141
+            }
+          }
+        },
+        "val": {
+          "start_eq": 1000.0,
+          "end_eq": 939.36,
+          "total_ret_pct": -6.06,
+          "cagr_pct": -7.41,
+          "max_dd_pct": -7.42,
+          "calmar": -1.0,
+          "sharpe": -1.58,
+          "pf": 0.127,
+          "wr_pct": 16.7,
+          "avg_r": -0.5408,
+          "med_hold_hrs": 94.0,
+          "total_swap_usd": 0.0,
+          "trades": 12,
+          "trades_per_day": 0.05,
+          "p_boot": 0.999,
+          "dsr": 0.0,
+          "halted": false,
+          "per_sleeve": {
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 12,
+              "wr_pct": 16.7,
+              "pf": 0.127,
+              "net_pnl": -60.64,
+              "avg_r": -0.541
+            }
+          }
+        },
+        "holdout": {
+          "start_eq": 1000.0,
+          "end_eq": 1097.89,
+          "total_ret_pct": 9.79,
+          "cagr_pct": 11.25,
+          "max_dd_pct": -1.79,
+          "calmar": 6.3,
+          "sharpe": 1.74,
+          "pf": 3.733,
+          "wr_pct": 69.2,
+          "avg_r": 0.7137,
+          "med_hold_hrs": 96.0,
+          "total_swap_usd": 0.0,
+          "trades": 13,
+          "trades_per_day": 0.05,
+          "p_boot": 0.028,
+          "dsr": 0.2812,
+          "halted": false,
+          "per_sleeve": {
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 13,
+              "wr_pct": 69.2,
+              "pf": 3.733,
+              "net_pnl": 97.89,
+              "avg_r": 0.714
+            }
+          }
+        },
+        "full": {
+          "start_eq": 1000.0,
+          "end_eq": 1160.54,
+          "total_ret_pct": 16.05,
+          "cagr_pct": 1.9,
+          "max_dd_pct": -12.34,
+          "calmar": 0.15,
+          "sharpe": 0.36,
+          "pf": 1.236,
+          "wr_pct": 45.1,
+          "avg_r": 0.139,
+          "med_hold_hrs": 96.0,
+          "total_swap_usd": 0.0,
+          "trades": 133,
+          "trades_per_day": 0.05,
+          "p_boot": 0.1165,
+          "dsr": 0.1238,
+          "halted": false,
+          "per_sleeve": {
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 133,
+              "wr_pct": 45.1,
+              "pf": 1.236,
+              "net_pnl": 160.54,
+              "avg_r": 0.139
+            }
+          }
+        }
+      },
+      "S6_US500_H4_D1PB_L": {
+        "train": {
+          "start_eq": 1000.0,
+          "end_eq": 1153.85,
+          "total_ret_pct": 15.38,
+          "cagr_pct": 2.35,
+          "max_dd_pct": -9.27,
+          "calmar": 0.25,
+          "sharpe": 0.39,
+          "pf": 1.228,
+          "wr_pct": 37.0,
+          "avg_r": 0.1815,
+          "med_hold_hrs": 124.0,
+          "total_swap_usd": -31.12,
+          "trades": 119,
+          "trades_per_day": 0.06,
+          "p_boot": 0.104,
+          "dsr": 0.1181,
+          "halted": false,
+          "per_sleeve": {
+            "S6_US500_H4_D1PB_L": {
+              "trades": 119,
+              "wr_pct": 37.0,
+              "pf": 1.228,
+              "net_pnl": 153.85,
+              "avg_r": 0.182
+            }
+          }
+        },
+        "val": {
+          "start_eq": 1000.0,
+          "end_eq": 1026.28,
+          "total_ret_pct": 2.63,
+          "cagr_pct": 3.25,
+          "max_dd_pct": -4.33,
+          "calmar": 0.75,
+          "sharpe": 0.49,
+          "pf": 1.424,
+          "wr_pct": 46.2,
+          "avg_r": 0.2265,
+          "med_hold_hrs": 260.0,
+          "total_swap_usd": -5.13,
+          "trades": 13,
+          "trades_per_day": 0.05,
+          "p_boot": 0.3015,
+          "dsr": 0.0393,
+          "halted": false,
+          "per_sleeve": {
+            "S6_US500_H4_D1PB_L": {
+              "trades": 13,
+              "wr_pct": 46.2,
+              "pf": 1.424,
+              "net_pnl": 26.28,
+              "avg_r": 0.226
+            }
+          }
+        },
+        "holdout": {
+          "start_eq": 1000.0,
+          "end_eq": 969.27,
+          "total_ret_pct": -3.07,
+          "cagr_pct": -3.5,
+          "max_dd_pct": -5.19,
+          "calmar": -0.67,
+          "sharpe": -0.46,
+          "pf": 0.689,
+          "wr_pct": 26.7,
+          "avg_r": -0.1917,
+          "med_hold_hrs": 172.0,
+          "total_swap_usd": -4.97,
+          "trades": 15,
+          "trades_per_day": 0.05,
+          "p_boot": 0.719,
+          "dsr": 0.0029,
+          "halted": false,
+          "per_sleeve": {
+            "S6_US500_H4_D1PB_L": {
+              "trades": 15,
+              "wr_pct": 26.7,
+              "pf": 0.689,
+              "net_pnl": -30.73,
+              "avg_r": -0.192
+            }
+          }
+        },
+        "full": {
+          "start_eq": 1000.0,
+          "end_eq": 1155.57,
+          "total_ret_pct": 15.56,
+          "cagr_pct": 1.85,
+          "max_dd_pct": -9.27,
+          "calmar": 0.2,
+          "sharpe": 0.31,
+          "pf": 1.184,
+          "wr_pct": 36.7,
+          "avg_r": 0.1488,
+          "med_hold_hrs": 136.0,
+          "total_swap_usd": -42.1,
+          "trades": 147,
+          "trades_per_day": 0.06,
+          "p_boot": 0.124,
+          "dsr": 0.0998,
+          "halted": false,
+          "per_sleeve": {
+            "S6_US500_H4_D1PB_L": {
+              "trades": 147,
+              "wr_pct": 36.7,
+              "pf": 1.184,
+              "net_pnl": 155.57,
+              "avg_r": 0.149
+            }
+          }
+        }
+      },
+      "S7_US100_H1_SWEEP_OF": {
+        "train": {
+          "start_eq": 1000.0,
+          "end_eq": 1226.87,
+          "total_ret_pct": 22.69,
+          "cagr_pct": 3.38,
+          "max_dd_pct": -23.22,
+          "calmar": 0.15,
+          "sharpe": 0.33,
+          "pf": 1.067,
+          "wr_pct": 32.9,
+          "avg_r": 0.0264,
+          "med_hold_hrs": 23.0,
+          "total_swap_usd": -74.99,
+          "trades": 444,
+          "trades_per_day": 0.28,
+          "p_boot": 0.3565,
+          "dsr": 0.0759,
+          "halted": false,
+          "per_sleeve": {
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 444,
+              "wr_pct": 32.9,
+              "pf": 1.067,
+              "net_pnl": 226.87,
+              "avg_r": 0.026
+            }
+          }
+        },
+        "val": {
+          "start_eq": 1000.0,
+          "end_eq": 893.18,
+          "total_ret_pct": -10.68,
+          "cagr_pct": -12.98,
+          "max_dd_pct": -15.46,
+          "calmar": -0.84,
+          "sharpe": -0.76,
+          "pf": 0.793,
+          "wr_pct": 28.6,
+          "avg_r": -0.1126,
+          "med_hold_hrs": 10.0,
+          "total_swap_usd": -13.47,
+          "trades": 49,
+          "trades_per_day": 0.23,
+          "p_boot": 0.718,
+          "dsr": 0.0017,
+          "halted": false,
+          "per_sleeve": {
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 49,
+              "wr_pct": 28.6,
+              "pf": 0.793,
+              "net_pnl": -106.82,
+              "avg_r": -0.113
+            }
+          }
+        },
+        "holdout": {
+          "start_eq": 1000.0,
+          "end_eq": 1137.45,
+          "total_ret_pct": 13.74,
+          "cagr_pct": 15.84,
+          "max_dd_pct": -23.08,
+          "calmar": 0.69,
+          "sharpe": 0.65,
+          "pf": 1.163,
+          "wr_pct": 31.6,
+          "avg_r": 0.0499,
+          "med_hold_hrs": 21.0,
+          "total_swap_usd": -19.28,
+          "trades": 57,
+          "trades_per_day": 0.25,
+          "p_boot": 0.4105,
+          "dsr": 0.0463,
+          "halted": false,
+          "per_sleeve": {
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 57,
+              "wr_pct": 31.6,
+              "pf": 1.163,
+              "net_pnl": 137.45,
+              "avg_r": 0.05
+            }
+          }
+        },
+        "full": {
+          "start_eq": 1000.0,
+          "end_eq": 1116.29,
+          "total_ret_pct": 11.63,
+          "cagr_pct": 1.4,
+          "max_dd_pct": -25.65,
+          "calmar": 0.05,
+          "sharpe": 0.18,
+          "pf": 1.031,
+          "wr_pct": 32.4,
+          "avg_r": 0.0146,
+          "med_hold_hrs": 22.0,
+          "total_swap_usd": -80.45,
+          "trades": 476,
+          "trades_per_day": 0.23,
+          "p_boot": 0.423,
+          "dsr": 0.0394,
+          "halted": true,
+          "per_sleeve": {
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 476,
+              "wr_pct": 32.4,
+              "pf": 1.031,
+              "net_pnl": 116.29,
+              "avg_r": 0.015
+            }
+          }
+        }
+      }
+    },
+    "c3_dual_asset_reference_std_xm": {
+      "train": {
+        "start_eq": 1000.0,
+        "end_eq": 1454.94,
+        "total_ret_pct": 45.49,
+        "cagr_pct": 6.28,
+        "max_dd_pct": -35.54,
+        "calmar": 0.18,
+        "sharpe": 0.39,
+        "pf": 1.109,
+        "wr_pct": 37.3,
+        "avg_r": 0.0778,
+        "med_hold_hrs": 45.5,
+        "total_swap_usd": -313.54,
+        "trades": 386,
+        "trades_per_day": 0.2,
+        "p_boot": 0.1725,
+        "dsr": 0.1165,
+        "halted": false,
+        "per_sleeve": {
+          "C3_GBPUSD_H4": {
+            "trades": 206,
+            "wr_pct": 44.7,
+            "pf": 1.142,
+            "net_pnl": 288.73,
+            "avg_r": 0.09
+          },
+          "C3_GOLD_H1": {
+            "trades": 180,
+            "wr_pct": 28.9,
+            "pf": 1.078,
+            "net_pnl": 166.21,
+            "avg_r": 0.064
+          }
+        }
+      },
+      "val": {
+        "start_eq": 1000.0,
+        "end_eq": 1049.17,
+        "total_ret_pct": 4.92,
+        "cagr_pct": 6.08,
+        "max_dd_pct": -20.46,
+        "calmar": 0.3,
+        "sharpe": 0.34,
+        "pf": 1.105,
+        "wr_pct": 42.5,
+        "avg_r": 0.1027,
+        "med_hold_hrs": 54.0,
+        "total_swap_usd": -34.27,
+        "trades": 40,
+        "trades_per_day": 0.16,
+        "p_boot": 0.294,
+        "dsr": 0.0273,
+        "halted": false,
+        "per_sleeve": {
+          "C3_GBPUSD_H4": {
+            "trades": 24,
+            "wr_pct": 50.0,
+            "pf": 1.407,
+            "net_pnl": 92.37,
+            "avg_r": 0.259
+          },
+          "C3_GOLD_H1": {
+            "trades": 16,
+            "wr_pct": 31.2,
+            "pf": 0.823,
+            "net_pnl": -43.21,
+            "avg_r": -0.132
+          }
+        }
+      },
+      "holdout": {
+        "start_eq": 1000.0,
+        "end_eq": 1303.16,
+        "total_ret_pct": 30.32,
+        "cagr_pct": 35.31,
+        "max_dd_pct": -10.48,
+        "calmar": 3.37,
+        "sharpe": 1.22,
+        "pf": 1.558,
+        "wr_pct": 48.8,
+        "avg_r": 0.2361,
+        "med_hold_hrs": 52.0,
+        "total_swap_usd": -22.39,
+        "trades": 43,
+        "trades_per_day": 0.16,
+        "p_boot": 0.143,
+        "dsr": 0.1421,
+        "halted": false,
+        "per_sleeve": {
+          "C3_GBPUSD_H4": {
+            "trades": 36,
+            "wr_pct": 47.2,
+            "pf": 1.087,
+            "net_pnl": 38.08,
+            "avg_r": 0.078
+          },
+          "C3_GOLD_H1": {
+            "trades": 7,
+            "wr_pct": 57.1,
+            "pf": 3.463,
+            "net_pnl": 265.08,
+            "avg_r": 1.048
+          }
+        }
+      },
+      "full": {
+        "start_eq": 1000.0,
+        "end_eq": 3205.19,
+        "total_ret_pct": 220.52,
+        "cagr_pct": 15.9,
+        "max_dd_pct": -35.54,
+        "calmar": 0.45,
+        "sharpe": 0.78,
+        "pf": 1.334,
+        "wr_pct": 39.7,
+        "avg_r": 0.1366,
+        "med_hold_hrs": 46.0,
+        "total_swap_usd": -434.6,
+        "trades": 491,
+        "trades_per_day": 0.2,
+        "p_boot": 0.0255,
+        "dsr": 0.5745,
+        "halted": false,
+        "per_sleeve": {
+          "C3_GBPUSD_H4": {
+            "trades": 267,
+            "wr_pct": 45.3,
+            "pf": 1.126,
+            "net_pnl": 444.01,
+            "avg_r": 0.1
+          },
+          "C3_GOLD_H1": {
+            "trades": 224,
+            "wr_pct": 33.0,
+            "pf": 1.571,
+            "net_pnl": 1761.18,
+            "avg_r": 0.18
+          }
+        }
+      }
+    },
+    "pairwise_daily_pnl_corr_holdout": {
+      "S2_GBPUSD_H4_MR": {
+        "S2_GBPUSD_H4_MR": 1.0,
+        "S3_OIL_H4_MR": 0.168,
+        "S4_OIL_H4_SWEEP_OF": -0.021,
+        "S6_US500_H4_D1PB_L": -0.001,
+        "S7_US100_H1_SWEEP_OF": -0.041
+      },
+      "S3_OIL_H4_MR": {
+        "S2_GBPUSD_H4_MR": 0.168,
+        "S3_OIL_H4_MR": 1.0,
+        "S4_OIL_H4_SWEEP_OF": -0.078,
+        "S6_US500_H4_D1PB_L": 0.017,
+        "S7_US100_H1_SWEEP_OF": 0.048
+      },
+      "S4_OIL_H4_SWEEP_OF": {
+        "S2_GBPUSD_H4_MR": -0.021,
+        "S3_OIL_H4_MR": -0.078,
+        "S4_OIL_H4_SWEEP_OF": 1.0,
+        "S6_US500_H4_D1PB_L": -0.081,
+        "S7_US100_H1_SWEEP_OF": 0.08
+      },
+      "S6_US500_H4_D1PB_L": {
+        "S2_GBPUSD_H4_MR": -0.001,
+        "S3_OIL_H4_MR": 0.017,
+        "S4_OIL_H4_SWEEP_OF": -0.081,
+        "S6_US500_H4_D1PB_L": 1.0,
+        "S7_US100_H1_SWEEP_OF": -0.023
+      },
+      "S7_US100_H1_SWEEP_OF": {
+        "S2_GBPUSD_H4_MR": -0.041,
+        "S3_OIL_H4_MR": 0.048,
+        "S4_OIL_H4_SWEEP_OF": 0.08,
+        "S6_US500_H4_D1PB_L": -0.023,
+        "S7_US100_H1_SWEEP_OF": 1.0
+      }
+    },
+    "pairwise_daily_pnl_corr_full": {
+      "S2_GBPUSD_H4_MR": {
+        "S2_GBPUSD_H4_MR": 1.0,
+        "S3_OIL_H4_MR": -0.041,
+        "S4_OIL_H4_SWEEP_OF": 0.009,
+        "S6_US500_H4_D1PB_L": -0.015,
+        "S7_US100_H1_SWEEP_OF": -0.005
+      },
+      "S3_OIL_H4_MR": {
+        "S2_GBPUSD_H4_MR": -0.041,
+        "S3_OIL_H4_MR": 1.0,
+        "S4_OIL_H4_SWEEP_OF": -0.111,
+        "S6_US500_H4_D1PB_L": 0.001,
+        "S7_US100_H1_SWEEP_OF": 0.02
+      },
+      "S4_OIL_H4_SWEEP_OF": {
+        "S2_GBPUSD_H4_MR": 0.009,
+        "S3_OIL_H4_MR": -0.111,
+        "S4_OIL_H4_SWEEP_OF": 1.0,
+        "S6_US500_H4_D1PB_L": -0.015,
+        "S7_US100_H1_SWEEP_OF": 0.011
+      },
+      "S6_US500_H4_D1PB_L": {
+        "S2_GBPUSD_H4_MR": -0.015,
+        "S3_OIL_H4_MR": 0.001,
+        "S4_OIL_H4_SWEEP_OF": -0.015,
+        "S6_US500_H4_D1PB_L": 1.0,
+        "S7_US100_H1_SWEEP_OF": 0.0
+      },
+      "S7_US100_H1_SWEEP_OF": {
+        "S2_GBPUSD_H4_MR": -0.005,
+        "S3_OIL_H4_MR": 0.02,
+        "S4_OIL_H4_SWEEP_OF": 0.011,
+        "S6_US500_H4_D1PB_L": 0.0,
+        "S7_US100_H1_SWEEP_OF": 1.0
+      }
+    },
+    "corr_vs_c3_dual_asset": {
+      "train": 0.085,
+      "val": -0.023,
+      "holdout_2026": 0.073,
+      "full_2019_2026": 0.064,
+      "full_unhalted_2019_2026": 0.064
+    },
+    "parameter_plateau_pm20": [
+      {
+        "param": "base",
+        "val": {
+          "start_eq": 1000.0,
+          "end_eq": 854.28,
+          "total_ret_pct": -14.57,
+          "cagr_pct": -17.61,
+          "max_dd_pct": -18.65,
+          "calmar": -0.94,
+          "sharpe": -0.82,
+          "pf": 0.825,
+          "wr_pct": 32.5,
+          "avg_r": -0.0955,
+          "med_hold_hrs": 37.0,
+          "total_swap_usd": -20.78,
+          "trades": 114,
+          "trades_per_day": 0.45,
+          "p_boot": 0.756,
+          "dsr": 0.0011,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 19,
+              "wr_pct": 42.1,
+              "pf": 1.015,
+              "net_pnl": 1.42,
+              "avg_r": 0.075
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 19,
+              "wr_pct": 31.6,
+              "pf": 0.775,
+              "net_pnl": -20.27,
+              "avg_r": -0.216
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 12,
+              "wr_pct": 16.7,
+              "pf": 0.091,
+              "net_pnl": -59.69,
+              "avg_r": -0.541
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 15,
+              "wr_pct": 46.7,
+              "pf": 1.634,
+              "net_pnl": 39.64,
+              "avg_r": 0.253
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 49,
+              "wr_pct": 28.6,
+              "pf": 0.793,
+              "net_pnl": -106.82,
+              "avg_r": -0.113
+            }
+          }
+        },
+        "holdout": {
+          "start_eq": 1000.0,
+          "end_eq": 1018.76,
+          "total_ret_pct": 1.88,
+          "cagr_pct": 2.14,
+          "max_dd_pct": -26.63,
+          "calmar": 0.08,
+          "sharpe": 0.19,
+          "pf": 1.018,
+          "wr_pct": 35.2,
+          "avg_r": 0.0212,
+          "med_hold_hrs": 33.0,
+          "total_swap_usd": -21.37,
+          "trades": 108,
+          "trades_per_day": 0.39,
+          "p_boot": 0.452,
+          "dsr": 0.0191,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 17,
+              "wr_pct": 23.5,
+              "pf": 0.465,
+              "net_pnl": -65.46,
+              "avg_r": -0.435
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 20,
+              "wr_pct": 35.0,
+              "pf": 0.807,
+              "net_pnl": -19.79,
+              "avg_r": -0.051
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 11,
+              "wr_pct": 81.8,
+              "pf": 4.345,
+              "net_pnl": 73.24,
+              "avg_r": 1.026
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 13,
+              "wr_pct": 30.8,
+              "pf": 0.858,
+              "net_pnl": -11.27,
+              "avg_r": -0.064
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 47,
+              "wr_pct": 29.8,
+              "pf": 1.06,
+              "net_pnl": 42.04,
+              "avg_r": 0.005
+            }
+          }
+        },
+        "full": {
+          "start_eq": 1000.0,
+          "end_eq": 1961.28,
+          "total_ret_pct": 96.13,
+          "cagr_pct": 8.91,
+          "max_dd_pct": -26.03,
+          "calmar": 0.34,
+          "sharpe": 0.62,
+          "pf": 1.1,
+          "wr_pct": 37.9,
+          "avg_r": 0.0841,
+          "med_hold_hrs": 40.0,
+          "total_swap_usd": -194.59,
+          "trades": 1025,
+          "trades_per_day": 0.42,
+          "p_boot": 0.0325,
+          "dsr": 0.3656,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 142,
+              "wr_pct": 48.6,
+              "pf": 1.489,
+              "net_pnl": 576.84,
+              "avg_r": 0.229
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 163,
+              "wr_pct": 41.7,
+              "pf": 1.133,
+              "net_pnl": 193.63,
+              "avg_r": 0.081
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 118,
+              "wr_pct": 41.5,
+              "pf": 1.149,
+              "net_pnl": 158.1,
+              "avg_r": 0.065
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 127,
+              "wr_pct": 38.6,
+              "pf": 1.36,
+              "net_pnl": 437.53,
+              "avg_r": 0.223
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 475,
+              "wr_pct": 32.2,
+              "pf": 0.913,
+              "net_pnl": -404.82,
+              "avg_r": 0.01
+            }
+          }
+        }
+      },
+      {
+        "param": "risk_-20pct",
+        "val": {
+          "start_eq": 1000.0,
+          "end_eq": 874.87,
+          "total_ret_pct": -12.51,
+          "cagr_pct": -15.16,
+          "max_dd_pct": -16.4,
+          "calmar": -0.92,
+          "sharpe": -0.75,
+          "pf": 0.839,
+          "wr_pct": 32.5,
+          "avg_r": -0.0955,
+          "med_hold_hrs": 37.0,
+          "total_swap_usd": -19.92,
+          "trades": 114,
+          "trades_per_day": 0.45,
+          "p_boot": 0.756,
+          "dsr": 0.0014,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 19,
+              "wr_pct": 42.1,
+              "pf": 1.115,
+              "net_pnl": 9.6,
+              "avg_r": 0.075
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 19,
+              "wr_pct": 31.6,
+              "pf": 0.726,
+              "net_pnl": -20.78,
+              "avg_r": -0.216
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 12,
+              "wr_pct": 16.7,
+              "pf": 0.131,
+              "net_pnl": -45.57,
+              "avg_r": -0.541
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 15,
+              "wr_pct": 46.7,
+              "pf": 1.758,
+              "net_pnl": 38.44,
+              "avg_r": 0.253
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 49,
+              "wr_pct": 28.6,
+              "pf": 0.793,
+              "net_pnl": -106.82,
+              "avg_r": -0.113
+            }
+          }
+        },
+        "holdout": {
+          "start_eq": 1000.0,
+          "end_eq": 1023.61,
+          "total_ret_pct": 2.36,
+          "cagr_pct": 2.7,
+          "max_dd_pct": -27.03,
+          "calmar": 0.1,
+          "sharpe": 0.21,
+          "pf": 1.024,
+          "wr_pct": 34.5,
+          "avg_r": 0.0026,
+          "med_hold_hrs": 28.5,
+          "total_swap_usd": -20.51,
+          "trades": 110,
+          "trades_per_day": 0.4,
+          "p_boot": 0.502,
+          "dsr": 0.0198,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 17,
+              "wr_pct": 23.5,
+              "pf": 0.53,
+              "net_pnl": -48.23,
+              "avg_r": -0.435
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 20,
+              "wr_pct": 35.0,
+              "pf": 0.919,
+              "net_pnl": -6.33,
+              "avg_r": -0.051
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 12,
+              "wr_pct": 75.0,
+              "pf": 4.376,
+              "net_pnl": 61.87,
+              "avg_r": 0.857
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 13,
+              "wr_pct": 30.8,
+              "pf": 0.914,
+              "net_pnl": -6.4,
+              "avg_r": -0.064
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 48,
+              "wr_pct": 29.2,
+              "pf": 1.032,
+              "net_pnl": 22.69,
+              "avg_r": -0.016
+            }
+          }
+        },
+        "full": {
+          "start_eq": 1000.0,
+          "end_eq": 1722.28,
+          "total_ret_pct": 72.23,
+          "cagr_pct": 7.13,
+          "max_dd_pct": -26.31,
+          "calmar": 0.27,
+          "sharpe": 0.56,
+          "pf": 1.094,
+          "wr_pct": 37.8,
+          "avg_r": 0.0803,
+          "med_hold_hrs": 40.0,
+          "total_swap_usd": -157.28,
+          "trades": 1050,
+          "trades_per_day": 0.43,
+          "p_boot": 0.035,
+          "dsr": 0.2989,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 145,
+              "wr_pct": 49.0,
+              "pf": 1.483,
+              "net_pnl": 429.84,
+              "avg_r": 0.234
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 167,
+              "wr_pct": 41.3,
+              "pf": 1.125,
+              "net_pnl": 132.85,
+              "avg_r": 0.069
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 119,
+              "wr_pct": 42.0,
+              "pf": 1.157,
+              "net_pnl": 121.64,
+              "avg_r": 0.072
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 130,
+              "wr_pct": 37.7,
+              "pf": 1.214,
+              "net_pnl": 194.79,
+              "avg_r": 0.194
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 489,
+              "wr_pct": 32.3,
+              "pf": 0.961,
+              "net_pnl": -156.84,
+              "avg_r": 0.011
+            }
+          }
+        }
+      },
+      {
+        "param": "risk_+20pct",
+        "val": {
+          "start_eq": 1000.0,
+          "end_eq": 835.08,
+          "total_ret_pct": -16.49,
+          "cagr_pct": -19.88,
+          "max_dd_pct": -20.13,
+          "calmar": -0.99,
+          "sharpe": -0.93,
+          "pf": 0.809,
+          "wr_pct": 32.5,
+          "avg_r": -0.0955,
+          "med_hold_hrs": 37.0,
+          "total_swap_usd": -20.85,
+          "trades": 114,
+          "trades_per_day": 0.45,
+          "p_boot": 0.756,
+          "dsr": 0.0007,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 19,
+              "wr_pct": 42.1,
+              "pf": 1.022,
+              "net_pnl": 2.35,
+              "avg_r": 0.075
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 19,
+              "wr_pct": 31.6,
+              "pf": 0.802,
+              "net_pnl": -19.44,
+              "avg_r": -0.216
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 12,
+              "wr_pct": 16.7,
+              "pf": 0.089,
+              "net_pnl": -70.25,
+              "avg_r": -0.541
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 15,
+              "wr_pct": 46.7,
+              "pf": 1.448,
+              "net_pnl": 29.25,
+              "avg_r": 0.253
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 49,
+              "wr_pct": 28.6,
+              "pf": 0.793,
+              "net_pnl": -106.82,
+              "avg_r": -0.113
+            }
+          }
+        },
+        "holdout": {
+          "start_eq": 1000.0,
+          "end_eq": 1053.6,
+          "total_ret_pct": 5.36,
+          "cagr_pct": 6.14,
+          "max_dd_pct": -27.05,
+          "calmar": 0.23,
+          "sharpe": 0.32,
+          "pf": 1.05,
+          "wr_pct": 35.5,
+          "avg_r": 0.0309,
+          "med_hold_hrs": 34.0,
+          "total_swap_usd": -22.33,
+          "trades": 107,
+          "trades_per_day": 0.39,
+          "p_boot": 0.4275,
+          "dsr": 0.0258,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 17,
+              "wr_pct": 23.5,
+              "pf": 0.427,
+              "net_pnl": -85.36,
+              "avg_r": -0.435
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 20,
+              "wr_pct": 35.0,
+              "pf": 0.823,
+              "net_pnl": -22.67,
+              "avg_r": -0.051
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 11,
+              "wr_pct": 81.8,
+              "pf": 4.431,
+              "net_pnl": 100.16,
+              "avg_r": 1.026
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 13,
+              "wr_pct": 30.8,
+              "pf": 0.916,
+              "net_pnl": -7.13,
+              "avg_r": -0.064
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 46,
+              "wr_pct": 30.4,
+              "pf": 1.102,
+              "net_pnl": 68.6,
+              "avg_r": 0.027
+            }
+          }
+        },
+        "full": {
+          "start_eq": 1000.0,
+          "end_eq": 2219.59,
+          "total_ret_pct": 121.96,
+          "cagr_pct": 10.63,
+          "max_dd_pct": -26.13,
+          "calmar": 0.41,
+          "sharpe": 0.65,
+          "pf": 1.106,
+          "wr_pct": 38.4,
+          "avg_r": 0.0985,
+          "med_hold_hrs": 41.0,
+          "total_swap_usd": -241.56,
+          "trades": 963,
+          "trades_per_day": 0.39,
+          "p_boot": 0.016,
+          "dsr": 0.4056,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 132,
+              "wr_pct": 50.0,
+              "pf": 1.517,
+              "net_pnl": 719.83,
+              "avg_r": 0.264
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 152,
+              "wr_pct": 42.8,
+              "pf": 1.139,
+              "net_pnl": 244.54,
+              "avg_r": 0.107
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 113,
+              "wr_pct": 43.4,
+              "pf": 1.209,
+              "net_pnl": 271.21,
+              "avg_r": 0.104
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 118,
+              "wr_pct": 37.3,
+              "pf": 1.283,
+              "net_pnl": 437.26,
+              "avg_r": 0.192
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 448,
+              "wr_pct": 32.6,
+              "pf": 0.919,
+              "net_pnl": -453.25,
+              "avg_r": 0.021
+            }
+          }
+        }
+      },
+      {
+        "param": "rr_-20pct",
+        "val": {
+          "start_eq": 1000.0,
+          "end_eq": 832.15,
+          "total_ret_pct": -16.79,
+          "cagr_pct": -20.23,
+          "max_dd_pct": -21.61,
+          "calmar": -0.94,
+          "sharpe": -1.02,
+          "pf": 0.796,
+          "wr_pct": 33.1,
+          "avg_r": -0.1037,
+          "med_hold_hrs": 28.0,
+          "total_swap_usd": -17.97,
+          "trades": 118,
+          "trades_per_day": 0.46,
+          "p_boot": 0.812,
+          "dsr": 0.0005,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 19,
+              "wr_pct": 42.1,
+              "pf": 1.072,
+              "net_pnl": 6.2,
+              "avg_r": 0.057
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 19,
+              "wr_pct": 36.8,
+              "pf": 0.875,
+              "net_pnl": -9.11,
+              "avg_r": -0.109
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 12,
+              "wr_pct": 16.7,
+              "pf": 0.098,
+              "net_pnl": -50.43,
+              "avg_r": -0.541
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 15,
+              "wr_pct": 46.7,
+              "pf": 1.526,
+              "net_pnl": 30.67,
+              "avg_r": 0.252
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 53,
+              "wr_pct": 28.3,
+              "pf": 0.735,
+              "net_pnl": -145.18,
+              "avg_r": -0.161
+            }
+          }
+        },
+        "holdout": {
+          "start_eq": 1000.0,
+          "end_eq": 875.54,
+          "total_ret_pct": -12.45,
+          "cagr_pct": -14.08,
+          "max_dd_pct": -27.04,
+          "calmar": -0.52,
+          "sharpe": -0.4,
+          "pf": 0.871,
+          "wr_pct": 36.3,
+          "avg_r": -0.0154,
+          "med_hold_hrs": 24.0,
+          "total_swap_usd": -16.46,
+          "trades": 102,
+          "trades_per_day": 0.37,
+          "p_boot": 0.5495,
+          "dsr": 0.0039,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 15,
+              "wr_pct": 33.3,
+              "pf": 0.669,
+              "net_pnl": -29.12,
+              "avg_r": -0.19
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 18,
+              "wr_pct": 38.9,
+              "pf": 1.126,
+              "net_pnl": 9.51,
+              "avg_r": 0.003
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 10,
+              "wr_pct": 80.0,
+              "pf": 4.923,
+              "net_pnl": 57.56,
+              "avg_r": 0.903
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 12,
+              "wr_pct": 25.0,
+              "pf": 0.712,
+              "net_pnl": -22.87,
+              "avg_r": -0.176
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 47,
+              "wr_pct": 29.8,
+              "pf": 0.803,
+              "net_pnl": -139.54,
+              "avg_r": -0.121
+            }
+          }
+        },
+        "full": {
+          "start_eq": 1000.0,
+          "end_eq": 1692.56,
+          "total_ret_pct": 69.26,
+          "cagr_pct": 6.89,
+          "max_dd_pct": -26.03,
+          "calmar": 0.26,
+          "sharpe": 0.51,
+          "pf": 1.081,
+          "wr_pct": 39.6,
+          "avg_r": 0.0665,
+          "med_hold_hrs": 32.0,
+          "total_swap_usd": -167.37,
+          "trades": 1039,
+          "trades_per_day": 0.42,
+          "p_boot": 0.055,
+          "dsr": 0.2471,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 141,
+              "wr_pct": 48.9,
+              "pf": 1.446,
+              "net_pnl": 456.24,
+              "avg_r": 0.21
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 161,
+              "wr_pct": 43.5,
+              "pf": 1.161,
+              "net_pnl": 193.07,
+              "avg_r": 0.078
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 119,
+              "wr_pct": 42.0,
+              "pf": 1.092,
+              "net_pnl": 86.45,
+              "avg_r": 0.028
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 126,
+              "wr_pct": 38.1,
+              "pf": 1.281,
+              "net_pnl": 304.49,
+              "avg_r": 0.196
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 492,
+              "wr_pct": 35.4,
+              "pf": 0.919,
+              "net_pnl": -347.69,
+              "avg_r": -0.002
+            }
+          }
+        }
+      },
+      {
+        "param": "rr_+20pct",
+        "val": {
+          "start_eq": 1000.0,
+          "end_eq": 829.05,
+          "total_ret_pct": -17.09,
+          "cagr_pct": -20.59,
+          "max_dd_pct": -20.62,
+          "calmar": -1.0,
+          "sharpe": -0.91,
+          "pf": 0.797,
+          "wr_pct": 30.7,
+          "avg_r": -0.113,
+          "med_hold_hrs": 47.0,
+          "total_swap_usd": -20.96,
+          "trades": 114,
+          "trades_per_day": 0.45,
+          "p_boot": 0.8,
+          "dsr": 0.0008,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 19,
+              "wr_pct": 42.1,
+              "pf": 1.075,
+              "net_pnl": 7.0,
+              "avg_r": 0.092
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 19,
+              "wr_pct": 26.3,
+              "pf": 0.48,
+              "net_pnl": -50.63,
+              "avg_r": -0.36
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 12,
+              "wr_pct": 16.7,
+              "pf": 0.081,
+              "net_pnl": -61.71,
+              "avg_r": -0.541
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 15,
+              "wr_pct": 46.7,
+              "pf": 1.634,
+              "net_pnl": 39.64,
+              "avg_r": 0.253
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 49,
+              "wr_pct": 26.5,
+              "pf": 0.798,
+              "net_pnl": -105.24,
+              "avg_r": -0.104
+            }
+          }
+        },
+        "holdout": {
+          "start_eq": 1000.0,
+          "end_eq": 1124.15,
+          "total_ret_pct": 12.42,
+          "cagr_pct": 14.29,
+          "max_dd_pct": -26.22,
+          "calmar": 0.55,
+          "sharpe": 0.55,
+          "pf": 1.115,
+          "wr_pct": 34.2,
+          "avg_r": 0.067,
+          "med_hold_hrs": 34.0,
+          "total_swap_usd": -21.61,
+          "trades": 111,
+          "trades_per_day": 0.4,
+          "p_boot": 0.346,
+          "dsr": 0.0421,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 17,
+              "wr_pct": 23.5,
+              "pf": 0.504,
+              "net_pnl": -63.46,
+              "avg_r": -0.435
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 20,
+              "wr_pct": 35.0,
+              "pf": 0.775,
+              "net_pnl": -24.9,
+              "avg_r": -0.033
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 12,
+              "wr_pct": 75.0,
+              "pf": 4.796,
+              "net_pnl": 97.27,
+              "avg_r": 0.988
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 13,
+              "wr_pct": 30.8,
+              "pf": 0.837,
+              "net_pnl": -13.74,
+              "avg_r": -0.12
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 49,
+              "wr_pct": 28.6,
+              "pf": 1.175,
+              "net_pnl": 128.98,
+              "avg_r": 0.106
+            }
+          }
+        },
+        "full": {
+          "start_eq": 1000.0,
+          "end_eq": 1961.4,
+          "total_ret_pct": 96.14,
+          "cagr_pct": 8.91,
+          "max_dd_pct": -26.34,
+          "calmar": 0.34,
+          "sharpe": 0.6,
+          "pf": 1.101,
+          "wr_pct": 36.6,
+          "avg_r": 0.0854,
+          "med_hold_hrs": 48.0,
+          "total_swap_usd": -203.07,
+          "trades": 1009,
+          "trades_per_day": 0.41,
+          "p_boot": 0.0355,
+          "dsr": 0.3509,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 142,
+              "wr_pct": 47.2,
+              "pf": 1.393,
+              "net_pnl": 478.76,
+              "avg_r": 0.207
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 161,
+              "wr_pct": 39.1,
+              "pf": 1.067,
+              "net_pnl": 101.8,
+              "avg_r": 0.05
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 118,
+              "wr_pct": 40.7,
+              "pf": 1.13,
+              "net_pnl": 137.91,
+              "avg_r": 0.037
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 127,
+              "wr_pct": 38.6,
+              "pf": 1.426,
+              "net_pnl": 518.02,
+              "avg_r": 0.258
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 461,
+              "wr_pct": 30.8,
+              "pf": 0.939,
+              "net_pnl": -275.09,
+              "avg_r": 0.025
+            }
+          }
+        }
+      },
+      {
+        "param": "sl_-20pct",
+        "val": {
+          "start_eq": 1000.0,
+          "end_eq": 756.47,
+          "total_ret_pct": -24.35,
+          "cagr_pct": -29.06,
+          "max_dd_pct": -26.75,
+          "calmar": -1.09,
+          "sharpe": -1.76,
+          "pf": 0.637,
+          "wr_pct": 25.8,
+          "avg_r": -0.2261,
+          "med_hold_hrs": 25.0,
+          "total_swap_usd": -9.84,
+          "trades": 97,
+          "trades_per_day": 0.38,
+          "p_boot": 0.9435,
+          "dsr": 0.0,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 12,
+              "wr_pct": 33.3,
+              "pf": 1.18,
+              "net_pnl": 9.72,
+              "avg_r": 0.03
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 13,
+              "wr_pct": 30.8,
+              "pf": 0.576,
+              "net_pnl": -21.83,
+              "avg_r": -0.27
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 12,
+              "wr_pct": 8.3,
+              "pf": 0.419,
+              "net_pnl": -30.73,
+              "avg_r": -0.508
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 13,
+              "wr_pct": 46.2,
+              "pf": 1.54,
+              "net_pnl": 24.35,
+              "avg_r": 0.244
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 47,
+              "wr_pct": 21.3,
+              "pf": 0.518,
+              "net_pnl": -225.04,
+              "avg_r": -0.337
+            }
+          }
+        },
+        "holdout": {
+          "start_eq": 1000.0,
+          "end_eq": 1027.78,
+          "total_ret_pct": 2.78,
+          "cagr_pct": 3.18,
+          "max_dd_pct": -27.23,
+          "calmar": 0.12,
+          "sharpe": 0.22,
+          "pf": 1.023,
+          "wr_pct": 32.1,
+          "avg_r": -0.0425,
+          "med_hold_hrs": 24.5,
+          "total_swap_usd": -26.97,
+          "trades": 134,
+          "trades_per_day": 0.49,
+          "p_boot": 0.632,
+          "dsr": 0.0209,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 21,
+              "wr_pct": 33.3,
+              "pf": 0.919,
+              "net_pnl": -10.8,
+              "avg_r": -0.092
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 22,
+              "wr_pct": 27.3,
+              "pf": 0.825,
+              "net_pnl": -21.91,
+              "avg_r": -0.203
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 16,
+              "wr_pct": 56.2,
+              "pf": 2.051,
+              "net_pnl": 60.97,
+              "avg_r": 0.411
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 16,
+              "wr_pct": 25.0,
+              "pf": 0.676,
+              "net_pnl": -35.89,
+              "avg_r": -0.241
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 59,
+              "wr_pct": 28.8,
+              "pf": 1.044,
+              "net_pnl": 35.4,
+              "avg_r": -0.034
+            }
+          }
+        },
+        "full": {
+          "start_eq": 1000.0,
+          "end_eq": 1355.05,
+          "total_ret_pct": 35.5,
+          "cagr_pct": 3.92,
+          "max_dd_pct": -25.78,
+          "calmar": 0.15,
+          "sharpe": 0.35,
+          "pf": 1.075,
+          "wr_pct": 36.5,
+          "avg_r": 0.0703,
+          "med_hold_hrs": 26.0,
+          "total_swap_usd": -87.26,
+          "trades": 649,
+          "trades_per_day": 0.26,
+          "p_boot": 0.1185,
+          "dsr": 0.1218,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 84,
+              "wr_pct": 47.6,
+              "pf": 1.59,
+              "net_pnl": 288.06,
+              "avg_r": 0.265
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 105,
+              "wr_pct": 37.1,
+              "pf": 0.964,
+              "net_pnl": -26.04,
+              "avg_r": -0.002
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 86,
+              "wr_pct": 41.9,
+              "pf": 1.151,
+              "net_pnl": 83.96,
+              "avg_r": 0.137
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 76,
+              "wr_pct": 36.8,
+              "pf": 1.069,
+              "net_pnl": 38.7,
+              "avg_r": 0.094
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 298,
+              "wr_pct": 31.5,
+              "pf": 0.988,
+              "net_pnl": -29.64,
+              "avg_r": 0.015
+            }
+          }
+        }
+      },
+      {
+        "param": "sl_+20pct",
+        "val": {
+          "start_eq": 1000.0,
+          "end_eq": 939.06,
+          "total_ret_pct": -6.09,
+          "cagr_pct": -7.44,
+          "max_dd_pct": -15.3,
+          "calmar": -0.49,
+          "sharpe": -0.29,
+          "pf": 0.915,
+          "wr_pct": 34.7,
+          "avg_r": -0.0497,
+          "med_hold_hrs": 55.0,
+          "total_swap_usd": -21.87,
+          "trades": 101,
+          "trades_per_day": 0.4,
+          "p_boot": 0.663,
+          "dsr": 0.0055,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 17,
+              "wr_pct": 47.1,
+              "pf": 1.349,
+              "net_pnl": 29.84,
+              "avg_r": 0.19
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 18,
+              "wr_pct": 33.3,
+              "pf": 0.803,
+              "net_pnl": -19.4,
+              "avg_r": -0.152
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 10,
+              "wr_pct": 20.0,
+              "pf": 0.207,
+              "net_pnl": -32.78,
+              "avg_r": -0.377
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 13,
+              "wr_pct": 53.8,
+              "pf": 1.769,
+              "net_pnl": 38.79,
+              "avg_r": 0.388
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 43,
+              "wr_pct": 27.9,
+              "pf": 0.824,
+              "net_pnl": -77.38,
+              "avg_r": -0.158
+            }
+          }
+        },
+        "holdout": {
+          "start_eq": 1000.0,
+          "end_eq": 1081.29,
+          "total_ret_pct": 8.13,
+          "cagr_pct": 9.33,
+          "max_dd_pct": -24.24,
+          "calmar": 0.38,
+          "sharpe": 0.41,
+          "pf": 1.082,
+          "wr_pct": 35.8,
+          "avg_r": 0.02,
+          "med_hold_hrs": 52.0,
+          "total_swap_usd": -24.03,
+          "trades": 106,
+          "trades_per_day": 0.39,
+          "p_boot": 0.463,
+          "dsr": 0.0316,
+          "halted": false,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 16,
+              "wr_pct": 37.5,
+              "pf": 0.888,
+              "net_pnl": -10.38,
+              "avg_r": -0.084
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 22,
+              "wr_pct": 36.4,
+              "pf": 1.058,
+              "net_pnl": 5.31,
+              "avg_r": -0.056
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 8,
+              "wr_pct": 62.5,
+              "pf": 1.96,
+              "net_pnl": 16.82,
+              "avg_r": 0.41
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 15,
+              "wr_pct": 26.7,
+              "pf": 0.612,
+              "net_pnl": -38.93,
+              "avg_r": -0.271
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 45,
+              "wr_pct": 33.3,
+              "pf": 1.158,
+              "net_pnl": 108.48,
+              "avg_r": 0.122
+            }
+          }
+        },
+        "full": {
+          "start_eq": 1000.0,
+          "end_eq": 1602.93,
+          "total_ret_pct": 60.29,
+          "cagr_pct": 6.16,
+          "max_dd_pct": -27.27,
+          "calmar": 0.23,
+          "sharpe": 0.46,
+          "pf": 1.074,
+          "wr_pct": 38.6,
+          "avg_r": 0.0677,
+          "med_hold_hrs": 52.0,
+          "total_swap_usd": -199.34,
+          "trades": 945,
+          "trades_per_day": 0.39,
+          "p_boot": 0.053,
+          "dsr": 0.2086,
+          "halted": true,
+          "per_sleeve": {
+            "S2_GBPUSD_H4_MR": {
+              "trades": 141,
+              "wr_pct": 48.2,
+              "pf": 1.526,
+              "net_pnl": 566.81,
+              "avg_r": 0.229
+            },
+            "S3_OIL_H4_MR": {
+              "trades": 160,
+              "wr_pct": 40.0,
+              "pf": 0.969,
+              "net_pnl": -42.25,
+              "avg_r": 0.019
+            },
+            "S4_OIL_H4_SWEEP_OF": {
+              "trades": 92,
+              "wr_pct": 46.7,
+              "pf": 1.255,
+              "net_pnl": 167.45,
+              "avg_r": 0.102
+            },
+            "S6_US500_H4_D1PB_L": {
+              "trades": 122,
+              "wr_pct": 36.9,
+              "pf": 1.179,
+              "net_pnl": 187.76,
+              "avg_r": 0.124
+            },
+            "S7_US100_H1_SWEEP_OF": {
+              "trades": 430,
+              "wr_pct": 33.7,
+              "pf": 0.932,
+              "net_pnl": -276.85,
+              "avg_r": 0.01
+            }
+          }
+        }
+      }
+    ],
+    "audit_elapsed_sec": 88.81
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "phase": "validation",
+  "dev_ranking": [
+    "S3",
+    "S6",
+    "S1",
+    "S2",
+    "S9",
+    "S5"
+  ],
+  "dev": {
+    "S1": {
+      "sharpe": -0.073,
+      "cagr": -0.0044,
+      "max_dd": -0.1556,
+      "per_day_sr": -0.00459920212892044,
+      "n_orders": 801,
+      "n_stops": 21,
+      "halted": false,
+      "dd_mode_share": {
+        "FREEZE": 0.002,
+        "HALF": 0.335,
+        "NORMAL": 0.664
+      },
+      "total_cost_pct_of_capital": 6.02,
+      "total_swap_pct_of_capital": -17.01,
+      "final_equity": 9248.59
+    },
+    "S2": {
+      "sharpe": -0.111,
+      "cagr": -0.0057,
+      "max_dd": -0.1286,
+      "per_day_sr": -0.0069923062921240535,
+      "n_orders": 2569,
+      "n_stops": 17,
+      "halted": false,
+      "dd_mode_share": {
+        "HALF": 0.351,
+        "NORMAL": 0.649
+      },
+      "total_cost_pct_of_capital": 4.64,
+      "total_swap_pct_of_capital": -15.04,
+      "final_equity": 9045.04
+    },
+    "S3": {
+      "sharpe": 0.197,
+      "cagr": 0.0097,
+      "max_dd": -0.1992,
+      "per_day_sr": 0.012414498299728412,
+      "n_orders": 304,
+      "n_stops": 38,
+      "halted": true,
+      "dd_mode_share": {
+        "FREEZE": 0.012,
+        "HALF": 0.228,
+        "HALT": 0.069,
+        "NORMAL": 0.691
+      },
+      "total_cost_pct_of_capital": 4.15,
+      "total_swap_pct_of_capital": -32.17,
+      "final_equity": 11855.13
+    },
+    "S4": {
+      "sharpe": -0.317,
+      "cagr": -0.0113,
+      "max_dd": -0.2016,
+      "per_day_sr": -0.019989992423553475,
+      "n_orders": 234,
+      "n_stops": 28,
+      "halted": true,
+      "dd_mode_share": {
+        "FREEZE": 0.01,
+        "HALF": 0.416,
+        "HALT": 0.19,
+        "NORMAL": 0.384
+      },
+      "total_cost_pct_of_capital": 1.75,
+      "total_swap_pct_of_capital": -8.27,
+      "final_equity": 8194.27
+    },
+    "S5": {
+      "sharpe": -0.14,
+      "cagr": -0.0077,
+      "max_dd": -0.1947,
+      "per_day_sr": -0.008792726486714563,
+      "n_orders": 335,
+      "n_stops": 14,
+      "halted": false,
+      "dd_mode_share": {
+        "FREEZE": 0.012,
+        "HALF": 0.444,
+        "NORMAL": 0.544
+      },
+      "total_cost_pct_of_capital": 3.21,
+      "total_swap_pct_of_capital": -11.94,
+      "final_equity": 8733.08
+    },
+    "S6": {
+      "sharpe": -0.004,
+      "cagr": -0.0013,
+      "max_dd": -0.1992,
+      "per_day_sr": -0.000276558637461096,
+      "n_orders": 133,
+      "n_stops": 27,
+      "halted": true,
+      "dd_mode_share": {
+        "FREEZE": 0.01,
+        "HALF": 0.343,
+        "HALT": 0.117,
+        "NORMAL": 0.53
+      },
+      "total_cost_pct_of_capital": 1.32,
+      "total_swap_pct_of_capital": -17.9,
+      "final_equity": 9766.16
+    },
+    "S7": {
+      "sharpe": 0.11,
+      "cagr": 0.0046,
+      "max_dd": -0.2004,
+      "per_day_sr": 0.006949975791229312,
+      "n_orders": 164,
+      "n_stops": 42,
+      "halted": true,
+      "dd_mode_share": {
+        "FREEZE": 0.009,
+        "HALF": 0.168,
+        "HALT": 0.246,
+        "NORMAL": 0.576
+      },
+      "total_cost_pct_of_capital": 1.75,
+      "total_swap_pct_of_capital": -25.91,
+      "final_equity": 10843.16
+    },
+    "S8": {
+      "sharpe": -0.546,
+      "cagr": -0.011,
+      "max_dd": -0.2029,
+      "per_day_sr": -0.03440026525493794,
+      "n_orders": 76,
+      "n_stops": 12,
+      "halted": true,
+      "dd_mode_share": {
+        "FREEZE": 0.002,
+        "HALF": 0.021,
+        "HALT": 0.912,
+        "NORMAL": 0.065
+      },
+      "total_cost_pct_of_capital": 1.6,
+      "total_swap_pct_of_capital": -4.03,
+      "final_equity": 8235.22
+    },
+    "S9": {
+      "sharpe": -0.133,
+      "cagr": -0.007,
+      "max_dd": -0.1656,
+      "per_day_sr": -0.008384167757030976,
+      "n_orders": 815,
+      "n_stops": 22,
+      "halted": false,
+      "dd_mode_share": {
+        "FREEZE": 0.01,
+        "HALF": 0.524,
+        "NORMAL": 0.467
+      },
+      "total_cost_pct_of_capital": 2.94,
+      "total_swap_pct_of_capital": -17.05,
+      "final_equity": 8830.91
+    }
+  },
+  "dev_bh": {
+    "sharpe": 0.585,
+    "cagr": 0.0936,
+    "max_dd": -0.4469
+  },
+  "sr_var_per_day": 0.00019337624521527117,
+  "selected": "S3",
+  "validation": {
+    "S1": {
+      "sharpe": 0.155,
+      "cagr": 0.0063,
+      "max_dd": -0.1202,
+      "per_day_sr": 0.009761885968054254,
+      "n_orders": 284,
+      "n_stops": 5,
+      "halted": false,
+      "dd_mode_share": {
+        "HALF": 0.286,
+        "NORMAL": 0.714
+      },
+      "total_cost_pct_of_capital": 1.5,
+      "total_swap_pct_of_capital": -5.74,
+      "final_equity": 10255.95
+    },
+    "S2": {
+      "sharpe": 0.05,
+      "cagr": 0.0009,
+      "max_dd": -0.124,
+      "per_day_sr": 0.0031712918452879908,
+      "n_orders": 1089,
+      "n_stops": 2,
+      "halted": false,
+      "dd_mode_share": {
+        "HALF": 0.306,
+        "NORMAL": 0.694
+      },
+      "total_cost_pct_of_capital": 0.94,
+      "total_swap_pct_of_capital": -5.91,
+      "final_equity": 10035.02
+    },
+    "S3": {
+      "sharpe": -0.126,
+      "cagr": -0.0084,
+      "max_dd": -0.1517,
+      "per_day_sr": -0.007925482818592861,
+      "n_orders": 116,
+      "n_stops": 7,
+      "halted": false,
+      "dd_mode_share": {
+        "FREEZE": 0.005,
+        "HALF": 0.362,
+        "NORMAL": 0.632
+      },
+      "total_cost_pct_of_capital": 0.97,
+      "total_swap_pct_of_capital": -6.43,
+      "final_equity": 9668.98
+    },
+    "S4": {
+      "sharpe": -0.132,
+      "cagr": -0.0081,
+      "max_dd": -0.1134,
+      "per_day_sr": -0.008302005045683571,
+      "n_orders": 74,
+      "n_stops": 5,
+      "halted": false,
+      "dd_mode_share": {
+        "HALF": 0.194,
+        "NORMAL": 0.806
+      },
+      "total_cost_pct_of_capital": 0.39,
+      "total_swap_pct_of_capital": -4.52,
+      "final_equity": 9682.19
+    },
+    "S5": {
+      "sharpe": -0.177,
+      "cagr": -0.0105,
+      "max_dd": -0.1211,
+      "per_day_sr": -0.011170447805498201,
+      "n_orders": 87,
+      "n_stops": 4,
+      "halted": false,
+      "dd_mode_share": {
+        "HALF": 0.326,
+        "NORMAL": 0.674
+      },
+      "total_cost_pct_of_capital": 0.56,
+      "total_swap_pct_of_capital": -4.83,
+      "final_equity": 9588.28
+    },
+    "S6": {
+      "sharpe": 0.093,
+      "cagr": 0.0032,
+      "max_dd": -0.0828,
+      "per_day_sr": 0.0058754222749371286,
+      "n_orders": 38,
+      "n_stops": 5,
+      "halted": false,
+      "dd_mode_share": {
+        "NORMAL": 1.0
+      },
+      "total_cost_pct_of_capital": 0.22,
+      "total_swap_pct_of_capital": -6.25,
+      "final_equity": 10129.49
+    },
+    "S7": {
+      "sharpe": 0.176,
+      "cagr": 0.0094,
+      "max_dd": -0.1175,
+      "per_day_sr": 0.011098197576562005,
+      "n_orders": 60,
+      "n_stops": 11,
+      "halted": false,
+      "dd_mode_share": {
+        "HALF": 0.162,
+        "NORMAL": 0.838
+      },
+      "total_cost_pct_of_capital": 0.33,
+      "total_swap_pct_of_capital": -8.61,
+      "final_equity": 10379.27
+    },
+    "S8": {
+      "sharpe": -0.302,
+      "cagr": -0.0193,
+      "max_dd": -0.1249,
+      "per_day_sr": -0.019053134922589737,
+      "n_orders": 80,
+      "n_stops": 14,
+      "halted": false,
+      "dd_mode_share": {
+        "HALF": 0.306,
+        "NORMAL": 0.694
+      },
+      "total_cost_pct_of_capital": 0.48,
+      "total_swap_pct_of_capital": -6.0,
+      "final_equity": 9252.7
+    },
+    "S9": {
+      "sharpe": 0.116,
+      "cagr": 0.0045,
+      "max_dd": -0.1195,
+      "per_day_sr": 0.007290003087775164,
+      "n_orders": 311,
+      "n_stops": 9,
+      "halted": false,
+      "dd_mode_share": {
+        "HALF": 0.275,
+        "NORMAL": 0.725
+      },
+      "total_cost_pct_of_capital": 0.72,
+      "total_swap_pct_of_capital": -6.15,
+      "final_equity": 10181.4
+    }
+  },
+  "validation_bh": {
+    "sharpe": 0.65,
+    "cagr": 0.0918,
+    "max_dd": -0.2136
+  },
+  "final": "S6"
+}
