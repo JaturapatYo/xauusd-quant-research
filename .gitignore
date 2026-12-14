@@ -26,6 +26,9 @@ dist/
 *secret*
 *credential*
 
+# Local Reading Copies
+README_TH.md
+
 # Databases, Logs & Binary Artifacts
 database/
 logs/
